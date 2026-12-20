@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'; script-src-attr 'none'; form-action 'none'; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; img-src 'self' data:">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>暖暖宠物屋 · 双宠养成</title>
 <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
@@ -996,6 +997,49 @@
     border-radius: 10px;
     cursor: pointer;
   }
+  #accountBtn {
+    display: inline-flex; align-items: center; gap: 5px; border: 1px solid #e8c6a9;
+    padding: 7px 11px; background: #fff7ee; border-radius: 12px;
+    color: #974914; font-size: 13px; font-weight: 700; cursor: pointer;
+  }
+  #accountBtn[data-ok] { color: #286944; border-color: #b6dbbf; background: #eff9ee; }
+  #accountBtn svg { width: 18px; height: 18px; }
+  #accountDialog {
+    margin: auto; border: 1px solid var(--border); border-radius: 21px; width: min(402px, 94vw);
+    max-height: 92vh; max-height: 92dvh; color: var(--text); padding: 20px;
+    box-shadow: 0 20px 70px #54290635; font-size: 14px; line-height: 1.55;
+  }
+  #accountDialog::backdrop { background: rgba(52,32,19,.44); }
+  #accountDialog [hidden] { display: none !important; }
+  #accountDialog .account-head { display: flex; align-items: center; gap: 9px; }
+  .account-head h2 { flex: 1; font-size: 19px; }
+  #accountDialog button {
+    cursor: pointer; padding: 10px 12px; border: 0; border-radius: 12px;
+    font: inherit; font-weight: 650; background: #f8efe6; color: #724227;
+  }
+  #accountDialog button:disabled { opacity: .55; cursor: wait; }
+  #accountDialog button.primary { background: #bc551c; color: white; }
+  #accountDialog button.bare { padding: 5px 7px; color: #945125; background: transparent; }
+  #accountDialog .account-tabs { display: flex; gap: 5px; padding: 4px; background: #f8efe6; border-radius: 14px; }
+  .account-tabs button { flex: 1; }
+  #accountDialog .account-tabs [aria-pressed=true] { background: white; box-shadow: 0 1px 4px #53230316; color: #a34713; }
+  #accountDialog .account-stack { display: grid; gap: 11px; margin-top: 14px; }
+  #accountDialog input {
+    display: block; width: 100%; padding: 11px; border: 1px solid #e3cbb8;
+    border-radius: 11px; font-size: 16px; margin-top: 4px; color: var(--text);
+  }
+  #accountDialog input:focus { outline: 2px solid #e39c66; outline-offset: 1px; }
+  #accountDialog p { overflow-wrap: anywhere; }
+  .account-note { font-size: 13px; color: #735d4b; }
+  .save-summary { padding: 11px 13px; background: #fff6e9; border-radius: 12px; white-space: pre-line; }
+  #accountMessage:not(:empty) { margin-top: 12px; font-size: 14px; color: #246339; }
+  #accountMessage[data-error] { color: #a83122; }
+  #accountDialog #accountClose { font-size: 21px; line-height: 1; padding: 8px 11px; }
+  @media(max-width: 480px) {
+    .topbar { padding: 10px; gap: 8px; }
+    .topbar-right { gap: 6px; }
+    #accountBtn { margin-left: auto; }
+  }
 </style>
 </head>
 <body>
@@ -1022,6 +1066,10 @@
       </div>
       <button class="icon-btn" id="skipHourBtn" title="快进 1 小时">+1小时</button>
       <button class="icon-btn" id="soundToggleBtn" title="开关音效">🔊</button>
+      <button id="accountBtn" type="button" aria-haspopup="dialog">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18a5 5 0 0 1-.6-10A7 7 0 0 1 19 9.5a4.3 4.3 0 0 1-.5 8.5H18"/><path d="M12 21V11m-4 4 4-4 4 4"/></svg>
+        <span id="accountStatus">登录 / 注册</span>
+      </button>
     </div>
   </header>
 
@@ -1249,6 +1297,46 @@
 <!-- Toast Container -->
 <div class="toast-wrap" id="toastWrap"></div>
 
+<dialog id="accountDialog" aria-labelledby="accountTitle">
+  <div class="account-head">
+    <img id="accountCat" width="38" height="38" alt="">
+    <h2 id="accountTitle">账号与云存档</h2>
+    <button class="bare" id="accountClose" aria-label="关闭账号窗口">×</button>
+  </div>
+  <form class="account-stack" id="accountForm" method="dialog">
+    <div class="account-tabs">
+      <button type="button" id="loginTab" aria-pressed="true">登录</button>
+      <button type="button" id="registerTab" aria-pressed="false">注册</button>
+    </div>
+    <p class="account-note" id="accountHint"></p>
+    <p class="save-summary" id="guestSummary"></p>
+    <label>邮箱<input id="accountEmail" type="email" autocomplete="username" required maxlength="254" placeholder="常用邮箱" autocapitalize="none" spellcheck="false"></label>
+    <label>密码<input id="accountPassword" type="password" autocomplete="current-password" maxlength="128" required placeholder="输入密码"></label>
+    <label id="repeatLabel" hidden>确认密码<input id="accountRepeat" type="password" autocomplete="new-password" maxlength="128" placeholder="再次输入密码"></label>
+    <button class="primary" id="accountSubmit" type="submit">登录并读取云存档</button>
+    <button class="bare" type="button" id="forgotPassword">忘记密码？</button>
+    <p class="account-note">可以继续以游客身份玩，进度只存在本浏览器。账号与云存档使用 Firebase 服务。</p>
+  </form>
+  <div id="accountPanel" class="account-stack" hidden>
+    <p id="accountWho"></p>
+    <p class="save-summary" id="accountSummary"></p>
+    <p class="account-note" id="accountTime"></p>
+    <button class="primary" id="syncNow">立即同步</button>
+    <button id="importGuest">导入本机游客进度</button>
+    <button id="restoreLocal" hidden>恢复上次替换前的进度</button>
+    <button class="bare" id="signOutBtn">退出登录，回到游客进度</button>
+  </div>
+  <div id="accountChoice" class="account-stack" hidden>
+    <p id="choiceHint"></p>
+    <p class="save-summary" id="deviceSummary"></p>
+    <p class="save-summary" id="remoteSummary"></p>
+    <button id="chooseRemote" class="primary">继续云端进度</button>
+    <button id="chooseDevice">使用本机进度</button>
+    <p class="account-note">选择后，会在这台设备保留另一份进度的备份。两份进度不会合并。</p>
+  </div>
+  <p id="accountMessage" role="status" aria-live="polite"></p>
+</dialog>
+
 <!-- Settings / Customize Modal -->
 <div class="modal-backdrop" id="settingsModal">
   <div class="modal">
@@ -1280,7 +1368,7 @@
 <div class="modal-backdrop" id="confirmResetModal">
   <div class="modal">
     <h3>确认重置存档？</h3>
-    <p style="font-size:13px;color:var(--muted);">重置后两只宠物的等级、金币、背包道具和任务进度将全部回到初始状态。</p>
+    <p style="font-size:13px;color:var(--muted);">重置后两只宠物的等级、金币、背包道具和任务进度将全部回到初始状态。登录时重置会同步到云端，不影响游客存档。</p>
     <div class="modal-actions">
       <button class="btn-ghost" id="cancelResetBtn">取消</button>
       <button class="btn-danger" id="confirmResetBtn">确认重置</button>
@@ -2012,11 +2100,15 @@
     }
   }
 
-  function saveState() {
+  let restoring = false;
+  let guestReadable = true;
+  const html = value => String(value).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[c]);
+  function saveState(changed = true) {
+    if (restoring || cloud.paused()) return;
     state.lastRealTimeMs = Date.now();
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-    } catch (_) {}
+    cloud.save(JSON.stringify(state), changed);
   }
 
   function normalizePet(raw, fallbackId, fallbackName, fallbackSpecies) {
@@ -2029,14 +2121,23 @@
     return merged;
   }
 
-  function loadState() {
+  function loadState(source) {
+    const previous = state;
+    restoring = true;
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
+      const raw = source === undefined ? localStorage.getItem(STORAGE_KEY) : source;
       if (!raw) {
         addLog('欢迎来到暖暖宠物屋！领养了【团子】和【奶糖】两只小可爱，赠送 100 金币与 4 份普通宠物粮。');
-        return;
+        return true;
       }
-      const parsed = JSON.parse(raw);
+      const parsed = JSON.parse(raw, (key, val) => {
+        if (['__proto__', 'constructor', 'prototype'].includes(key)) return undefined;
+        return val;
+      });
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw Error('invalid save');
+      if (source === undefined && !localStorage.getItem(STORAGE_KEY + ':preCloud')) {
+        try { localStorage.setItem(STORAGE_KEY + ':preCloud', raw); } catch (_) {}
+      }
 
       // Migrate old 1-pet save seamlessly into 2-pet household
       if (!Array.isArray(parsed.pets)) {
@@ -2062,7 +2163,7 @@
         addLog('新伙伴【奶糖】搬进宠物屋啦，现在可以同时照顾两只宠物！');
       } else {
         const base = createInitialState();
-        state = Object.assign(base, parsed);
+        state = Object.assign({}, base, parsed);
         state.bag = Object.assign(base.bag, parsed.bag || {});
         state.bag.foods = (parsed.bag && parsed.bag.foods) || {};
         state.bag.toys = (parsed.bag && parsed.bag.toys) || {};
@@ -2110,9 +2211,11 @@
         const mins = Math.round(cappedSec / 60);
         addLog(`离线 ${mins >= 60 ? (mins / 60).toFixed(1) + ' 小时' : mins + ' 分钟'}，已按规则结算两只宠物的状态变化（上限12小时）。`);
       }
+      return true;
     } catch (_) {
-      state = createInitialState();
-    }
+      state = previous;
+      return false;
+    } finally { restoring = false; }
   }
 
   // ---- Progression & Quest Helpers ----
@@ -4161,7 +4264,7 @@
       return `
         <button class="pet-pill ${active ? 'active' : ''}" data-select-pet="${idx}">
           <span>${speciesIcon(p.species)}</span>
-          <span>${p.name}</span>
+          <span>${html(p.name)}</span>
           <span class="pet-pill-lv">Lv.${p.level}</span>
           ${alert ? '<span class="alert-dot" title="需要照顾"></span>' : ''}
         </button>
@@ -4206,7 +4309,7 @@
         txt: `💩 房间便便 ×${state.poops.length}`
       });
     }
-    bar.innerHTML = tags.map(t => `<span class="buff-tag ${t.cls}">${t.txt}</span>`).join('');
+    bar.innerHTML = tags.map(t => `<span class="buff-tag ${t.cls}">${html(t.txt)}</span>`).join('');
   }
 
   function renderStats() {
@@ -4496,7 +4599,7 @@
         { id: 'garden', label: '🌱 菜园种子/工具' }
       ];
       subTabsEl.innerHTML = cats.map(c =>
-        `<button class="sub-tab-btn ${activeSubTab === c.id ? 'active' : ''}" data-sub="${c.id}">${c.label}</button>`
+        `<button class="sub-tab-btn ${activeSubTab === c.id ? 'active' : ''}" data-sub="${html(c.id)}">${c.label}</button>`
       ).join('');
     } else {
       subTabsEl.style.display = 'none';
@@ -4512,13 +4615,13 @@
           cards.push(`
             <div class="item-card">
               <div class="item-left">
-                <div class="item-emoji">${f.emoji}</div>
+                <div class="item-emoji">${html(f.emoji)}</div>
                 <div class="item-info">
-                  <div class="item-name">${f.name} <span class="own-tag">×${qty}</span>${isFav ? `<span class="fav-tag">💖 ${pet.name}最爱+30%</span>` : ''}</div>
+                  <div class="item-name">${html(f.name)} <span class="own-tag">×${qty}</span>${isFav ? `<span class="fav-tag">💖 ${html(pet.name)}最爱+30%</span>` : ''}</div>
                   <div class="item-desc">${f.desc}</div>
                 </div>
               </div>
-              <button class="btn-sm green" data-use-food="${f.id}">喂${pet.name}</button>
+              <button class="btn-sm green" data-use-food="${html(f.id)}">喂${html(pet.name)}</button>
             </div>
           `);
         });
@@ -4533,11 +4636,11 @@
               <div class="item-left">
                 <div class="item-emoji">${t.emoji}</div>
                 <div class="item-info">
-                  <div class="item-name">${t.name} <span class="own-tag">耐久 ${dur}</span>${isFav ? `<span class="fav-tag">💖 ${pet.name}最爱+30%</span>` : ''}</div>
+                  <div class="item-name">${t.name} <span class="own-tag">耐久 ${dur}</span>${isFav ? `<span class="fav-tag">💖 ${html(pet.name)}最爱+30%</span>` : ''}</div>
                   <div class="item-desc">${t.desc}</div>
                 </div>
               </div>
-              <button class="btn-sm" data-use-toy="${t.id}">陪${pet.name}玩</button>
+              <button class="btn-sm" data-use-toy="${t.id}">陪${html(pet.name)}玩</button>
             </div>
           `);
         });
@@ -4550,22 +4653,22 @@
             cards.push(`
               <div class="item-card">
                 <div class="item-left">
-                  <div class="item-emoji">${c.emoji}</div>
+                  <div class="item-emoji">${html(c.emoji)}</div>
                   <div class="item-info">
-                    <div class="item-name">${c.name} <span class="own-tag">耐久 ${dur}</span></div>
+                    <div class="item-name">${html(c.name)} <span class="own-tag">耐久 ${dur}</span></div>
                     <div class="item-desc">${c.desc}</div>
                   </div>
                 </div>
-                <button class="btn-sm" style="background:#4a9ae1" data-use-care="${c.id}">给${pet.name}洗</button>
+                <button class="btn-sm" style="background:#4a9ae1" data-use-care="${html(c.id)}">给${html(pet.name)}洗</button>
               </div>
             `);
           } else if (c.type === 'facility' && state.litterDurability > 0) {
             cards.push(`
               <div class="item-card">
                 <div class="item-left">
-                  <div class="item-emoji">${c.emoji}</div>
+                  <div class="item-emoji">${html(c.emoji)}</div>
                   <div class="item-info">
-                    <div class="item-name">${c.name} <span class="own-tag">已放置 · 耐久 ${state.litterDurability}</span></div>
+                    <div class="item-name">${html(c.name)} <span class="own-tag">已放置 · 耐久 ${state.litterDurability}</span></div>
                     <div class="item-desc">${c.desc}</div>
                   </div>
                 </div>
@@ -4576,9 +4679,9 @@
             cards.push(`
               <div class="item-card">
                 <div class="item-left">
-                  <div class="item-emoji">${c.emoji}</div>
+                  <div class="item-emoji">${html(c.emoji)}</div>
                   <div class="item-info">
-                    <div class="item-name">${c.name} <span class="own-tag">已放置 · 永久</span></div>
+                    <div class="item-name">${html(c.name)} <span class="own-tag">已放置 · 永久</span></div>
                     <div class="item-desc">${c.desc}</div>
                   </div>
                 </div>
@@ -4589,9 +4692,9 @@
             cards.push(`
               <div class="item-card">
                 <div class="item-left">
-                  <div class="item-emoji">${c.emoji}</div>
+                  <div class="item-emoji">${html(c.emoji)}</div>
                   <div class="item-info">
-                    <div class="item-name">${c.name} <span class="own-tag">永久生效</span></div>
+                    <div class="item-name">${html(c.name)} <span class="own-tag">永久生效</span></div>
                     <div class="item-desc">${c.desc}</div>
                   </div>
                 </div>
@@ -4615,15 +4718,15 @@
           cards.push(`
             <div class="item-card">
               <div class="item-left">
-                <div class="item-emoji">${c.emoji}</div>
+                <div class="item-emoji">${html(c.emoji)}</div>
                 <div class="item-info">
-                  <div class="item-name">${c.name} <span class="own-tag">背包蔬菜</span></div>
+                  <div class="item-name">${html(c.name)} <span class="own-tag">背包蔬菜</span></div>
                   <div class="item-desc">喂猫：饱食+20 健康+12 心情+10 · 卖出 ${c.price} 金币</div>
                 </div>
               </div>
               <div style="display:flex;gap:5px;flex-shrink:0;">
-                <button class="btn-sm" style="background:#f08a4b;" data-feed-crop="${c.id}">喂${pet.name}</button>
-                <button class="btn-sm green" data-sell-crop="${c.id}">卖 ${c.price}🪙</button>
+                <button class="btn-sm" style="background:#f08a4b;" data-feed-crop="${html(c.id)}">喂${html(pet.name)}</button>
+                <button class="btn-sm green" data-sell-crop="${html(c.id)}">卖 ${c.price}🪙</button>
               </div>
             </div>
           `);
@@ -4652,13 +4755,13 @@
           cards.push(`
             <div class="item-card">
               <div class="item-left">
-                <div class="item-emoji">${f.emoji}</div>
+                <div class="item-emoji">${html(f.emoji)}</div>
                 <div class="item-info">
-                  <div class="item-name">${f.name} <span class="own-tag">×${qty}</span></div>
+                  <div class="item-name">${html(f.name)} <span class="own-tag">×${qty}</span></div>
                   <div class="item-desc">${f.desc}</div>
                 </div>
               </div>
-              <button class="btn-sm" style="background:#9b6ee3;" data-use-fert="${f.id}">去施肥</button>
+              <button class="btn-sm" style="background:#9b6ee3;" data-use-fert="${html(f.id)}">去施肥</button>
             </div>
           `);
         });
@@ -4708,7 +4811,7 @@
               <div style="display:flex;gap:5px;flex-shrink:0;">
                 ${ing.notFood
                   ? `<button class="btn-sm" style="background:#d65a96;" data-go-woolshop="1">去做衣服</button>`
-                  : `<button class="btn-sm" style="background:#2d92d5;" data-feed-ing="${ing.id}">喂${pet.name}</button>`}
+                  : `<button class="btn-sm" style="background:#2d92d5;" data-feed-ing="${ing.id}">喂${html(pet.name)}</button>`}
                 <button class="btn-sm green" data-sell-ing="${ing.id}">卖 ${ing.sellPrice}🪙</button>
               </div>
             </div>
@@ -4731,15 +4834,15 @@
           cards.push(`
             <div class="item-card">
               <div class="item-left">
-                <div class="item-emoji">${f.emoji}</div>
+                <div class="item-emoji">${html(f.emoji)}</div>
                 <div class="item-info">
-                  <div class="item-name">${f.name} <span class="own-tag">${f.kg} kg</span></div>
+                  <div class="item-name">${html(f.name)} <span class="own-tag">${f.kg} kg</span></div>
                   <div class="item-desc">喂猫：饱食+${hEst} 心情+${mEst} · 卖出 ${f.price} 金币</div>
                 </div>
               </div>
               <div style="display:flex;gap:5px;flex-shrink:0;">
-                <button class="btn-sm" style="background:#2d92d5;" data-feed-fish="${f.id}">喂${pet.name}</button>
-                <button class="btn-sm green" data-sell-fish="${f.id}">卖 ${f.price}🪙</button>
+                <button class="btn-sm" style="background:#2d92d5;" data-feed-fish="${html(f.id)}">喂${html(pet.name)}</button>
+                <button class="btn-sm green" data-sell-fish="${html(f.id)}">卖 ${f.price}🪙</button>
               </div>
             </div>
           `);
@@ -4760,7 +4863,7 @@
                 <div class="item-name">
                   ${item.name}
                   ${ownedTxt ? `<span class="own-tag">${ownedTxt}</span>` : ''}
-                  ${favNames ? `<span class="fav-tag">💖 ${favNames}最爱</span>` : ''}
+                  ${favNames ? `<span class="fav-tag">💖 ${html(favNames)}最爱</span>` : ''}
                 </div>
                 <div class="item-desc">${item.desc}</div>
               </div>
@@ -4827,13 +4930,13 @@
         return `
           <div class="quest-card">
             <div class="quest-top">
-              <span class="quest-title">${q.title}</span>
+              <span class="quest-title">${html(q.title)}</span>
               <span class="quest-reward">🪙 +${q.coins} · ⭐ +${q.xp}经验</span>
             </div>
             <div class="quest-row">
               <div class="xp-track" style="height:8px;"><div class="xp-fill" style="width:${pct}%;background:${done ? '#4caf78' : '#f08a4b'}"></div></div>
               <span style="font-size:12px;color:var(--muted);min-width:34px;text-align:right;">${q.progress}/${q.target}</span>
-              <button class="btn-sm ${done && !q.claimed ? 'green' : ''}" data-claim-quest="${q.id}" ${!done || q.claimed ? 'disabled' : ''}>
+              <button class="btn-sm ${done && !q.claimed ? 'green' : ''}" data-claim-quest="${html(q.id)}" ${!done || q.claimed ? 'disabled' : ''}>
                 ${q.claimed ? '已领取' : done ? '领奖励' : '进行中'}
               </button>
             </div>
@@ -4842,7 +4945,7 @@
       }).join('');
       body.innerHTML = qHtml + `
         <div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px;">
-          <span style="font-size:11px;color:var(--muted);">经验奖励将发给当前选中的【${pet.name}】</span>
+          <span style="font-size:11px;color:var(--muted);">经验奖励将发给当前选中的【${html(pet.name)}】</span>
           <button class="btn-ghost" id="refreshQuestsBtn" style="font-size:12px;padding:6px 12px;">🔄 刷新今日目标</button>
         </div>
       `;
@@ -4853,7 +4956,7 @@
         const isSel = idx === state.activePetIndex;
         return `
           <div class="profile-box" style="${isSel ? 'border-color:#f0b67f;background:#fff5ea;' : ''}">
-            <div class="profile-row"><strong>${speciesIcon(p.species)} ${p.name} ${isSel ? '(当前选中)' : ''}</strong><strong>${getStage(p.level).name} · Lv.${p.level}</strong></div>
+            <div class="profile-row"><strong>${speciesIcon(p.species)} ${html(p.name)} ${isSel ? '(当前选中)' : ''}</strong><strong>${getStage(p.level).name} · Lv.${p.level}</strong></div>
             <div class="profile-row"><span>最爱食物 / 玩具（+30%）</span><strong>${favFoodObj ? favFoodObj.emoji + favFoodObj.name : '-'} · ${favToyObj ? favToyObj.emoji + favToyObj.name : '-'}</strong></div>
             <div class="profile-row"><span>照顾统计</span><strong>喂${p.counters.feeds} · 玩${p.counters.plays} · 洗${p.counters.baths} · 寻宝${p.counters.outings}</strong></div>
           </div>
@@ -4861,7 +4964,7 @@
       }).join('');
 
       const logsHtml = state.logs.length
-        ? state.logs.map(l => `<div class="log-entry"><span class="log-time">${l.t}</span>${l.msg}</div>`).join('')
+        ? state.logs.map(l => `<div class="log-entry"><span class="log-time">${html(l.t)}</span>${html(l.msg)}</div>`).join('')
         : '<div class="empty-state">暂无互动日志</div>';
 
       body.innerHTML = profilesHtml + `
@@ -7462,6 +7565,10 @@
   function loop(nowMs) {
     const dt = Math.min(0.1, (nowMs - lastFrameMs) / 1000);
     lastFrameMs = nowMs;
+    if (cloud.paused()) {
+      requestAnimationFrame(loop);
+      return;
+    }
 
     simulateSeconds(dt * speedMultiplier, false);
 
@@ -7511,7 +7618,7 @@
     saveAccum += dt;
     if (saveAccum >= 5) {
       saveAccum = 0;
-      saveState();
+      saveState(false);
     }
 
     requestAnimationFrame(loop);
@@ -7936,6 +8043,7 @@
     });
     document.getElementById('cancelResetBtn').addEventListener('click', () => resetModal.classList.remove('open'));
     document.getElementById('confirmResetBtn').addEventListener('click', () => {
+      if (!cloud.beforeReset()) return;
       state = createInitialState();
       addLog('重新领养了【团子】和【奶糖】两只新宠物！');
       saveState();
@@ -7945,9 +8053,475 @@
     });
   }
 
+  // Guest data uses the original key. Each account has a distinct offline copy
+  // and a Firestore revision. Uploads must match the last confirmed cloud write.
+  const cloud = (() => {
+    const el = id => document.getElementById(id);
+    const dialog = el('accountDialog');
+    const activeKey = STORAGE_KEY + ':active';
+    const cacheKey = uid => STORAGE_KEY + ':player:' + uid;
+    const endpoint = 'https://firestore.googleapis.com/v1/projects/cat-house-5a74005583/databases/(default)/documents/saves/';
+    let auth, authReady, player, conflict, pending, timer, registration = false;
+    let locked = false, booting = true, switching = false, storageWarning = false;
+    let seq = 0, lastSync = 0, lastCheck = 0, retryAfter = 0;
+
+    function status(text, ok = false) {
+      el('accountStatus').textContent = text;
+      el('accountBtn').toggleAttribute('data-ok', ok);
+    }
+    function message(text = '', error = false) {
+      el('accountMessage').textContent = text;
+      el('accountMessage').toggleAttribute('data-error', error);
+    }
+    function busy(on) {
+      locked = on;
+      dialog.querySelectorAll('button, input').forEach(b => b.disabled = on);
+    }
+    function notice(e) {
+      const labels = {
+        'auth/invalid-email': '请检查邮箱地址。',
+        'auth/weak-password': '密码强度不足，请至少输入 8 位。',
+        'auth/email-already-in-use': '这个邮箱已注册，请登录或重设密码。',
+        'auth/invalid-credential': '邮箱或密码不正确，请重试。',
+        'auth/wrong-password': '邮箱或密码不正确，请重试。',
+        'auth/user-not-found': '邮箱或密码不正确，请重试。',
+        'auth/too-many-requests': '操作过于频繁，请稍后再试。',
+        'auth/user-disabled': '账号已停用。',
+        'auth/invalid-user-token': '登录已失效，请重新登录。',
+        'auth/user-token-expired': '登录已失效，请重新登录。',
+        expired: '登录已失效，请退出后重新登录。本机存档已保留。',
+        invalid: '存档无法完整读取，已停止替换，请保留当前浏览器数据。',
+        quota: '本机存储空间不足，请先腾出空间再试，勿清除网站数据。',
+        oversize: '存档过大，请先整理背包再同步。',
+        denied: '当前账号无法写入云存档，请重新登录后再试。',
+        changed: '云端刚有新的进度，请重新比较。',
+        unavailable: '云端暂时无法连接，请检查网络后重试。',
+        missing: '账号还没有云存档，请在原设备上登录后导入进度。'
+      };
+      return labels[e.code] || labels.unavailable;
+    }
+    function problem(code) { return Object.assign(new Error(code), { code }); }
+    function read(key) {
+      try { return localStorage.getItem(key); } catch (_) { return null; }
+    }
+    function put(key, value) {
+      try { localStorage.setItem(key, value); return true; }
+      catch (_) {
+        status('本机存储不足');
+        if (!storageWarning) { storageWarning = true; showToast(notice(problem('quota'))); }
+        return false;
+      }
+    }
+    function checkSave(raw) {
+      let data;
+      try { data = JSON.parse(raw); } catch (_) { throw problem('invalid'); }
+      if (!data || !Array.isArray(data.pets) || data.pets.length !== 2 ||
+          !data.pets.every(p => p && typeof p.name === 'string' && p.stats && Number.isFinite(p.level)) ||
+          !Number.isFinite(data.coins) || !Number.isFinite(data.lastRealTimeMs) ||
+          !data.bag || !Array.isArray(data.logs) || !Array.isArray(data.quests) ||
+          !Array.isArray(data.poops)) throw problem('invalid');
+      return data;
+    }
+    function summary(label, data) {
+      return label + ' · ' + Math.floor(data.coins) + ' 金币\n' +
+        data.pets.map(p => p.name + ' Lv.' + p.level).join('  /  ');
+    }
+    function when(value) {
+      return new Date(value).toLocaleString('zh-CN', {hour12:false});
+    }
+    function authService() {
+      if (!authReady) {
+        authReady = import('./pet-auth-v1.js').then(async sdk => {
+          auth = auth || sdk.createAuth(sdk.config);
+          await auth.ready();
+          return auth;
+        }).catch(e => { authReady = null; throw e; });
+      }
+      return authReady;
+    }
+    async function access(uid) {
+      if (!auth?.user || auth.user.uid !== uid) throw problem('expired');
+      return auth.user.getIdToken();
+    }
+    async function request(uid, base, raw) {
+      const writing = raw !== undefined;
+      const token = await access(uid);
+      let url = endpoint + encodeURIComponent(uid);
+      const abort = new AbortController();
+      const timeout = setTimeout(() => abort.abort(), 12000);
+      try {
+        const options = {headers:{Authorization:'Bearer ' + token}, cache:'no-store',
+          signal:abort.signal, credentials:'omit', referrerPolicy:'no-referrer'};
+        if (writing) {
+          if (new Blob([raw]).size > 650000) throw problem('oversize');
+          url += base ? '?currentDocument.updateTime=' + encodeURIComponent(base.version)
+                      : '?currentDocument.exists=false';
+          options.method = 'PATCH';
+          options.headers['Content-Type'] = 'application/json';
+          options.body = JSON.stringify({fields:{
+            save:{stringValue:raw}, revision:{integerValue:String((base?.revision || 0) + 1)}
+          }});
+          options.keepalive = options.body.length < 16000;
+        }
+        const response = await fetch(url, options);
+        const json = await response.json();
+        if (!writing && response.status === 404 && json.error?.status === 'NOT_FOUND') return null;
+        if (writing && (response.status === 409 || response.status === 412 ||
+            json.error?.status === 'FAILED_PRECONDITION' || response.status === 403)) {
+          const latest = await request(uid);
+          if (latest && latest.version !== base?.version) {
+            if (latest.raw === raw) return latest;
+            throw Object.assign(problem('changed'), { latest });
+          }
+        }
+        if (!response.ok) throw problem(response.status === 401 ? 'expired' : response.status === 403 ? 'denied' : 'unavailable');
+        const record = { uid, raw: json.fields?.save?.stringValue, revision: Number(json.fields?.revision?.integerValue),
+          version:json.updateTime, dirty:false };
+        checkSave(record.raw);
+        if (!record.version || !Number.isSafeInteger(record.revision)) throw problem('invalid');
+        return record;
+      } finally { clearTimeout(timeout); }
+    }
+    function cache(rec) {
+      return put(cacheKey(rec.uid), JSON.stringify(rec));
+    }
+    function cached(uid) {
+      const raw = read(cacheKey(uid));
+      if (!raw) return null;
+      let rec;
+      try { rec = JSON.parse(raw); } catch (_) { throw problem('invalid'); }
+      if (rec.uid !== uid || !rec.version || !Number.isSafeInteger(rec.revision)) throw problem('invalid');
+      checkSave(rec.raw);
+      return rec;
+    }
+    function backup(raw) {
+      if (!put(cacheKey(player.uid) + ':backup', raw)) throw problem('quota');
+    }
+    function activate(rec) {
+      const prev = state;
+      checkSave(rec.raw);
+      if (!loadState(rec.raw)) throw problem('invalid');
+      if (!cache(rec) || !put(activeKey,rec.uid)) {
+        state = prev;
+        throw problem('quota');
+      }
+      player = rec;
+      conflict = null;
+      seq++;
+      lastSync = lastCheck = Date.now();
+      status(rec.dirty ? '待同步' : '已同步', !rec.dirty);
+      if (!booting) {
+        switchScene('room');
+        renderAll();
+      }
+    }
+    function showChoice(other) {
+      conflict = other;
+      clearTimeout(timer);
+      status('选择进度');
+      if (dialog.open) panel();
+    }
+    function queueSync(ms = 1400) {
+      if (switching || conflict || !player || pending) return;
+      clearTimeout(timer);
+      timer = setTimeout(() => sync(), ms);
+    }
+    function save(raw, changed) {
+      if (!player) {
+        if (guestReadable) put(STORAGE_KEY, raw);
+        return;
+      }
+      if (switching || read(activeKey) !== player.uid) return;
+      player.raw = raw;
+      if (changed || (Date.now() - lastSync >= 120000 && !player.dirty && !document.hidden)) {
+        player.dirty = true;
+        seq++;
+        if (!conflict) {
+          status(navigator.onLine ? '待同步' : '离线待同步');
+          queueSync();
+        }
+      }
+      cache(player);
+    }
+    function sync() {
+      clearTimeout(timer);
+      if (pending) return pending;
+      if (!player || conflict || switching || read(activeKey) !== player.uid) return Promise.resolve(false);
+      const original = player;
+      const at = seq;
+      const writing = player.dirty;
+      const snapshot = player.raw;
+      status('同步中…');
+      pending = (async () => {
+        try {
+          const latest = writing ? await request(original.uid, original, snapshot) : await request(original.uid);
+          if (player !== original || switching || read(activeKey) !== original.uid) return false;
+          if (!latest) throw problem('missing');
+          if (!writing && latest.version !== player.version) {
+            if (player.dirty) { showChoice(latest); return false; }
+            activate(latest);
+            showToast('已接续另一台设备的进度');
+          } else if (writing) {
+            player.version = latest.version;
+            player.revision = latest.revision;
+            player.dirty = at !== seq;
+            cache(player);
+            lastSync = Date.now();
+          }
+          retryAfter = 0;
+          lastCheck = Date.now();
+          status(player.dirty ? '待同步' : '已同步', !player.dirty);
+          if (dialog.open) panel();
+          return !player.dirty;
+        } catch (e) {
+          if (switching || player !== original) return false;
+          if (e.latest) { showChoice(e.latest); return false; }
+          status(player.dirty ? '待同步' : '连接中断');
+          retryAfter = Date.now() + 30000;
+          if (dialog.open) message(notice(e),true);
+          return false;
+        } finally {
+          pending = null;
+          if (player?.dirty && !conflict && !switching) queueSync(Math.max(1200,retryAfter - Date.now()));
+        }
+      })();
+      return pending;
+    }
+    function mode(register) {
+      registration = register;
+      el('loginTab').setAttribute('aria-pressed', String(!register));
+      el('registerTab').setAttribute('aria-pressed', String(register));
+      el('accountPassword').autocomplete = register ? 'new-password' : 'current-password';
+      el('accountPassword').minLength = register ? 8 : 1;
+      el('accountPassword').placeholder = register ? '至少 8 位，建议使用独立密码' : '输入密码';
+      el('repeatLabel').hidden = !register;
+      el('accountRepeat').required = register;
+      el('accountRepeat').value = '';
+      el('forgotPassword').hidden = register;
+      el('accountSubmit').textContent = register ? '注册并保存当前进度' : '登录并读取云存档';
+      el('accountHint').textContent = register
+        ? '把下面的游客进度复制到新账号。本机游客存档会保留。'
+        : '换手机时，用原邮箱登录即可接着玩。本机游客进度会单独保留。';
+      el('guestSummary').textContent = summary('本机游客',state);
+      message();
+    }
+    function panel() {
+      el('accountForm').hidden = !!player;
+      el('accountPanel').hidden = !player || !!conflict;
+      el('accountChoice').hidden = !conflict;
+      el('accountTitle').textContent = conflict ? '请选择要继续的进度' : player ? '我的云存档' : '账号与云存档';
+      if (!player) { mode(false); return; }
+      if (conflict) {
+        el('choiceHint').textContent = '另一台设备也保存了进度，已暂停上传。';
+        el('deviceSummary').textContent = summary('这台设备',state) + '\n' + when(state.lastRealTimeMs);
+        el('remoteSummary').textContent = summary('云端',checkSave(conflict.raw)) + '\n' + when(conflict.version);
+        return;
+      }
+      el('accountWho').textContent = auth?.user?.email || '本机离线存档';
+      el('accountSummary').textContent = summary('当前进度',state);
+      el('accountTime').textContent = (player.dirty ? '本机有进度待上传。' : '') +
+        '上次云端保存 ' + when(player.version) + '。换设备前请确认已同步。';
+      el('importGuest').hidden = !guestReadable || !read(STORAGE_KEY);
+      el('restoreLocal').hidden = !read(cacheKey(player.uid) + ':backup');
+    }
+    async function task(fn) {
+      if (locked) return;
+      busy(true);
+      message('正在处理，请稍候…');
+      try { await fn(); } catch (e) { message(notice(e), true); }
+      finally { busy(false); }
+    }
+    async function selectRecord(user, creating) {
+      const uid = user.uid;
+      const local = cached(uid);
+      let remote = creating ? null : await request(uid);
+      if (!remote) {
+        if (local || !guestReadable) throw problem('missing');
+        if (!creating && !confirm('此账号还没有云存档。确定使用本机游客进度创建第一份云存档吗？')) {
+          await auth.logout();
+          throw problem('missing');
+        }
+        remote = await request(uid, null, JSON.stringify(state));
+      }
+      if (local?.dirty && local.raw !== remote.raw) {
+        activate(local);
+        if (local.version !== remote.version) showChoice(remote);
+        else queueSync(0);
+      } else activate(remote);
+    }
+    async function enter() {
+      const email = el('accountEmail').value.trim();
+      const password = el('accountPassword').value;
+      if (registration && password !== el('accountRepeat').value) return message('两次输入的密码不一致。',true);
+      if (registration && !guestReadable) throw problem('invalid');
+      state.lastRealTimeMs = Date.now();
+      if (guestReadable && !put(STORAGE_KEY, JSON.stringify(state))) throw problem('quota');
+      const service = await authService();
+      const result = registration ? await service.register(email,password) : await service.login(email,password);
+      el('accountPassword').value = el('accountRepeat').value = '';
+      try { await selectRecord(result.user,registration); }
+      catch (e) {
+        await service.logout().catch(()=>{});
+        const prefix = registration ? '账号已创建，请在原设备重新登录。' : '';
+        mode(false); message(prefix + notice(e),true); return;
+      }
+      if (conflict) { panel(); message(); return; }
+      dialog.close();
+      showToast(registration ? '已注册，原进度已存入云端' : '已登录，欢迎回来！');
+    }
+    async function replace(raw, base, keepRemote = false) {
+      checkSave(raw);
+      if (pending) await pending;
+      if (!player || read(activeKey) !== player.uid) throw problem('expired');
+      if (keepRemote) {
+        backup(player.raw);
+        activate(base);
+      } else {
+        backup(base.raw);
+        try {
+          const updated = await request(player.uid,base,raw);
+          activate(updated);
+        } catch(e) {
+          if (e.latest) showChoice(e.latest);
+          throw e;
+        }
+      }
+      dialog.close();
+      showToast('已切换进度，另一份已在本机备份');
+    }
+    async function importSave(key,label) {
+      if (pending) await pending;
+      if (conflict) { panel(); message(); return; }
+      const raw = read(key);
+      const data = checkSave(raw);
+      if (!confirm(summary(label,data) + '\n' + summary('当前账号',state) +
+           '\n确定用上面的进度替换此账号的云存档？当前进度会在本机备份。')) return message();
+      if (player.dirty && !await sync()) return;
+      const current = {...player};
+      await replace(raw,current);
+    }
+    async function leave() {
+      if (pending) await pending;
+      if (player.dirty && !conflict) await sync();
+      if (conflict) { panel(); message(); return; }
+      if (player.dirty && (!cache(player) || !confirm('还有进度未上传，只能在本机重新登录后继续同步。确定退出吗？'))) return message();
+      switching = true;
+      clearTimeout(timer);
+      try {
+        if (auth) await auth.logout();
+        localStorage.removeItem(activeKey);
+        location.reload();
+      } catch(e) { switching = false; throw e; }
+    }
+    function bind() {
+      el('accountCat').src = document.querySelector('link[rel=icon]').href;
+      el('accountBtn').onclick = () => {
+        saveState(false);
+        message();
+        panel();
+        dialog.showModal();
+      };
+      el('accountClose').onclick = () => { if (!locked) dialog.close(); };
+      dialog.addEventListener('cancel',e => { if (locked) e.preventDefault(); });
+      dialog.addEventListener('close',()=>{ el('accountForm').reset(); message(); });
+      el('loginTab').onclick = () => mode(false);
+      el('registerTab').onclick = () => mode(true);
+      el('accountForm').onsubmit = e => { e.preventDefault(); task(enter); };
+      el('forgotPassword').onclick = () => {
+        const email = el('accountEmail');
+        if (!email.reportValidity()) return;
+        if (!confirm('向 ' + email.value.trim() + ' 发送密码重设邮件？')) return;
+        task(async () => {
+          await (await authService()).reset(email.value.trim());
+          message('如该邮箱已注册，请查看密码重设邮件和垃圾邮件夹。');
+        });
+      };
+      el('syncNow').onclick = () => task(async () => {
+        if (pending) await pending;
+        if (conflict) return message();
+        // Save elapsed time and passive garden/ranch progress, too. A stale
+        // device must load the newer cloud version before it can write again.
+        if (!player.dirty) {
+          const version = player.version;
+          if (!await sync()) return;
+          if (player.version !== version) return message('已读取另一台设备的最新进度。');
+          player.raw = JSON.stringify(state);
+          player.dirty = true;
+          seq++;
+          cache(player);
+        }
+        if (await sync()) message('已同步，可以在另一台设备登录了。');
+        else if (conflict) message();
+      });
+      el('signOutBtn').onclick = () => task(leave);
+      el('chooseRemote').onclick = () => task(() => replace(conflict.raw,conflict,true));
+      el('chooseDevice').onclick = () => {
+        if (confirm('确定以这台设备的进度替换云存档？原云端进度会在这台设备备份。')) {
+          task(() => replace(player.raw,conflict));
+        }
+      };
+      el('importGuest').onclick = () => task(() => importSave(STORAGE_KEY,'游客存档'));
+      el('restoreLocal').onclick = () => task(() => importSave(cacheKey(player.uid) + ':backup','本机备份'));
+      window.addEventListener('storage',e => {
+        if (e.key === activeKey && !switching && e.newValue !== (player?.uid || null)) {
+          switching = true;
+          location.reload();
+        }
+      });
+      window.addEventListener('online',()=>{ if (player && !locked) sync(); });
+      document.addEventListener('visibilitychange',()=>{
+        if (booting || switching || locked) return;
+        if (document.hidden) {
+          saveState(false);
+          if (player?.dirty) sync();
+        } else if (player && Date.now() - lastCheck > 3000) sync();
+      });
+      window.addEventListener('pagehide',()=>{ if (player?.dirty && !locked) sync(); });
+    }
+    async function start() {
+      bind();
+      const uid = read(activeKey);
+      if (!uid) {
+        booting = false;
+        if (!guestReadable) { status('存档异常'); showToast(notice(problem('invalid'))); }
+        return;
+      }
+      const app = document.querySelector('.app');
+      app.inert = true;
+      status('读取存档…');
+      try {
+        const local = cached(uid);
+        const service = await Promise.race([authService(),new Promise((_,reject)=>setTimeout(()=>reject(problem('unavailable')),8500))]);
+        if (service.user?.uid !== uid) throw problem('expired');
+        if (local) {
+          activate(local);
+          status('正在核对…');
+          await sync();
+        } else await selectRecord(service.user,false);
+      } catch(e) {
+        status('重新登录');
+        showToast(notice(e));
+      } finally {
+        booting = false;
+        app.inert = false;
+        if (conflict) { panel(); dialog.showModal(); }
+      }
+    }
+    return {
+      start, save, paused: () => switching || booting || dialog.open,
+      beforeReset() {
+        if (!player) return guestReadable;
+        if (conflict) { showToast('请先在云存档中选择进度'); return false; }
+        try { backup(JSON.stringify(state)); return true; }
+        catch(e) { showToast(notice(e)); return false; }
+      }
+    };
+  })();
+
   // ---- Init ----
-  window.addEventListener('load', () => {
-    loadState();
+  window.addEventListener('load', async () => {
+    guestReadable = loadState();
+    await cloud.start();
     initSeaFish();
     resizeCanvas();
     bindEvents();

@@ -8143,7 +8143,24 @@
       if (!auth?.user || auth.user.uid !== uid) throw problem('expired');
       return auth.user.getIdToken();
     }
-    async function request(uid, base, raw) {
+    // Retry connection drops only. Never retry an invalid login or an explicit
+    // version conflict. All save requests reuse the original precondition.
+    async function onConnectionDrop(run) {
+      for (let attempt = 0; ; attempt++) {
+        try { return await run(); }
+        catch (e) {
+          const transient = e.code === 'auth/network-request-failed' ||
+            e.name === 'AbortError' || (e instanceof TypeError && /fetch|network|load failed/i.test(e.message));
+          if (!navigator.onLine || !transient || attempt >= 2) throw e;
+          if (dialog.open) message('连接中断，正在重试…');
+          await new Promise(resolve => setTimeout(resolve, attempt ? 1600 : 550));
+        }
+      }
+    }
+    function request(uid, base, raw) {
+      return onConnectionDrop(() => sendRequest(uid, base, raw));
+    }
+    async function sendRequest(uid, base, raw) {
       const writing = raw !== undefined;
       const token = await access(uid);
       let url = endpoint + encodeURIComponent(uid);
@@ -8167,6 +8184,7 @@
         const json = await response.json();
         if (!writing && response.status === 404 && json.error?.status === 'NOT_FOUND') return null;
         if (writing && (response.status === 409 || response.status === 412 ||
+            json.error?.status === 'ALREADY_EXISTS' ||
             json.error?.status === 'FAILED_PRECONDITION' || response.status === 403)) {
           const latest = await request(uid);
           if (latest && latest.version !== base?.version) {
@@ -8357,7 +8375,8 @@
       state.lastRealTimeMs = Date.now();
       if (guestReadable && !put(STORAGE_KEY, JSON.stringify(state))) throw problem('quota');
       const service = await authService();
-      const result = registration ? await service.register(email,password) : await service.login(email,password);
+      const result = await onConnectionDrop(() => registration
+        ? service.register(email,password) : service.login(email,password));
       el('accountPassword').value = el('accountRepeat').value = '';
       try { await selectRecord(result.user,registration); }
       catch (e) {

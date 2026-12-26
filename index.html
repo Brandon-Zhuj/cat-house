@@ -1195,6 +1195,26 @@
   #accountMessage:not(:empty) { margin-top: 12px; font-size: 14px; color: #246339; }
   #accountMessage[data-error] { color: #a83122; }
   #accountDialog #accountClose { font-size: 21px; line-height: 1; padding: 8px 11px; }
+  #saveFilesBtn { font-size: 13px; padding: 8px 11px; color: #704228; }
+  #saveFiles {
+    margin: auto; width: min(420px, 94vw); max-height: 92vh; max-height: 92dvh;
+    padding: 18px; border: 1px solid var(--border); border-radius: 20px;
+    color: var(--text); box-shadow: 0 16px 70px #4e241f40; font-size: 14px;
+  }
+  #saveFiles::backdrop { background: #34201370; }
+  #saveFiles .account-head { display: flex; align-items: center; gap: 9px; }
+  #saveFiles [hidden] { display: none !important; }
+  #saveFiles .file-controls { display: grid; gap: 10px; margin-top: 14px; }
+  #saveFiles button { font-size: 14px; min-height: 40px; font-weight: 650; border-radius: 11px; }
+  #saveFiles .primary { color: white; background: #b64e18; }
+  #saveFiles #closeFiles { padding: 0 12px; font-size: 20px; }
+  #saveFiles .save-summary { overflow-wrap: anywhere; line-height: 1.65; }
+  #filePreview { background: #edf9f3; color: #245c42; }
+  #fileFeedback { color: #995121; overflow-wrap: anywhere; }
+  #fileFeedback:empty { display:none; }
+  #restoreText { width:100%; padding:10px; border:1px solid var(--border); font:inherit; border-radius:10px; resize:vertical; }
+  #saveFiles summary { color: #82502f; padding: 5px 0; cursor: pointer; }
+  #restoreTextBtn { width:100%; }
   @media(max-width: 480px) {
     .topbar { padding: 10px; gap: 8px; }
     .topbar-right { gap: 6px; }
@@ -1226,6 +1246,7 @@
       </div>
       <button class="icon-btn" id="skipHourBtn" title="快进 1 小时">+1小时</button>
       <button class="icon-btn" id="soundToggleBtn" title="开关音效">🔊</button>
+      <button class="icon-btn" type="button" id="saveFilesBtn" aria-haspopup="dialog">💾 存档</button>
       <button id="accountBtn" type="button" aria-haspopup="dialog">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18a5 5 0 0 1-.6-10A7 7 0 0 1 19 9.5a4.3 4.3 0 0 1-.5 8.5H18"/><path d="M12 21V11m-4 4 4-4 4 4"/></svg>
         <span id="accountStatus">登录 / 注册</span>
@@ -1513,6 +1534,30 @@
 
 <!-- Toast Container -->
 <div class="toast-wrap" id="toastWrap"></div>
+
+<dialog id="saveFiles" aria-labelledby="saveFilesTitle">
+  <div class="account-head">
+    <img id="fileCat" width="38" height="38" alt="">
+    <h2 id="saveFilesTitle">存档备份与恢复</h2>
+    <button class="icon-btn" type="button" id="closeFiles" aria-label="关闭存档窗口">×</button>
+  </div>
+  <div class="file-controls">
+    <p class="save-summary" id="fileCurrent"></p>
+    <button type="button" class="icon-btn primary" id="downloadSave">下载当前存档（JSON）</button>
+    <p class="account-note" id="fileHelp"></p>
+    <input id="pickSave" type="file" accept=".json,.txt,application/json,text/plain" hidden>
+    <button type="button" class="icon-btn" id="openSave">从文件恢复</button>
+    <details id="pasteSave">
+      <summary>粘贴存档文本</summary>
+      <textarea id="restoreText" rows="3" aria-label="存档文本" placeholder="在这里粘贴完整的游戏存档 JSON" spellcheck="false"></textarea>
+      <button class="icon-btn" type="button" id="restoreTextBtn">预览存档</button>
+    </details>
+    <button type="button" class="icon-btn" id="undoRestore" hidden>找回上一次导入前的进度</button>
+    <p class="save-summary" id="filePreview" hidden></p>
+    <button type="button" class="icon-btn primary" id="applySave" hidden>确认恢复到本机游客档</button>
+    <p id="fileFeedback" role="status" aria-live="polite"></p>
+  </div>
+</dialog>
 
 <dialog id="accountDialog" aria-labelledby="accountTitle">
   <div class="account-head">
@@ -11606,8 +11651,130 @@
         location.reload();
       } catch(e) { switching = false; throw e; }
     }
+    // Portable copies contain only the same gameplay fields as the guest save.
+    // Neither Firebase identity nor the per-device sync record is included.
+    const files = el('saveFiles');
+    const undoKey = STORAGE_KEY + ':beforeFileImport';
+    function bindFiles() {
+      const picked = el('pickSave');
+      const note = el('fileFeedback');
+      let incoming = null, generation = 0;
+      function describe(label, data) {
+        return summary(label, data) + '\n鱼篓 ' + data.fishBasket.length + ' 条 · 育婴屋及领养摊 ' +
+          (data.kittens || []).length + ' 只\n' + when(data.lastRealTimeMs);
+      }
+      function clearDraft() {
+        generation++;
+        incoming = null;
+        el('applySave').hidden = el('filePreview').hidden = true;
+        note.textContent = '';
+      }
+      function readable(raw) {
+        if (!raw || raw.length > 3000000) throw problem('invalid');
+        const data = checkSave(raw);
+        function safe(value, depth = 0) {
+          if (depth > 16 || (typeof value === 'number' && !Number.isFinite(value))) throw problem('invalid');
+          if (value && typeof value === 'object') {
+            for (const [key,item] of Object.entries(value)) {
+              if (['__proto__','constructor','prototype'].includes(key) || /[<>"']/.test(key)) throw problem('invalid');
+              if (typeof item === 'string' && /[<>"']/.test(item) &&
+                 !(key === 'msg' || (key === 'name' && data.pets.includes(value)))) throw problem('invalid');
+              safe(item,depth+1);
+            }
+          }
+        }
+        safe(data);
+        if (!Array.isArray(data.fishBasket) || !Array.isArray(data.gardenPlots) ||
+            !Number.isFinite(data.gameTimeSec) || data.coins < 0 ||
+            data.pets.some(p => !Number.isInteger(p.level) || p.level < 1 || !Number.isFinite(p.xp) ||
+              !['hunger','mood','health','energy','clean'].every(k => Number.isFinite(p.stats[k]))) ||
+            data.fishBasket.some(f=>!f || !Number.isFinite(f.price)) ||
+            data.logs.some(l=>!l || typeof l.msg !== 'string') ||
+            data.quests.some(q=>!q || typeof q.id !== 'string') ||
+            (data.school && (!Array.isArray(data.school.students) || data.school.students.length !== 3 ||
+             data.school.students.some(s=>!s || typeof s.name !== 'string') || !Array.isArray(data.school.completedCourses)))) {
+          throw problem('invalid');
+        }
+        const allowed = Object.keys(createInitialState());
+        return Object.fromEntries(allowed.filter(k => Object.hasOwn(data,k)).map(k=>[k,data[k]]));
+      }
+      function preview(raw, label) {
+        clearDraft();
+        try {
+          const data = readable(raw.trim().replace(/^\uFEFF/,''));
+          el('filePreview').textContent = describe(label, data);
+          incoming = data;
+          el('filePreview').hidden = el('applySave').hidden = false;
+          el('pasteSave').open = false;
+          note.textContent = '请核对两份进度。确认后将保留当前游客档作为撤销备份，不会写入云端。';
+          el('applySave').scrollIntoView({block:'nearest'});
+        } catch (_) { note.textContent = '不是可用的暖暖宠物屋存档，当前进度未改变。请选择完整的 JSON 文件。'; }
+      }
+      el('fileCat').src = el('accountCat').src;
+      el('saveFilesBtn').onclick = () => {
+        clearDraft();
+        const canImport = !player && !read(activeKey) && guestReadable;
+        el('fileCurrent').textContent = describe(player ? '当前账号' : '本机游客',state);
+        el('fileHelp').textContent = player
+          ? '下载只含游戏进度。恢复文件请先退出登录，在游客模式导入，再按需同步到账号。'
+          : !canImport ? '请先确认本机存档或登录状态。为保护已有数据，暂不允许导入。'
+          : '下载后把文件留在手机或电脑上。换设备时在新设备打开游戏，点「存档」选择此文件。';
+        el('openSave').hidden = el('pasteSave').hidden = !canImport;
+        el('undoRestore').hidden = !canImport || !read(undoKey);
+        el('downloadSave').disabled = !guestReadable && !player;
+        files.showModal();
+      };
+      el('closeFiles').onclick = () => files.close();
+      files.addEventListener('close',()=>{
+        clearDraft(); picked.value=''; el('restoreText').value=''; el('pasteSave').open=false;
+      });
+      el('downloadSave').onclick = () => {
+        const now = new Date();
+        const raw = JSON.stringify({...state,lastRealTimeMs:now.getTime()});
+        const stamp = now.getFullYear() + [now.getMonth()+1,now.getDate(),now.getHours(),now.getMinutes(),now.getSeconds()]
+          .map(n=>String(n).padStart(2,'0')).join('');
+        const names = state.pets.map(p=>p.name.replace(/[\\/:*?"<>|\x00-\x1f]/g,'_')+'Lv'+p.level).join('-');
+        const link = document.createElement('a');
+        link.download = '暖暖宠物屋-'+names+'-'+stamp+'.json';
+        link.href = URL.createObjectURL(new Blob([raw],{type:'application/json;charset=utf-8'}));
+        files.appendChild(link); link.click(); link.remove();
+        setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+        note.textContent = '已请求下载，请在下载列表中确认文件。' + link.download;
+      };
+      el('openSave').onclick = () => { clearDraft(); picked.value=''; picked.click(); };
+      picked.onchange = async () => {
+        const file = picked.files[0], id = generation;
+        if (!file) return;
+        if (file.size > 3000000) { note.textContent = '文件过大，请检查是否选择了正确的 JSON 存档。';return; }
+        try {
+          const raw = await file.text();
+          if (files.open && generation === id) preview(raw,'待恢复');
+        } catch (_) { note.textContent='读取失败，当前进度未改变。'; }
+      };
+      el('restoreText').oninput = clearDraft;
+      el('restoreTextBtn').onclick = () => preview(el('restoreText').value,'待恢复');
+      el('undoRestore').onclick = () => preview(read(undoKey),'上次导入前');
+      el('applySave').onclick = () => {
+        if (!incoming || player || read(activeKey) || !guestReadable || switching) return;
+        const now = Date.now();
+        const original = JSON.stringify({...state,lastRealTimeMs:now});
+        const replacement = JSON.stringify({...incoming,lastRealTimeMs:now});
+        if (!put(undoKey,original) || !put(STORAGE_KEY,replacement)) {
+          note.textContent = '没有足够空间保存，操作已停止。请先下载当前存档。'; return;
+        }
+        switching = true;
+        location.reload();
+      };
+      window.addEventListener('storage',event=>{
+        if (!player && !switching && event.key === undoKey && event.newValue) {
+          switching = true;
+          location.reload();
+        }
+      });
+    }
     function bind() {
       el('accountCat').src = document.querySelector('link[rel=icon]').href;
+      bindFiles();
       el('accountBtn').onclick = () => {
         saveState(false);
         message();
@@ -11701,7 +11868,7 @@
       }
     }
     return {
-      start, save, paused: () => switching || booting || dialog.open,
+      start, save, paused: () => switching || booting || dialog.open || files.open,
       beforeReset() {
         if (!player) return guestReadable;
         if (conflict) { showToast('请先在云存档中选择进度'); return false; }

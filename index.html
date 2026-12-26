@@ -458,6 +458,166 @@
     color: #6b2b4c;
   }
   .woolshop-bar.show { display: flex; }
+  .toyshop-bar {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: #eef8ff;
+    border: 1.5px solid #b8dcf5;
+    font-size: 12.5px;
+    color: #214e70;
+  }
+  .toyshop-bar.show { display: flex; }
+  .hospital-bar {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: #edfbf5;
+    border: 1.5px solid #a8e3cb;
+    font-size: 12.5px;
+    color: #1e5c45;
+  }
+  .hospital-bar.show { display: flex; }
+  .school-bar {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: #fff9e8;
+    border: 1.5px solid #f0d48a;
+    font-size: 12.5px;
+    color: #6b4b12;
+  }
+  .school-bar.show { display: flex; }
+  .timetable-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1.5px solid #f0dfb2;
+    background: #fffdf6;
+    margin-bottom: 8px;
+  }
+  .timetable-row.done {
+    background: #effaf2;
+    border-color: #b5e0c3;
+  }
+  .grade-q-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 9px;
+    border: 1.5px solid #eadcc9;
+    background: #fffaf2;
+    margin-bottom: 7px;
+    font-size: 12.5px;
+  }
+  .grade-mark-btn {
+    border: 1.5px solid #d9cbb8;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .grade-mark-btn.right-on { background: #dff7e7; border-color: #2f9e5b; color: #1f6e3f; }
+  .grade-mark-btn.wrong-on { background: #fde8e8; border-color: #d94c4c; color: #9c2222; }
+  .hosp-opt-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+  }
+  .hosp-check-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 2px solid #d7ece3;
+    background: #f7fdfb;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1e5c45;
+  }
+  .hosp-check-card.checked {
+    border-color: #2f9e73;
+    background: #dff7ec;
+  }
+  .hosp-check-card input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #2f9e73;
+    cursor: pointer;
+  }
+  .pharma-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1.5px solid #d7ece3;
+    background: #f9fffd;
+    margin-bottom: 8px;
+  }
+  .rack-slot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin: 8px 0;
+  }
+  .rack-slot-btn {
+    border: 2px solid #e7d5c2;
+    background: #fffaf5;
+    color: var(--text);
+    border-radius: 10px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color .15s, background .15s;
+  }
+  .rack-slot-btn.selected {
+    border-color: #d65a96;
+    background: #ffe8f4;
+    color: #7c1f4e;
+  }
+  .rack-slot-btn.occupied {
+    opacity: 0.65;
+    background: #f5f0eb;
+  }
+  .price-ctrl-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 8px 0;
+  }
+  .price-input {
+    width: 86px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    border: 1.5px solid #e0cdb8;
+    font-size: 14px;
+    font-weight: 800;
+    text-align: center;
+    color: #b86a00;
+    background: #fffdf8;
+  }
   .stray-bar, .adopt-bar, .nursery-bar {
     display: none;
     flex-direction: column;
@@ -1084,6 +1244,9 @@
           <button class="scene-btn" data-scene="ranch">🐄 暖暖牧场</button>
           <button class="scene-btn" data-scene="fishshop">🍣 暖暖鱼店</button>
           <button class="scene-btn" data-scene="woolshop">🧶 羊毛衣店</button>
+          <button class="scene-btn" data-scene="toyshop">🧸 玩具店</button>
+          <button class="scene-btn" data-scene="hospital">🏥 宠物医院</button>
+          <button class="scene-btn" data-scene="school">🏫 猫猫学校</button>
           <button class="scene-btn" data-scene="stray">🔍 寻流浪猫</button>
           <button class="scene-btn" data-scene="adoptshop">🪧 领养摊</button>
           <button class="scene-btn" data-scene="nursery">🏡 育婴屋</button>
@@ -1135,14 +1298,68 @@
       <!-- Wool Shop (羊毛衣店) controls -->
       <div class="woolshop-bar" id="woolShopBar">
         <div class="fishshop-row">
-          <span id="woolShopOrderText" style="font-weight:700;">🧶 暖暖羊毛衣店营业中！等待猫客人定制...</span>
+          <span id="woolShopOrderText" style="font-weight:700;">🧶 暖暖羊毛衣店：先做衣服挂上晾衣架并定价，再等猫客人来看货！</span>
           <span id="woolShopStockText" style="font-size:12px;color:#8c4a6b;">优质羊毛检查中...</span>
         </div>
         <div class="fishshop-row">
           <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button class="btn-sm" style="background:#d65a96;" id="openTailorBenchBtn">✂️ 亲手裁缝台（裁剪·染色·绘画）</button>
-            <button class="btn-sm green" id="deliverWoolBtn" disabled>🎁 交付羊毛衣</button>
-            <button class="btn-sm" style="background:#8a7f75;" id="skipWoolCustomerBtn">🔄 换位客人</button>
+            <button class="btn-sm" style="background:#d65a96;" id="openTailorBenchBtn">✂️ 制作羊毛衣</button>
+            <button class="btn-sm green" id="acceptWoolDealBtn" disabled>✅ 同意成交</button>
+            <button class="btn-sm" style="background:#e05a5a;" id="rejectWoolHaggleBtn" disabled>❌ 不同意还价</button>
+            <button class="btn-sm" style="background:#8a7f75;" id="callWoolCustomerBtn">🔔 摇铃招客</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Toy Shop (暖暖玩具店) controls -->
+      <div class="toyshop-bar" id="toyShopBar">
+        <div class="fishshop-row">
+          <span id="toyShopOrderText" style="font-weight:700;">🧸 暖暖玩具店：先亲手做玩具挂上晾衣架并定价，再等猫客人来买！</span>
+          <span id="toyShopStockText" style="font-size:12px;color:#2e6b99;">架上玩具：0/4 件</span>
+        </div>
+        <div class="fishshop-row">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn-sm" style="background:#3d8ed6;" id="openToyCraftBtn">🔨 制作新玩具</button>
+            <button class="btn-sm green" id="acceptToyDealBtn" disabled>✅ 同意成交</button>
+            <button class="btn-sm" style="background:#e05a5a;" id="rejectToyHaggleBtn" disabled>❌ 不同意还价</button>
+            <button class="btn-sm" style="background:#8a7f75;" id="callToyCustomerBtn">🔔 摇铃招客</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pet Hospital (暖暖宠物医院) controls -->
+      <div class="hospital-bar" id="hospitalBar">
+        <div class="fishshop-row">
+          <span id="hospitalStatusText" style="font-weight:700;">🏥 暖暖宠物医院营业中！点猫客人选择买药、打针或住院！</span>
+          <span id="hospitalStockText" style="font-size:12px;color:#246b51;">💊 药×0 · 💉 针×0 · 🍲 餐×0</span>
+        </div>
+        <div class="fishshop-row">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn-sm" style="background:#2f9e73;" id="openHospitalTreatBtn">🩺 接诊选方案</button>
+            <button class="btn-sm" style="background:#3d8ed6;" id="openPharmacyBtn">💊 买药弹窗</button>
+            <button class="btn-sm" style="background:#e6932e;" id="feedHospitalCatBtn" disabled>🍽️ 喂住院猫吃饭</button>
+            <button class="btn-sm green" id="dischargeHospitalBtn" disabled>🎉 康复出院收钱</button>
+            <button class="btn-sm" style="background:#8a7f75;" id="callHospitalPatientBtn">🔔 呼叫下位客人</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cat School (猫猫学校) controls -->
+      <div class="school-bar" id="schoolBar">
+        <div class="fishshop-row">
+          <span id="schoolStatusText" style="font-weight:700;">🏫 暖暖猫猫学校：打开课程表去上课，批作业、发试卷、和猫学生互动发奖励！</span>
+          <span id="schoolStatsText" style="font-size:12px;color:#8a6016;">今日已上 0/5 节 · 待批作业 0 · 待批试卷 0</span>
+        </div>
+        <div class="fishshop-row">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn-sm" style="background:#d98a1c;" id="openTimetableBtn">📅 课程表上课</button>
+            <button class="btn-sm" style="background:#3d8ed6;" id="schoolInteractBtn">🙋 和猫学生互动</button>
+            <button class="btn-sm" style="background:#7a68d6;" id="gradeHomeworkBtn" disabled>📝 批改作业</button>
+            <button class="btn-sm" style="background:#e05a5a;" id="handOutExamBtn">📄 发试卷考试</button>
+            <button class="btn-sm green" id="gradeExamBtn" disabled>💯 批改试卷</button>
+            <button class="btn-sm" style="background:#d65a96;" id="openSchoolRewardBtn">🌸 发小红花/小鱼干</button>
+            <button class="btn-sm" style="background:#e67e22;" id="openPrizeExchangeBtn">🎁 买奖品/学生兑换</button>
+            <button class="btn-sm" style="background:#5b6b8a;" id="dismissSchoolBtn">🔔 放学布置作业</button>
           </div>
         </div>
       </div>
@@ -1446,7 +1663,7 @@
       <div class="cook-step-pill active" id="tailorStep0">1. ✂️ 裁剪款式</div>
       <div class="cook-step-pill" id="tailorStep1">2. 🎨 染色</div>
       <div class="cook-step-pill" id="tailorStep2">3. 🖌️ 绘画图案</div>
-      <div class="cook-step-pill" id="tailorStep3">4. 🎁 打包交货</div>
+      <div class="cook-step-pill" id="tailorStep3">4. 🪝 挂架定价</div>
     </div>
     <div class="cook-canvas-wrap">
       <canvas id="tailorCanvas" width="520" height="230"></canvas>
@@ -1460,9 +1677,264 @@
         <button class="btn-sm" style="background:#e6932e;display:none;" id="tailorPaintBtn">🖌️ 画一笔图案 (0/4)</button>
         <button class="btn-sm" style="background:#b0a396;display:none;" id="tailorClearPaintBtn">♻️ 重画</button>
         <button class="btn-sm" style="background:#7a68d6;display:none;" id="tailorFinishPaintBtn">✅ 完成绘制</button>
-        <button class="btn-sm green" style="display:none;" id="tailorDeliverBtn">🎁 交给猫客人</button>
+        <button class="btn-sm green" style="display:none;" id="tailorDeliverBtn">🪝 选择晾衣架并定价</button>
       </div>
       <button class="btn-sm" style="background:#9b6ee3;display:none;" id="tailorGoRanchBtn">🐑 去牧场剪羊毛</button>
+    </div>
+  </div>
+</div>
+
+<!-- Hands-on Toy Craft Workbench Modal (组装·上色·装饰·挂架定价) -->
+<div class="modal-backdrop" id="toyCraftModal">
+  <div class="modal cook-modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 id="toyCraftModalTitle" style="margin:0;">🧸 暖暖玩具工坊</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeToyCraftModalBtn">收起</button>
+    </div>
+    <div id="toyCraftInfo" style="font-size:12.5px;color:var(--muted);margin-bottom:8px;line-height:1.5;">
+      亲手制作可爱的猫咪玩具，做好后自由选择挂在哪个晾衣架并自己定价！
+    </div>
+    <div class="cook-steps">
+      <div class="cook-step-pill active" id="toyStep0">1. 🔨 组装款式</div>
+      <div class="cook-step-pill" id="toyStep1">2. 🎨 上色</div>
+      <div class="cook-step-pill" id="toyStep2">3. ✨ 贴装饰</div>
+      <div class="cook-step-pill" id="toyStep3">4. 🪝 挂架定价</div>
+    </div>
+    <div class="cook-canvas-wrap">
+      <canvas id="toyCraftCanvas" width="520" height="230"></canvas>
+    </div>
+    <div id="toyCraftHint" style="font-size:12.5px;font-weight:700;color:#215b8c;margin-bottom:6px;"></div>
+    <div class="seasoning-grid" id="toyOptionsGrid"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px;">
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button class="btn-sm" style="background:#3d8ed6;" id="toyAssembleBtn">🔨 组装零件 (0/4)</button>
+        <button class="btn-sm" style="background:#5b86d6;display:none;" id="toyConfirmColorBtn">✨ 确认上色，去贴装饰</button>
+        <button class="btn-sm" style="background:#e6932e;display:none;" id="toyDecoBtn">✨ 贴一个装饰 (0/4)</button>
+        <button class="btn-sm" style="background:#b0a396;display:none;" id="toyClearDecoBtn">♻️ 重贴</button>
+        <button class="btn-sm" style="background:#7a68d6;display:none;" id="toyFinishDecoBtn">✅ 完成制作</button>
+        <button class="btn-sm green" style="display:none;" id="toyPlaceRackBtn">🪝 选择晾衣架并定价</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Rack Placement & Self-Pricing Modal (羊毛衣店 & 玩具店通用) -->
+<div class="modal-backdrop" id="rackPriceModal">
+  <div class="modal" style="max-width:460px;width:92%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 id="rackPriceModalTitle" style="margin:0;">🪝 选择晾衣架并定价</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeRackPriceModalBtn">取消</button>
+    </div>
+    <div id="rackPriceItemSummary" style="font-size:13px;font-weight:700;padding:8px 10px;border-radius:10px;background:#fff6eb;border:1.5px solid #f0d7b8;margin-bottom:10px;"></div>
+    <div style="font-size:12.5px;font-weight:700;color:var(--text);">1. 选择要挂放的晾衣架位置：</div>
+    <div class="rack-slot-grid" id="rackSlotGrid"></div>
+    <div style="font-size:12.5px;font-weight:700;color:var(--text);margin-top:8px;">2. 自己设定售价（🪙 金币）：</div>
+    <div class="price-ctrl-row">
+      <button class="btn-sm" style="background:#8a7f75;padding:5px 9px;" id="priceMinus20Btn">-20</button>
+      <input type="number" id="rackPriceInput" class="price-input" min="30" max="600" step="5" value="160" />
+      <button class="btn-sm" style="background:#8a7f75;padding:5px 9px;" id="pricePlus20Btn">+20</button>
+      <button class="btn-sm" style="background:#e6932e;padding:5px 9px;" id="priceRefBtn">参考价</button>
+    </div>
+    <input type="range" id="rackPriceRange" min="30" max="500" step="5" value="160" style="width:100%;accent-color:#d65a96;margin:4px 0 6px;" />
+    <div id="rackPriceTip" style="font-size:12px;font-weight:700;margin-bottom:12px;"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+      <button class="btn-sm" style="background:#e05a5a;display:none;" id="removeRackItemBtn">🗑️ 取下这件商品</button>
+      <button class="btn-sm green" id="confirmRackPriceBtn" style="margin-left:auto;">✅ 确认挂上晾衣架</button>
+    </div>
+  </div>
+</div>
+
+<!-- Hospital Treatment Selection Modal (买药 / 打针 / 住院，可多选或全选) -->
+<div class="modal-backdrop" id="hospitalTreatModal">
+  <div class="modal" style="max-width:460px;width:92%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 id="hospitalTreatTitle" style="margin:0;">🩺 宠物医院接诊台</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeHospitalTreatBtn">收起</button>
+    </div>
+    <div id="hospitalPatientInfo" style="font-size:13px;font-weight:700;padding:8px 10px;border-radius:10px;background:#edfbf5;border:1.5px solid #a8e3cb;color:#1e5c45;margin-bottom:8px;"></div>
+    <div style="font-size:12.5px;font-weight:700;color:var(--text);">请选择治疗方式（可单选、多选或全选）：</div>
+    <div class="hosp-opt-list">
+      <div class="hosp-check-card" id="hospOptMedCard" style="flex-direction:column;align-items:stretch;gap:6px;">
+        <label style="display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <input type="checkbox" id="hospCheckMed" />
+            <span>💊 开药治疗 <span style="font-size:11.5px;font-weight:600;color:#4f7a68;">(自选药品种类)</span></span>
+          </div>
+          <span id="hospMedStockBadge" style="font-size:11.5px;">库存 0</span>
+        </label>
+        <select id="hospMedSelect" class="garden-select" style="width:100%;font-size:12px;"></select>
+      </div>
+      <div class="hosp-check-card" id="hospOptShotCard" style="flex-direction:column;align-items:stretch;gap:6px;">
+        <label style="display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <input type="checkbox" id="hospCheckShot" />
+            <span>💉 打针治疗 <span style="font-size:11.5px;font-weight:600;color:#4f7a68;">(打开亲手打针小弹窗)</span></span>
+          </div>
+          <span id="hospShotStockBadge" style="font-size:11.5px;">库存 0</span>
+        </label>
+        <select id="hospShotSelect" class="garden-select" style="width:100%;font-size:12px;"></select>
+      </div>
+      <label class="hosp-check-card" id="hospOptWardCard">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <input type="checkbox" id="hospCheckWard" />
+          <span>🛏️ 安排住院 <span style="font-size:11.5px;font-weight:600;color:#4f7a68;">(住进病床·需喂食2次·出院 +185🪙)</span></span>
+        </div>
+        <span id="hospBedStockBadge" style="font-size:11.5px;">空床 2/2</span>
+      </label>
+    </div>
+    <div id="hospTreatEstimate" style="font-size:12.5px;font-weight:700;color:#b86a00;margin-bottom:10px;"></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+      <button class="btn-sm" style="background:#3d8ed6;" id="treatOpenPharmacyBtn">💊 打开买药弹窗</button>
+      <button class="btn-sm green" id="confirmHospitalTreatBtn">✅ 确认执行治疗</button>
+    </div>
+  </div>
+</div>
+
+<!-- Dedicated Pharmacy / Medicine Shop Modal (买药小弹窗) -->
+<div class="modal-backdrop" id="pharmacyModal">
+  <div class="modal" style="max-width:490px;width:94%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 style="margin:0;">💊 暖暖医药采购弹窗（9 种药品与耗材）</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closePharmacyBtn">关闭</button>
+    </div>
+    <div id="pharmacyCoinsInfo" style="font-size:12.5px;font-weight:700;color:#246b51;margin-bottom:8px;"></div>
+    <div id="pharmacyList" style="max-height:60vh;overflow-y:auto;padding-right:4px;"></div>
+  </div>
+</div>
+
+<!-- Hands-on Injection Mini-Popup Modal (亲手打针小弹窗) -->
+<div class="modal-backdrop" id="injectionModal">
+  <div class="modal cook-modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 id="injectionModalTitle" style="margin:0;">💉 亲手给猫客人打针</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeInjectionBtn">取消</button>
+    </div>
+    <div id="injectionInfo" style="font-size:12.5px;color:#246b51;font-weight:700;margin-bottom:8px;"></div>
+    <div class="cook-steps">
+      <div class="cook-step-pill active" id="injStep0">1. 🧴 酒精消毒</div>
+      <div class="cook-step-pill" id="injStep1">2. 🧪 抽取药液</div>
+      <div class="cook-step-pill" id="injStep2">3. 💉 轻轻推注</div>
+      <div class="cook-step-pill" id="injStep3">4. 🩹 贴创可贴</div>
+    </div>
+    <div class="cook-canvas-wrap">
+      <canvas id="injectionCanvas" width="520" height="230"></canvas>
+    </div>
+    <div id="injectionHint" style="font-size:12.5px;font-weight:700;color:#1e5c45;margin-bottom:8px;"></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;">
+      <button class="btn-sm" style="background:#3d8ed6;" id="injActionBtn">🧴 消毒擦拭 (0/3)</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cat School Timetable Modal (课程表弹窗) -->
+<div class="modal-backdrop" id="timetableModal">
+  <div class="modal" style="max-width:480px;width:93%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 style="margin:0;">📅 猫猫学校今日课程表</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeTimetableBtn">关闭</button>
+    </div>
+    <div style="font-size:12.5px;color:var(--muted);margin-bottom:10px;">点任意一节课的「去上课」按钮，就能站上讲台给小猫们教课啦！</div>
+    <div id="timetableList"></div>
+    <div style="display:flex;justify-content:flex-end;margin-top:8px;">
+      <button class="btn-sm" style="background:#8a7f75;" id="resetTimetableBtn">🔄 开启新一天课程表</button>
+    </div>
+  </div>
+</div>
+
+<!-- Hands-on Teaching Class Modal (讲台教课小弹窗) -->
+<div class="modal-backdrop" id="teachModal">
+  <div class="modal cook-modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 id="teachModalTitle" style="margin:0;">📖 正在上课</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeTeachBtn">收起</button>
+    </div>
+    <div id="teachSubtitle" style="font-size:12.5px;font-weight:700;color:#2f6b47;margin-bottom:8px;"></div>
+    <div class="cook-steps">
+      <div class="cook-step-pill active" id="teachStep0">1. ✏️ 写板书</div>
+      <div class="cook-step-pill" id="teachStep1">2. 🗣️ 提问互动</div>
+      <div class="cook-step-pill" id="teachStep2">3. 🔔 下课收作业</div>
+    </div>
+    <div class="cook-canvas-wrap">
+      <canvas id="teachCanvas" width="520" height="220"></canvas>
+    </div>
+    <div id="teachHint" style="font-size:12.5px;font-weight:700;color:#6b4b12;margin-bottom:8px;"></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;">
+      <button class="btn-sm" style="background:#2f9e73;" id="teachActionBtn">✏️ 写重点板书 (0/3)</button>
+    </div>
+  </div>
+</div>
+
+<!-- Homework & Exam Grading Modal (批改作业 / 批改试卷弹窗) -->
+<div class="modal-backdrop" id="gradeModal">
+  <div class="modal" style="max-width:500px;width:94%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 id="gradeModalTitle" style="margin:0;">📝 批改猫学生作业</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeGradeBtn">收起</button>
+    </div>
+    <div id="gradeStudentBanner" style="font-size:13px;font-weight:700;padding:8px 10px;border-radius:10px;background:#fff6e0;border:1.5px solid #f0d48a;color:#6b4b12;margin-bottom:10px;"></div>
+    <div id="gradeQuestionsList"></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;">
+      <div style="display:flex;align-items:center;gap:6px;">
+        <label for="gradeStampSelect" style="font-size:12.5px;font-weight:700;">评语印章：</label>
+        <select id="gradeStampSelect" class="garden-select" style="font-size:12px;">
+          <option value="🌟 优秀 100分">🌟 优秀 100分</option>
+          <option value="👍 良好 88分">👍 良好 88分</option>
+          <option value="💪 继续加油 75分">💪 继续加油 75分</option>
+        </select>
+      </div>
+      <button class="btn-sm green" id="submitGradeBtn">🔴 盖红章批完并收酬劳</button>
+    </div>
+  </div>
+</div>
+
+<!-- Student Reward Modal (给猫学生发奖励弹窗) -->
+<div class="modal-backdrop" id="schoolRewardModal">
+  <div class="modal" style="max-width:450px;width:92%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 style="margin:0;">🏅 给猫学生颁发奖励</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeSchoolRewardBtn">关闭</button>
+    </div>
+    <div style="font-size:12.5px;color:var(--muted);margin-bottom:10px;">选择一位表现棒棒的猫学生，送给它小红花、小鱼干或三好奖状吧！</div>
+    <div id="schoolRewardList"></div>
+  </div>
+</div>
+
+<!-- School Prize Purchase & Student Redemption Modal (买奖品 & 猫学生用小红花/小鱼干兑换) -->
+<div class="modal-backdrop" id="prizeExchangeModal">
+  <div class="modal" style="max-width:520px;width:94%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 style="margin:0;">🎁 奖品采购柜 & 猫学生兑换</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closePrizeExchangeBtn">关闭</button>
+    </div>
+    <div id="prizeCoinsInfo" style="font-size:12.5px;font-weight:700;color:#8a5514;margin-bottom:8px;"></div>
+    <div style="max-height:62vh;overflow-y:auto;padding-right:4px;">
+      <div style="font-size:12.5px;font-weight:800;color:#5c3d0e;margin-bottom:6px;">🛒 1. 老师先花金币买奖品备货：</div>
+      <div id="prizeShopList"></div>
+      <div style="font-size:12.5px;font-weight:800;color:#5c3d0e;margin:10px 0 6px;">🐱 2. 猫学生用 🌸小红花 / 🐟小鱼干 兑换奖品：</div>
+      <div id="studentRedeemList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- School Dismissal & Homework Assignment Modal (放学并布置家庭作业 -> 10秒后明天交作业) -->
+<div class="modal-backdrop" id="dismissModal">
+  <div class="modal" style="max-width:440px;width:92%;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+      <h3 style="margin:0;">🔔 放学啦！布置今日家庭作业</h3>
+      <button class="btn-sm" style="background:#b0a396;padding:4px 10px;" id="closeDismissBtn">取消</button>
+    </div>
+    <div style="font-size:12.5px;color:var(--muted);margin-bottom:10px;">选一份家庭作业布置给小猫们，放学后 <strong>10 秒</strong>就是明天早上，它们会带着写好的作业回来交给你批改！</div>
+    <div style="margin-bottom:12px;">
+      <label for="homeworkAssignSelect" style="font-size:12.5px;font-weight:700;display:block;margin-bottom:6px;">选择要布置的家庭作业：</label>
+      <select id="homeworkAssignSelect" class="garden-select" style="width:100%;font-size:13px;">
+        <option value="🧮 10道小鱼算数练习题">🧮 10道小鱼算数练习题</option>
+        <option value="🎨 画一幅最喜欢的海鱼画">🎨 画一幅最喜欢的海鱼画</option>
+        <option value="📖 回家朗读喵喵课文 3 遍">📖 回家朗读喵喵课文 3 遍</option>
+        <option value="🐾 练习礼貌问好与整理猫窝">🐾 练习礼貌问好与整理猫窝</option>
+      </select>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;">
+      <button class="btn-sm green" id="confirmDismissBtn">🎒 布置作业并放学（10秒后明天交）</button>
     </div>
   </div>
 </div>
@@ -1576,6 +2048,100 @@
     { id: 'fish', name: '小鱼', emoji: '🐟' },
     { id: 'flower', name: '小花', emoji: '🌸' }
   ];
+
+  const TOY_CRAFT_STYLES = [
+    { id: 'plush_fish', name: '毛绒小鱼', emoji: '🐟', basePrice: 135 },
+    { id: 'feather_wand', name: '羽毛逗猫棒', emoji: '🪶', basePrice: 155 },
+    { id: 'bell_ball', name: '铃铛毛线球', emoji: '🧶', basePrice: 120 },
+    { id: 'mini_castle', name: '迷你猫抓屋', emoji: '🏰', basePrice: 195 }
+  ];
+
+  const TOY_CRAFT_CHARMS = [
+    { id: 'star', name: '星星', emoji: '⭐' },
+    { id: 'bell', name: '金铃铛', emoji: '🔔' },
+    { id: 'ribbon', name: '蝴蝶结', emoji: '🎀' },
+    { id: 'heart', name: '小爱心', emoji: '💖' }
+  ];
+
+  const HOSPITAL_SYMPTOMS = [
+    { name: '感冒流鼻涕', emoji: '🤧', tip: '适合开药或打针' },
+    { name: '发烧没精神', emoji: '🤒', tip: '建议打针+住院观察' },
+    { name: '肚子不舒服', emoji: '😿', tip: '开药或住院吃病号餐' },
+    { name: '爪子小擦伤', emoji: '🤕', tip: '开药、打针或住院都行' }
+  ];
+
+  const HOSPITAL_MEDS = [
+    { id: 'med_pill', kind: 'oral', name: '感冒消炎药', emoji: '💊', price: 35, fee: 95, desc: '口服药 · 治感冒流鼻涕（诊费 +95🪙）' },
+    { id: 'med_syrup', kind: 'oral', name: '蜜桃退烧糖浆', emoji: '🌡️', price: 40, fee: 110, desc: '口服药 · 温和退烧降温（诊费 +110🪙）' },
+    { id: 'med_gut', kind: 'oral', name: '健胃益生菌粉', emoji: '🍵', price: 38, fee: 105, desc: '口服药 · 调理肠胃不舒服（诊费 +105🪙）' },
+    { id: 'med_cream', kind: 'oral', name: '愈合创伤药膏', emoji: '🩹', price: 42, fee: 115, desc: '外用药 · 涂抹爪子擦伤止痛（诊费 +115🪙）' },
+    { id: 'med_drops', kind: 'oral', name: '清凉护眼滴液', emoji: '💧', price: 48, fee: 125, desc: '滴眼液 · 舒缓眼睛红肿流泪（诊费 +125🪙）' },
+    { id: 'med_elixir', kind: 'oral', name: '皇家灵芝元气丸', emoji: '✨', price: 85, fee: 215, desc: '名贵万能药 · 任何症状都适用（高额诊费 +215🪙）' },
+    { id: 'med_shot', kind: 'shot', name: '退烧营养针', emoji: '💉', price: 45, fee: 135, color: '#58b4f5', desc: '针剂 · 亲手打针退烧补营养（打针诊费 +135🪙）' },
+    { id: 'med_vaccine', kind: 'shot', name: '超级活力疫苗针', emoji: '🧪', price: 75, fee: 205, color: '#f5b841', desc: '高级针剂 · 增强免疫迅速康复（打针诊费 +205🪙）' },
+    { id: 'med_meal', kind: 'meal', name: '暖暖病号餐', emoji: '🍲', price: 25, fee: 0, desc: '住院专用 · 喂给住院猫客人吃，每喂 1 次康复 +50%' }
+  ];
+
+  function createEmptyMeds() {
+    const obj = {};
+    HOSPITAL_MEDS.forEach(m => { obj[m.id] = 0; });
+    return obj;
+  }
+
+  const SCHOOL_COURSES = [
+    { id: 'fish_sci', period: '第1节', time: '09:00', name: '鱼类识别课', emoji: '🐟', notes: ['三文鱼富含营养', '金枪鱼游得很快', '吃鱼要先挑鱼刺'], quiz: '哪条鱼最大最值钱？', answer: '黄金大金枪鱼喵！' },
+    { id: 'cat_math', period: '第2节', time: '10:00', name: '小鱼算数课', emoji: '🧮', notes: ['2条鱼 + 3条鱼 = 5条鱼', '10金币可以存起来', '分享小鱼最快乐'], quiz: '3个罐头加2个罐头是几个？', answer: '5个美味罐头喵！' },
+    { id: 'cat_art', period: '第3节', time: '11:00', name: '猫爪美术课', emoji: '🎨', notes: ['樱花粉配星星最好看', '用毛线团画圆圈', '画画要保持爪爪干净'], quiz: '暖暖毛衣画什么图案好？', answer: '闪亮小星星和小鱼！' },
+    { id: 'cat_music', period: '第4节', time: '14:00', name: '喵喵音乐课', emoji: '🎵', notes: ['喵~哆瑞咪发嗦', '呼噜呼噜打节拍', '大家一起大合唱'], quiz: '开心的时候怎么唱歌？', answer: '喵喵喵~呼噜呼噜♪' },
+    { id: 'cat_pe', period: '第5节', time: '15:30', name: '礼仪体能课', emoji: '🐾', notes: ['见到客人要礼貌喵', '跳上猫爬架要稳稳落地', '饭前饭后要洗脸'], quiz: '上完厕所之后要做什么？', answer: '把猫砂盖好讲卫生！' }
+  ];
+
+  const SCHOOL_QA_BANK = [
+    { q: '2条小鱼 + 3条小鱼 = ？', a: '5条小鱼', ok: true },
+    { q: '4个猫罐头 - 1个 = ？', a: '100个（我都想吃！）', ok: false },
+    { q: '见到猫客人应该怎么做？', a: '礼貌摇尾巴说喵好', ok: true },
+    { q: '三文鱼是什么颜色的？', a: '橘粉色带白条纹', ok: true },
+    { q: '睡觉时应该去哪里？', a: '把作业本撕碎当床', ok: false },
+    { q: '小猫每天都要喝水吗？', a: '要多喝干净清水！', ok: true },
+    { q: '5 + 5 等于多少？', a: '等于 10 颗猫粮！', ok: true },
+    { q: '鱼刺卡住怎么办？', a: '去暖暖宠物医院找医生', ok: true },
+    { q: '写完作业要干嘛？', a: '藏在猫窝下面不交', ok: false }
+  ];
+
+  const SCHOOL_PRIZES = [
+    { id: 'prize_pencil', name: '彩虹猫爪文具盒', emoji: '✏️', buyPrice: 35, needFlowers: 2, needFish: 0, rewardCoins: 80, desc: '需 🌸2 朵小红花兑换（学校补贴 +80🪙）' },
+    { id: 'prize_book', name: '漫画小鱼绘本', emoji: '📚', buyPrice: 45, needFlowers: 0, needFish: 2, rewardCoins: 100, desc: '需 🐟2 条小鱼干兑换（学校补贴 +100🪙）' },
+    { id: 'prize_bear', name: '迷你毛绒小熊', emoji: '🧸', buyPrice: 60, needFlowers: 2, needFish: 1, rewardCoins: 135, desc: '需 🌸2 + 🐟1 兑换（学校补贴 +135🪙）' },
+    { id: 'prize_crown', name: '金色班长徽章', emoji: '👑', buyPrice: 80, needFlowers: 3, needFish: 2, rewardCoins: 180, desc: '需 🌸3 + 🐟2 兑换（学校补贴 +180🪙）' },
+    { id: 'prize_bag', name: '星空猫猫小书包', emoji: '🎒', buyPrice: 110, needFlowers: 4, needFish: 3, rewardCoins: 245, desc: '需 🌸4 + 🐟3 兑换（学校补贴 +245🪙）' }
+  ];
+
+  function createEmptyPrizeStock() {
+    const obj = {};
+    SCHOOL_PRIZES.forEach(p => { obj[p.id] = 0; });
+    return obj;
+  }
+
+  function createInitialSchool() {
+    return {
+      completedCourses: [],
+      students: [
+        { id: 'stu_0', name: '小橘', coat: '#f2a457', ear: '#f5b0b8', eye: '#3b2416', scarf: '#e05a5a', stars: 1, medals: 0, flowers: 2, driedFish: 1, handRaised: true, bubble: '🙋 老师好！今天上什么课？', bounce: 0 },
+        { id: 'stu_1', name: '雪球', coat: '#f7f3ee', ear: '#e6b8c4', eye: '#4a9ae1', scarf: '#5b86d6', stars: 1, medals: 0, flowers: 1, driedFish: 2, handRaised: false, bubble: '📖 准备好听课啦喵~', bounce: 0 },
+        { id: 'stu_2', name: '煤球', coat: '#464a54', ear: '#8a7a84', eye: '#f2c94c', scarf: '#4caf78', stars: 1, medals: 0, flowers: 1, driedFish: 1, handRaised: false, bubble: '✏️ 我的铅笔削好了！', bounce: 0 }
+      ],
+      prizeStock: createEmptyPrizeStock(),
+      pendingHomework: 0,
+      examPhase: 'none', // none | writing | ready
+      examProgress: 0,
+      pendingExams: 0,
+      dismissed: false,
+      tomorrowLeft: 0,
+      assignedHw: '',
+      dayCount: 1,
+      lastCourseName: '等待上课'
+    };
+  }
 
   const KITTEN_COATS = [
     { breed: '蓝猫宝宝', coat: '#738294', ear: '#d9a7b0', eye: '#e08e36', names: ['小团团', '蓝莓', '小云朵', '胖蓝'] },
@@ -1762,7 +2328,8 @@
         seeds: { cabbage: 2 },
         fertilizers: {},
         ingredients: { beef: 2, pork: 2, chicken: 2, egg: 2, milk: 1, wool: 2 },
-        ranchFeed: 5
+        ranchFeed: 5,
+        meds: createEmptyMeds()
       },
       ranch: {
         cow: { name: '花花', fed: true, progressSec: 30, prodSec: 30, ready: true, premiumFeed: false, bounce: 0 },
@@ -1783,6 +2350,10 @@
       cropBasket: [],
       kittens: [],
       birthCount: 0,
+      woolRacks: [null, null, null, null],
+      toyRacks: [null, null, null, null],
+      hospitalBeds: [null, null],
+      school: createInitialSchool(),
       quests: generateDailyQuests(),
       questDayStr: new Date().toDateString(),
       logs: []
@@ -1833,25 +2404,18 @@
     squeezeFlash: 0
   };
 
-  // 🧶 暖暖羊毛衣店 state (裁剪 -> 染色 -> 绘画图案 -> 交付, 60s patience)
+  // 🧶 暖暖羊毛衣店 crafting state (裁剪 -> 染色 -> 绘画图案 -> 选晾衣架挂上并定价)
   let woolShop = {
-    customer: null,
-    wantedStyle: null,
-    wantedColor: null,
-    wantedPattern: null,
-    step: 0, // 0: cut(0..4), 1: dye, 2: paint(0..4), 3: ready to deliver, 4: celebration
+    step: 0, // 0: cut(0..4), 1: dye, 2: paint(0..4), 3: ready to place on rack
     chosenStyle: 'sweater',
     cutCount: 0,
     woolUsed: false,
-    chosenColor: null,
+    chosenColor: 'pink',
     chosenPattern: 'star',
-    paintMarks: [], // { x, y, emoji }
-    paintStrokes: [], // { x1, y1, x2, y2, color }
-    waitLeft: 60,
-    maxWait: 60,
-    serveTimer: 0,
-    customerMood: 'wait',
-    cutFlash: 0
+    paintMarks: [],
+    paintStrokes: [],
+    cutFlash: 0,
+    preferredSlot: null
   };
   let tailorBenchOpen = false;
   let tailorFx = [];
@@ -1859,13 +2423,57 @@
   let tailorLastPt = null;
   let tailorDragDist = 0;
 
-  function spawnWoolCustomer() {
-    const prevName = woolShop.customer ? woolShop.customer.name : '';
-    const pool = CAT_CUSTOMERS.filter(c => c.name !== prevName);
-    woolShop.customer = (pool.length ? pool : CAT_CUSTOMERS)[Math.floor(Math.random() * (pool.length || CAT_CUSTOMERS.length))];
-    woolShop.wantedStyle = WOOL_STYLES[Math.floor(Math.random() * WOOL_STYLES.length)];
-    woolShop.wantedColor = WOOL_COLORS[Math.floor(Math.random() * WOOL_COLORS.length)];
-    woolShop.wantedPattern = WOOL_PATTERNS[Math.floor(Math.random() * WOOL_PATTERNS.length)];
+  // 🧸 暖暖玩具店 crafting state (组装 -> 上色 -> 贴装饰 -> 选晾衣架挂上并定价)
+  let toyCraft = {
+    step: 0, // 0: assemble(0..4), 1: color, 2: decorate(0..4), 3: ready to place on rack
+    chosenStyle: 'plush_fish',
+    assembleCount: 0,
+    chosenColor: 'blue',
+    chosenCharm: 'star',
+    decoMarks: [],
+    craftFlash: 0,
+    preferredSlot: null
+  };
+  let toyCraftOpen = false;
+  let toyCraftFx = [];
+  let toyCraftDrag = false;
+  let toyCraftLastPt = null;
+  let toyCraftDragDist = 0;
+
+  // Unified rack-shop visitor & haggling state for BOTH woolshop & toyshop
+  function createShopVisitorState() {
+    return {
+      customer: null,
+      slotIdx: -1,
+      phase: 'idle', // idle | offer | haggle | happy | left
+      maxWilling: 0,
+      offerPrice: 0,
+      waitLeft: 60,
+      maxWait: 60,
+      cooldown: 1.8,
+      speech: ''
+    };
+  }
+  const shopVisitors = {
+    woolshop: createShopVisitorState(),
+    toyshop: createShopVisitorState()
+  };
+
+  // Rack placement & pricing modal state
+  let rackPriceCtx = {
+    open: false,
+    shopType: 'woolshop', // 'woolshop' | 'toyshop'
+    mode: 'new', // 'new' | 'edit'
+    editFromSlot: -1,
+    selectedSlot: 0,
+    item: null
+  };
+
+  function getShopRacks(shopType) {
+    return shopType === 'toyshop' ? state.toyRacks : state.woolRacks;
+  }
+
+  function resetWoolDraft(preferredSlot = null) {
     woolShop.step = 0;
     woolShop.chosenStyle = WOOL_STYLES[0].id;
     woolShop.cutCount = 0;
@@ -1874,12 +2482,121 @@
     woolShop.chosenPattern = WOOL_PATTERNS[0].id;
     woolShop.paintMarks = [];
     woolShop.paintStrokes = [];
-    woolShop.waitLeft = 60;
-    woolShop.maxWait = 60;
-    woolShop.serveTimer = 0;
-    woolShop.customerMood = 'wait';
     woolShop.cutFlash = 0;
-    if (tailorBenchOpen) updateTailorModalUI();
+    woolShop.preferredSlot = preferredSlot;
+  }
+
+  function resetToyDraft(preferredSlot = null) {
+    toyCraft.step = 0;
+    toyCraft.chosenStyle = TOY_CRAFT_STYLES[0].id;
+    toyCraft.assembleCount = 0;
+    toyCraft.chosenColor = null;
+    toyCraft.chosenCharm = TOY_CRAFT_CHARMS[0].id;
+    toyCraft.decoMarks = [];
+    toyCraft.craftFlash = 0;
+    toyCraft.preferredSlot = preferredSlot;
+  }
+
+  function spawnRackVisitor(shopType, forced = false) {
+    const racks = getShopRacks(shopType);
+    const occupied = [];
+    racks.forEach((it, idx) => { if (it) occupied.push(idx); });
+    const v = shopVisitors[shopType];
+    if (occupied.length === 0) {
+      v.customer = null;
+      v.slotIdx = -1;
+      v.phase = 'idle';
+      v.speech = '';
+      if (forced) showToast(shopType === 'toyshop' ? '晾衣架还是空的，先做一个玩具挂上去再招客吧！' : '晾衣架还是空的，先做一件羊毛衣挂上去再招客吧！');
+      return;
+    }
+    const prevName = v.customer ? v.customer.name : '';
+    const pool = CAT_CUSTOMERS.filter(c => c.name !== prevName);
+    v.customer = (pool.length ? pool : CAT_CUSTOMERS)[Math.floor(Math.random() * (pool.length || CAT_CUSTOMERS.length))];
+    const slotIdx = occupied[Math.floor(Math.random() * occupied.length)];
+    const item = racks[slotIdx];
+    v.slotIdx = slotIdx;
+    v.waitLeft = 60;
+    v.maxWait = 60;
+    v.cooldown = 0;
+
+    // Customer's personal fair valuation: 88% ~ 125% of basePrice
+    const fairVal = Math.max(40, Math.round((item.basePrice * (0.88 + Math.random() * 0.37)) / 5) * 5);
+    v.maxWilling = fairVal;
+
+    if (item.price <= fairVal) {
+      v.phase = 'offer';
+      v.offerPrice = item.price;
+      v.speech = `😍 好喜欢${slotIdx + 1}号架的【${item.styleName}】！${item.price}🪙 我直接买下！`;
+    } else {
+      v.phase = 'haggle';
+      const rawOffer = Math.min(item.price - 5, Math.max(30, Math.round((fairVal * (0.84 + Math.random() * 0.16)) / 5) * 5));
+      v.offerPrice = Math.max(25, Math.min(item.price - 5, rawOffer));
+      v.speech = `😅 ${item.price}🪙 有点贵呀… 能不能便宜点，${v.offerPrice}🪙 卖给我？`;
+    }
+    if (forced) {
+      SFX.play();
+      showToast(`🔔 ${v.customer.name} 进店看中了 ${slotIdx + 1} 号晾衣架的【${item.styleName}】！`);
+    }
+    renderQuickActions();
+  }
+
+  function spawnWoolCustomer() {
+    spawnRackVisitor('woolshop', false);
+  }
+
+  // 🏥 暖暖宠物医院 runtime state
+  let hospitalClinic = {
+    patient: null, // { name, coat, ear, eye, scarf }
+    symptom: null, // { name, emoji, tip }
+    mood: 'wait',  // wait | happy
+    cooldown: 0,
+    speech: ''
+  };
+
+  // 💉 亲手打针小弹窗 state (0:消毒0..3 -> 1:抽药0..3 -> 2:推注0..4 -> 3:贴创可贴)
+  let injectionGame = {
+    open: false,
+    step: 0,
+    count: 0,
+    pendingPlan: null, // { cMed, medId, cShot, shotId, cWard }
+    shotSpec: null,
+    flash: 0,
+    fx: []
+  };
+
+  // 🏫 猫猫学校教课与批改弹窗 runtime state
+  let teachGame = {
+    open: false,
+    course: null,
+    step: 0, // 0: write notes(0..3), 1: quiz interact, 2: dismiss & collect homework
+    noteCount: 0,
+    answeredBy: null,
+    fx: []
+  };
+
+  let gradeGame = {
+    open: false,
+    mode: 'homework', // 'homework' | 'exam'
+    studentIdx: 0,
+    items: [] // { q, a, ok, marked: null | 'right' | 'wrong' }
+  };
+
+  function spawnHospitalPatient(forced = false) {
+    const prevName = hospitalClinic.patient ? hospitalClinic.patient.name : '';
+    const bedNames = state.hospitalBeds.filter(Boolean).map(b => b.name);
+    const pool = CAT_CUSTOMERS.filter(c => c.name !== prevName && !bedNames.includes(c.name));
+    const pickPool = pool.length ? pool : CAT_CUSTOMERS;
+    hospitalClinic.patient = pickPool[Math.floor(Math.random() * pickPool.length)];
+    hospitalClinic.symptom = HOSPITAL_SYMPTOMS[Math.floor(Math.random() * HOSPITAL_SYMPTOMS.length)];
+    hospitalClinic.mood = 'wait';
+    hospitalClinic.cooldown = 0;
+    hospitalClinic.speech = `${hospitalClinic.symptom.emoji} 医生喵，我${hospitalClinic.symptom.name}，帮我看看吧！`;
+    if (forced) {
+      SFX.play();
+      showToast(`🔔 新病患【${hospitalClinic.patient.name}】（${hospitalClinic.symptom.name}）来到医院啦！`);
+    }
+    renderQuickActions();
   }
 
   // 🔍 寻流浪猫 runtime state
@@ -2195,6 +2912,18 @@
         state.fishBasket = Array.isArray(parsed.fishBasket) ? parsed.fishBasket : [];
         state.kittens = Array.isArray(parsed.kittens) ? parsed.kittens : [];
         state.birthCount = typeof parsed.birthCount === 'number' ? parsed.birthCount : 0;
+        state.woolRacks = Array.isArray(parsed.woolRacks) && parsed.woolRacks.length === 4 ? parsed.woolRacks : [null, null, null, null];
+        state.toyRacks = Array.isArray(parsed.toyRacks) && parsed.toyRacks.length === 4 ? parsed.toyRacks : [null, null, null, null];
+        state.hospitalBeds = Array.isArray(parsed.hospitalBeds) && parsed.hospitalBeds.length === 2 ? parsed.hospitalBeds : [null, null];
+        state.school = (parsed.school && Array.isArray(parsed.school.students) && parsed.school.students.length === 3)
+          ? Object.assign(createInitialSchool(), parsed.school)
+          : createInitialSchool();
+        state.school.prizeStock = Object.assign(createEmptyPrizeStock(), (state.school && state.school.prizeStock) || {});
+        state.school.students.forEach(s => {
+          if (typeof s.flowers !== 'number') s.flowers = 1;
+          if (typeof s.driedFish !== 'number') s.driedFish = 1;
+        });
+        state.bag.meds = Object.assign(createEmptyMeds(), (parsed.bag && parsed.bag.meds) || {});
         state.activePetIndex = state.activePetIndex === 1 ? 1 : 0;
       }
 
@@ -2656,9 +3385,11 @@
       hookedFish = null;
       showToast('离开海边，鱼趁机挣脱跑掉了');
     }
-    currentScene = (['beach', 'garden', 'ranch', 'fishshop', 'woolshop', 'stray', 'adoptshop', 'nursery'].includes(scene)) ? scene : 'room';
+    currentScene = (['beach', 'garden', 'ranch', 'fishshop', 'woolshop', 'toyshop', 'hospital', 'school', 'stray', 'adoptshop', 'nursery'].includes(scene)) ? scene : 'room';
     if (currentScene === 'fishshop' && !fishShop.customer) spawnShopCustomer();
-    if (currentScene === 'woolshop' && !woolShop.customer) spawnWoolCustomer();
+    if (currentScene === 'woolshop' && shopVisitors.woolshop.phase === 'idle' && state.woolRacks.some(Boolean)) spawnRackVisitor('woolshop', false);
+    if (currentScene === 'toyshop' && shopVisitors.toyshop.phase === 'idle' && state.toyRacks.some(Boolean)) spawnRackVisitor('toyshop', false);
+    if (currentScene === 'hospital' && !hospitalClinic.patient) spawnHospitalPatient(false);
     if (currentScene === 'adoptshop') ensureAdoptVisitor();
     document.querySelectorAll('.scene-btn').forEach(b => b.classList.toggle('active', b.dataset.scene === currentScene));
     document.getElementById('beachBar').classList.toggle('show', currentScene === 'beach');
@@ -2666,6 +3397,9 @@
     document.getElementById('ranchBar').classList.toggle('show', currentScene === 'ranch');
     document.getElementById('fishShopBar').classList.toggle('show', currentScene === 'fishshop');
     document.getElementById('woolShopBar').classList.toggle('show', currentScene === 'woolshop');
+    document.getElementById('toyShopBar').classList.toggle('show', currentScene === 'toyshop');
+    document.getElementById('hospitalBar').classList.toggle('show', currentScene === 'hospital');
+    document.getElementById('schoolBar').classList.toggle('show', currentScene === 'school');
     document.getElementById('strayBar').classList.toggle('show', currentScene === 'stray');
     document.getElementById('adoptBar').classList.toggle('show', currentScene === 'adoptshop');
     document.getElementById('nurseryBar').classList.toggle('show', currentScene === 'nursery');
@@ -2673,7 +3407,10 @@
       currentScene === 'beach' ? '点海里游动的鱼上钩，狂点挣扎的鱼拉起'
       : currentScene === 'garden' ? '点空地播种 · 点幼苗浇水/施肥 · 点成熟蔬菜收获'
       : currentScene === 'ranch' ? '点奶牛挤奶 · 点小猪收肉 · 点绵羊剪羊毛 · 点母鸡拿蛋'
-      : currentScene === 'woolshop' ? '点裁缝台或下方按钮亲手裁剪、染色、绘画图案，完成后交给猫客人'
+      : currentScene === 'woolshop' ? '点空晾衣架制作羊毛衣并自主定价 · 点已挂衣服可改价/换位 · 猫客人会来买或还价'
+      : currentScene === 'toyshop' ? '点空晾衣架亲手做玩具并自主定价 · 点已挂玩具可改价/换位 · 猫客人会来买或还价'
+      : currentScene === 'hospital' ? '点猫客人选买药/打针/住院（可多选）· 点药柜打开买药弹窗 · 点病床给住院猫喂食/出院'
+      : currentScene === 'school' ? '点黑板打开课程表去上课 · 点课桌上的猫学生互动 · 批作业、发试卷并颁发奖励'
       : currentScene === 'fishshop' ? '点灶台或下方按钮进入亲手料理台：洗食材 → 切食材 → 加调料 → 上菜'
       : currentScene === 'stray' ? '点击街角 4 个躲藏点寻找流浪猫，找到后可放到领养摊或带回育婴屋'
       : currentScene === 'adoptshop' ? '有猫客人来领养小猫！可同意领养收礼物，或选不送走留在育婴屋'
@@ -2885,12 +3622,16 @@
     renderAll();
   }
 
-  // ---- 🧶 暖暖羊毛衣店 (Hands-on Tailor Workbench: 裁剪 -> 染色 -> 绘画图案 -> 交付) ----
-  function openTailorBench() {
-    if (!woolShop.customer) spawnWoolCustomer();
+  // ---- 🧶 暖暖羊毛衣店 (Hands-on Tailor Workbench: 裁剪 -> 染色 -> 绘画图案 -> 选晾衣架定价) ----
+  function openTailorBench(preferredSlot = null) {
     const pet = currentPet();
-    if (pet.isSleeping) { showToast(`${pet.name} 正在睡觉，先叫醒它来做裁缝吧！`); return; }
+    if (pet.isSleeping) { showToast(`${pet.name} 正在睡觉，先叫醒它来做衣服吧！`); return; }
     if (pet.outingEndAt > 0) { showToast(`${pet.name} 外出寻宝中，点「叫它回来」就能回来做衣服！`); return; }
+    if (state.woolRacks.every(Boolean)) {
+      showToast('4 个晾衣架都挂满啦！先卖掉一件或点晾衣架取下再做新衣服吧');
+      return;
+    }
+    if (preferredSlot !== null) woolShop.preferredSlot = preferredSlot;
     tailorBenchOpen = true;
     tailorFx = [];
     document.getElementById('tailorModal').classList.add('open');
@@ -2915,12 +3656,11 @@
   }
 
   function doTailorCut(bx = 260, by = 115) {
-    if (!woolShop.customer) spawnWoolCustomer();
     if (woolShop.step !== 0) return;
     if (!woolShop.woolUsed) {
       const qty = (state.bag.ingredients && state.bag.ingredients.wool) || 0;
       if (qty <= 0) {
-        showToast('背包里没有【🧶 优质羊毛】！请先去「🐄 暖暖牧场」给绵羊剪毛或在商店购买');
+        showToast('背包里没有【🧶 优质羊毛】！请先去「🐄 暖暖牧场」给绵羊剪毛');
         updateTailorModalUI();
         return;
       }
@@ -2934,7 +3674,7 @@
     if (woolShop.cutCount >= 4) {
       woolShop.step = 1;
       spawnTailorFx(260, 115, '✨', 8);
-      showToast('✂️ 裁剪完成！下一步为羊毛衣染上客人想要的颜色吧！');
+      showToast('✂️ 裁剪完成！下一步为羊毛衣染上你喜欢的颜色吧！');
     }
     saveState();
     renderAll();
@@ -2978,7 +3718,6 @@
   function paintTailorSpot(bx, by, prevPt = null) {
     if (woolShop.step !== 2) return;
     const pat = WOOL_PATTERNS.find(p => p.id === woolShop.chosenPattern) || WOOL_PATTERNS[0];
-    // Keep marks within garment area
     const cx = Math.max(175, Math.min(345, bx));
     const cy = Math.max(58, Math.min(176, by));
     if (prevPt) {
@@ -3011,55 +3750,1360 @@
     woolShop.step = 3;
     SFX.play();
     spawnTailorFx(260, 115, '✨', 10);
-    renderQuickActions();
     updateTailorModalUI();
   }
 
   function deliverWoolGarment() {
-    if (woolShop.step !== 3 || !woolShop.customer) {
-      showToast('请先在裁缝台完成裁剪、染色和绘画图案！');
+    if (woolShop.step !== 3) {
+      showToast('请先完成裁剪、染色和绘画图案！');
+      return;
+    }
+    const st = WOOL_STYLES.find(s => s.id === woolShop.chosenStyle) || WOOL_STYLES[0];
+    const col = WOOL_COLORS.find(c => c.id === woolShop.chosenColor) || WOOL_COLORS[0];
+    const pat = WOOL_PATTERNS.find(p => p.id === woolShop.chosenPattern) || WOOL_PATTERNS[0];
+    const item = {
+      id: 'wool_' + Date.now(),
+      styleId: st.id,
+      styleName: st.name,
+      styleEmoji: st.emoji,
+      colorId: col.id,
+      colorName: col.name,
+      colorHex: col.hex,
+      colorDark: col.dark,
+      patternId: pat.id,
+      patternEmoji: pat.emoji,
+      patternName: pat.name,
+      basePrice: st.reward,
+      price: st.reward,
+      marks: woolShop.paintMarks.slice(0, 8).map(m => ({ rx: (m.x - 260) / 140, ry: (m.y - 112) / 100, emoji: m.emoji }))
+    };
+    const pref = woolShop.preferredSlot;
+    closeTailorBench();
+    openRackPriceModal('woolshop', 'new', item, pref);
+  }
+
+  // ---- 🧸 暖暖玩具店 (Hands-on Toy Craft Workbench: 组装 -> 上色 -> 贴装饰 -> 选晾衣架定价) ----
+  function openToyCraftBench(preferredSlot = null) {
+    const pet = currentPet();
+    if (pet.isSleeping) { showToast(`${pet.name} 正在睡觉，先叫醒它来做玩具吧！`); return; }
+    if (pet.outingEndAt > 0) { showToast(`${pet.name} 外出寻宝中，点「叫它回来」就能回来做玩具！`); return; }
+    if (state.toyRacks.every(Boolean)) {
+      showToast('4 个晾衣架都挂满玩具啦！先卖掉一个或点架子取下再做新玩具吧');
+      return;
+    }
+    if (preferredSlot !== null) toyCraft.preferredSlot = preferredSlot;
+    toyCraftOpen = true;
+    toyCraftFx = [];
+    document.getElementById('toyCraftModal').classList.add('open');
+    updateToyCraftModalUI();
+  }
+
+  function closeToyCraftBench() {
+    toyCraftOpen = false;
+    document.getElementById('toyCraftModal').classList.remove('open');
+  }
+
+  function spawnToyCraftFx(x, y, emoji, count = 6) {
+    for (let i = 0; i < count; i++) {
+      toyCraftFx.push({
+        x, y,
+        vx: (Math.random() - 0.5) * 140,
+        vy: -40 - Math.random() * 85,
+        emoji,
+        life: 0.55 + Math.random() * 0.25
+      });
+    }
+  }
+
+  function pickToyStyle(styleId) {
+    if (toyCraft.step !== 0) return;
+    toyCraft.chosenStyle = styleId;
+    playTone([500], 0.05, 'sine', 0.06);
+    updateToyCraftModalUI();
+  }
+
+  function doToyAssemble(bx = 260, by = 115) {
+    if (toyCraft.step !== 0) return;
+    toyCraft.assembleCount += 1;
+    toyCraft.craftFlash = 0.26;
+    playTone([560 + toyCraft.assembleCount * 90], 0.06, 'triangle', 0.07);
+    spawnToyCraftFx(bx, by, '🔨', 5);
+    if (toyCraft.assembleCount >= 4) {
+      toyCraft.step = 1;
+      spawnToyCraftFx(260, 115, '✨', 8);
+      showToast('🔨 玩具组装好啦！下一步给它涂上漂亮的颜色吧！');
+    }
+    updateToyCraftModalUI();
+  }
+
+  function pickToyColor(colorId) {
+    if (toyCraft.step !== 1) return;
+    toyCraft.chosenColor = colorId;
+    playTone([540, 660], 0.07, 'sine', 0.07);
+    spawnToyCraftFx(260, 115, '🎨', 6);
+    updateToyCraftModalUI();
+  }
+
+  function confirmToyColor() {
+    if (toyCraft.step !== 1) return;
+    if (!toyCraft.chosenColor) {
+      showToast('请先选择一种颜料颜色哦！');
+      return;
+    }
+    toyCraft.step = 2;
+    SFX.bath();
+    spawnToyCraftFx(260, 115, '✨', 8);
+    updateToyCraftModalUI();
+  }
+
+  function pickToyCharm(charmId) {
+    if (toyCraft.step !== 2) return;
+    toyCraft.chosenCharm = charmId;
+    playTone([580], 0.05, 'sine', 0.06);
+    updateToyCraftModalUI();
+  }
+
+  function addToyDecoSpot(bx, by) {
+    if (toyCraft.step !== 2) return;
+    const chObj = TOY_CRAFT_CHARMS.find(c => c.id === toyCraft.chosenCharm) || TOY_CRAFT_CHARMS[0];
+    const cx = Math.max(170, Math.min(350, bx));
+    const cy = Math.max(55, Math.min(175, by));
+    toyCraft.decoMarks.push({ x: cx, y: cy, emoji: chObj.emoji, charmId: chObj.id });
+    playTone([700 + (toyCraft.decoMarks.length % 5) * 65], 0.04, 'sine', 0.05);
+    spawnToyCraftFx(cx, cy, chObj.emoji, 4);
+    updateToyCraftModalUI();
+  }
+
+  function clearToyDeco() {
+    if (toyCraft.step !== 2) return;
+    toyCraft.decoMarks = [];
+    updateToyCraftModalUI();
+  }
+
+  function finishToyDeco() {
+    if (toyCraft.step !== 2) return;
+    if (toyCraft.decoMarks.length < 4) {
+      showToast('请在玩具上至少贴 4 个小装饰再完成哦！');
+      return;
+    }
+    toyCraft.step = 3;
+    SFX.play();
+    spawnToyCraftFx(260, 115, '✨', 10);
+    updateToyCraftModalUI();
+  }
+
+  function finishAndPlaceToy() {
+    if (toyCraft.step !== 3) {
+      showToast('请先完成组装、上色和贴装饰！');
+      return;
+    }
+    const st = TOY_CRAFT_STYLES.find(s => s.id === toyCraft.chosenStyle) || TOY_CRAFT_STYLES[0];
+    const col = WOOL_COLORS.find(c => c.id === toyCraft.chosenColor) || WOOL_COLORS[1];
+    const chObj = TOY_CRAFT_CHARMS.find(c => c.id === toyCraft.chosenCharm) || TOY_CRAFT_CHARMS[0];
+    const item = {
+      id: 'toy_' + Date.now(),
+      styleId: st.id,
+      styleName: st.name,
+      styleEmoji: st.emoji,
+      colorId: col.id,
+      colorName: col.name,
+      colorHex: col.hex,
+      colorDark: col.dark,
+      patternId: chObj.id,
+      patternEmoji: chObj.emoji,
+      patternName: chObj.name,
+      basePrice: st.basePrice,
+      price: st.basePrice,
+      marks: toyCraft.decoMarks.slice(0, 8).map(m => ({ rx: (m.x - 260) / 140, ry: (m.y - 112) / 100, emoji: m.emoji }))
+    };
+    const pref = toyCraft.preferredSlot;
+    closeToyCraftBench();
+    openRackPriceModal('toyshop', 'new', item, pref);
+  }
+
+  function updateToyCraftModalUI() {
+    const st = TOY_CRAFT_STYLES.find(s => s.id === toyCraft.chosenStyle) || TOY_CRAFT_STYLES[0];
+    document.getElementById('toyCraftModalTitle').textContent = `🧸 制作玩具【${st.emoji} ${st.name}】`;
+    for (let i = 0; i < 4; i++) {
+      const el = document.getElementById('toyStep' + i);
+      el.classList.toggle('active', toyCraft.step === i);
+      el.classList.toggle('done', toyCraft.step > i);
+    }
+    const hint = document.getElementById('toyCraftHint');
+    const optGrid = document.getElementById('toyOptionsGrid');
+    const asmBtn = document.getElementById('toyAssembleBtn');
+    const colBtn = document.getElementById('toyConfirmColorBtn');
+    const decoBtn = document.getElementById('toyDecoBtn');
+    const clrBtn = document.getElementById('toyClearDecoBtn');
+    const finBtn = document.getElementById('toyFinishDecoBtn');
+    const placeBtn = document.getElementById('toyPlaceRackBtn');
+
+    asmBtn.style.display = toyCraft.step === 0 ? '' : 'none';
+    asmBtn.textContent = `🔨 组装零件 (${toyCraft.assembleCount}/4)`;
+    colBtn.style.display = toyCraft.step === 1 ? '' : 'none';
+    colBtn.disabled = !toyCraft.chosenColor;
+    decoBtn.style.display = toyCraft.step === 2 ? '' : 'none';
+    decoBtn.textContent = `✨ 贴一个装饰 (${Math.min(4, toyCraft.decoMarks.length)}/4)`;
+    clrBtn.style.display = toyCraft.step === 2 ? '' : 'none';
+    finBtn.style.display = toyCraft.step === 2 ? '' : 'none';
+    finBtn.disabled = toyCraft.decoMarks.length < 4;
+    placeBtn.style.display = toyCraft.step === 3 ? '' : 'none';
+
+    if (toyCraft.step === 0) {
+      hint.textContent = '🔨 第一步：先挑选想做的玩具款式，再在工坊画布上点击或划动组装 4 次！';
+      optGrid.style.display = 'flex';
+      optGrid.innerHTML = TOY_CRAFT_STYLES.map(s =>
+        `<button class="tailor-opt-btn ${toyCraft.chosenStyle === s.id ? 'selected' : ''}" data-toy-style="${s.id}">${s.emoji} ${s.name} (参考${s.basePrice}🪙)${toyCraft.chosenStyle === s.id ? ' ✓' : ''}</button>`
+      ).join('');
+    } else if (toyCraft.step === 1) {
+      hint.textContent = '🎨 第二步：点击下方颜料给玩具涂上漂亮的颜色！';
+      optGrid.style.display = 'flex';
+      optGrid.innerHTML = WOOL_COLORS.map(c =>
+        `<button class="tailor-opt-btn ${toyCraft.chosenColor === c.id ? 'selected' : ''}" data-toy-color="${c.id}"><span class="color-dot" style="background:${c.hex};"></span>${c.name}${toyCraft.chosenColor === c.id ? ' ✓' : ''}</button>`
+      ).join('');
+    } else if (toyCraft.step === 2) {
+      hint.textContent = '✨ 第三步：选好可爱小挂件，在玩具上点击或拖动贴满至少 4 个装饰！';
+      optGrid.style.display = 'flex';
+      optGrid.innerHTML = TOY_CRAFT_CHARMS.map(p =>
+        `<button class="tailor-opt-btn ${toyCraft.chosenCharm === p.id ? 'selected' : ''}" data-toy-charm="${p.id}">${p.emoji} ${p.name}${toyCraft.chosenCharm === p.id ? ' ✓' : ''}</button>`
+      ).join('');
+    } else {
+      hint.textContent = '🪝 玩具做好啦！点击画布或「选择晾衣架并定价」上架售卖吧！';
+      optGrid.style.display = 'none';
+    }
+  }
+
+  // ---- 🪝 晾衣架摆放与自主定价弹窗 (羊毛衣店 & 玩具店通用) ----
+  function openRackPriceModal(shopType, mode, item, preferredSlot = null) {
+    const racks = getShopRacks(shopType);
+    let initSlot = 0;
+    if (mode === 'edit' && preferredSlot !== null) {
+      initSlot = preferredSlot;
+    } else if (preferredSlot !== null && !racks[preferredSlot]) {
+      initSlot = preferredSlot;
+    } else {
+      const firstEmpty = racks.findIndex(x => !x);
+      initSlot = firstEmpty >= 0 ? firstEmpty : 0;
+    }
+    rackPriceCtx = {
+      open: true,
+      shopType,
+      mode,
+      editFromSlot: mode === 'edit' ? initSlot : -1,
+      selectedSlot: initSlot,
+      item: Object.assign({}, item)
+    };
+    const titleEl = document.getElementById('rackPriceModalTitle');
+    titleEl.textContent = mode === 'edit'
+      ? `🏷️ 调整 ${initSlot + 1}号晾衣架位置与价格`
+      : (shopType === 'toyshop' ? '🪝 把玩具挂到晾衣架并定价' : '🪝 把羊毛衣挂到晾衣架并定价');
+    document.getElementById('rackPriceItemSummary').textContent =
+      `${item.styleEmoji} ${item.colorName}·${item.patternEmoji}${item.patternName}·${item.styleName} ｜ 参考价：${item.basePrice} 🪙`;
+    const priceInput = document.getElementById('rackPriceInput');
+    const priceRange = document.getElementById('rackPriceRange');
+    priceInput.value = item.price;
+    priceRange.value = Math.min(500, Math.max(30, item.price));
+    document.getElementById('removeRackItemBtn').style.display = mode === 'edit' ? '' : 'none';
+    document.getElementById('confirmRackPriceBtn').textContent = mode === 'edit' ? '✅ 保存修改' : '✅ 挂上晾衣架开卖';
+    renderRackSlotGrid();
+    updateRackPriceTip();
+    document.getElementById('rackPriceModal').classList.add('open');
+  }
+
+  function closeRackPriceModal() {
+    rackPriceCtx.open = false;
+    document.getElementById('rackPriceModal').classList.remove('open');
+  }
+
+  function renderRackSlotGrid() {
+    const racks = getShopRacks(rackPriceCtx.shopType);
+    const grid = document.getElementById('rackSlotGrid');
+    grid.innerHTML = racks.map((slotItem, idx) => {
+      const isSelf = rackPriceCtx.mode === 'edit' && idx === rackPriceCtx.editFromSlot;
+      const occupiedByOther = !!slotItem && !isSelf;
+      const isSelected = idx === rackPriceCtx.selectedSlot;
+      const statusText = occupiedByOther
+        ? `已挂：${slotItem.styleEmoji}${slotItem.styleName} (${slotItem.price}🪙)`
+        : isSelf ? '当前所在晾衣架' : '空位 · 可挂放';
+      return `<button class="rack-slot-btn ${isSelected ? 'selected' : ''} ${occupiedByOther ? 'occupied' : ''}" data-pick-rack="${idx}" ${occupiedByOther ? 'disabled' : ''}>🪝 ${idx + 1}号晾衣架<br><span style="font-size:11px;font-weight:600;opacity:.85;">${statusText}</span></button>`;
+    }).join('');
+  }
+
+  function updateRackPriceTip() {
+    const item = rackPriceCtx.item;
+    if (!item) return;
+    const p = Math.max(30, Math.min(600, Number(document.getElementById('rackPriceInput').value) || item.basePrice));
+    const tip = document.getElementById('rackPriceTip');
+    if (p <= item.basePrice * 0.95) {
+      tip.style.color = '#2f855a';
+      tip.textContent = `🟢 亲民价（低于参考价 ${item.basePrice}🪙）：猫客人看到会直接开心买下！`;
+    } else if (p <= item.basePrice * 1.18) {
+      tip.style.color = '#b7791f';
+      tip.textContent = `🟡 合理价（接近参考价 ${item.basePrice}🪙）：多数猫客人接受，部分会小幅还价`;
+    } else {
+      tip.style.color = '#c53030';
+      tip.textContent = `🟠 偏高价（高于参考价 ${item.basePrice}🪙）：猫客人觉得太贵时会自动向你还价哦！`;
+    }
+  }
+
+  function confirmRackPlacement() {
+    if (!rackPriceCtx.open || !rackPriceCtx.item) return;
+    const racks = getShopRacks(rackPriceCtx.shopType);
+    const slot = rackPriceCtx.selectedSlot;
+    const isSelf = rackPriceCtx.mode === 'edit' && slot === rackPriceCtx.editFromSlot;
+    if (racks[slot] && !isSelf) {
+      showToast('这个晾衣架已经挂了商品，请选一个空架子哦！');
+      return;
+    }
+    const price = Math.max(30, Math.min(600, Math.round(Number(document.getElementById('rackPriceInput').value) || rackPriceCtx.item.basePrice)));
+    rackPriceCtx.item.price = price;
+    if (rackPriceCtx.mode === 'edit' && rackPriceCtx.editFromSlot >= 0 && rackPriceCtx.editFromSlot !== slot) {
+      racks[rackPriceCtx.editFromSlot] = null;
+      const v = shopVisitors[rackPriceCtx.shopType];
+      if (v.slotIdx === rackPriceCtx.editFromSlot) v.slotIdx = slot;
+    }
+    racks[slot] = rackPriceCtx.item;
+
+    // If visitor is currently inspecting this slot, re-evaluate their price reaction
+    const v = shopVisitors[rackPriceCtx.shopType];
+    if (v.customer && v.slotIdx === slot && (v.phase === 'offer' || v.phase === 'haggle')) {
+      if (price <= v.maxWilling) {
+        v.phase = 'offer';
+        v.offerPrice = price;
+        v.speech = `😍 改完价啦！${price}🪙 很划算，我直接买下！`;
+      } else {
+        v.phase = 'haggle';
+        v.offerPrice = Math.max(25, Math.min(price - 5, Math.round((v.maxWilling * 0.92) / 5) * 5));
+        v.speech = `😅 ${price}🪙 还是有点贵… ${v.offerPrice}🪙 卖给我好不好？`;
+      }
+    }
+
+    if (rackPriceCtx.mode === 'new') {
+      if (rackPriceCtx.shopType === 'woolshop') resetWoolDraft(null);
+      else resetToyDraft(null);
+      showToast(`🪝 已把【${rackPriceCtx.item.styleName}】挂到 ${slot + 1}号晾衣架，定价 ${price} 🪙！等待猫客人来看货~`);
+      addLog(`在${rackPriceCtx.shopType === 'toyshop' ? '暖暖玩具店' : '暖暖羊毛衣店'}挂上架了【${rackPriceCtx.item.colorName}${rackPriceCtx.item.styleName}】，定价 ${price} 金币。`);
+    } else {
+      showToast(`🏷️ 已更新 ${slot + 1}号晾衣架【${rackPriceCtx.item.styleName}】售价为 ${price} 🪙！`);
+    }
+
+    if (v.phase === 'idle') {
+      v.cooldown = 1.5;
+    }
+    SFX.coin();
+    closeRackPriceModal();
+    saveState();
+    renderAll();
+  }
+
+  function removeRackItem() {
+    if (!rackPriceCtx.open || rackPriceCtx.mode !== 'edit') return;
+    const racks = getShopRacks(rackPriceCtx.shopType);
+    const slot = rackPriceCtx.editFromSlot;
+    const removed = racks[slot];
+    if (!removed) return;
+    racks[slot] = null;
+    const v = shopVisitors[rackPriceCtx.shopType];
+    if (v.slotIdx === slot) {
+      v.customer = null;
+      v.slotIdx = -1;
+      v.phase = 'idle';
+      v.cooldown = 1.5;
+    }
+    showToast(`🗑️ 已从 ${slot + 1}号晾衣架取下【${removed.styleName}】`);
+    closeRackPriceModal();
+    saveState();
+    renderAll();
+  }
+
+  // ---- 💰 猫客人购买与还价处理 (同意 / 不同意) ----
+  function acceptShopDeal(shopType) {
+    const v = shopVisitors[shopType];
+    const racks = getShopRacks(shopType);
+    if (!v.customer || (v.phase !== 'offer' && v.phase !== 'haggle')) {
+      showToast('目前还没有猫客人出价哦！');
+      return;
+    }
+    const item = racks[v.slotIdx];
+    if (!item) {
+      v.phase = 'idle';
+      v.customer = null;
+      return;
+    }
+    const finalPrice = v.phase === 'haggle' ? v.offerPrice : item.price;
+    const pet = currentPet();
+    const anim = currentAnim();
+    const r = grantReward(pet, state.activePetIndex, 24, finalPrice);
+    pet.stats.mood = clamp(pet.stats.mood + 6);
+    advanceQuest('mood90', 0);
+
+    racks[v.slotIdx] = null;
+    v.phase = 'happy';
+    v.cooldown = 1.8;
+    v.speech = v.offerPrice < item.price ? `🎉 谢谢老板爽快让价！${finalPrice}🪙 拿走啦！` : `😍 太值啦！${finalPrice}🪙 成交！`;
+    anim.happyTimer = 1.3;
+    anim.bounce = 1.0;
+
+    SFX.coin();
+    spawnParticles('🪙', 10, 0.78, 0.48);
+    spawnFloatText(`成交 +${r.coins}🪙`, '#d98a00', 0.76, 0.34);
+    const shopLabel = shopType === 'toyshop' ? '暖暖玩具店' : '暖暖羊毛衣店';
+    showToast(`💰 ${v.customer.name} 以 ${r.coins} 金币买走了【${item.colorName}${item.styleName}】！`);
+    addLog(`${v.customer.name} 在${shopLabel}以 ${r.coins} 金币买走了【${item.colorName}${item.styleName}】！`);
+    saveState();
+    renderAll();
+  }
+
+  function rejectShopHaggle(shopType) {
+    const v = shopVisitors[shopType];
+    const racks = getShopRacks(shopType);
+    if (!v.customer || v.phase !== 'haggle') {
+      showToast('这位猫客人没有还价哦，直接同意成交即可！');
+      return;
+    }
+    const item = racks[v.slotIdx];
+    if (!item) return;
+
+    // Small chance customer reluctantly accepts original price if not outrageously overpriced
+    if (item.price <= v.maxWilling * 1.22 && Math.random() < 0.35) {
+      v.phase = 'offer';
+      v.offerPrice = item.price;
+      v.speech = `🥹 好吧好吧实在太喜欢了！那我原价 ${item.price}🪙 买下！`;
+      SFX.play();
+      showToast(`✨ 你坚持不降价，${v.customer.name} 犹豫了一下决定按原价 ${item.price}🪙 买下！点「同意成交」收钱吧！`);
+    } else {
+      v.phase = 'left';
+      v.cooldown = 1.8;
+      v.speech = `😿 ${item.price}🪙 还是太贵了买不起喵…下次再来！`;
+      SFX.warn();
+      spawnFloatText('还价未成 😿', '#e05a5a', 0.76, 0.36);
+      showToast(`😿 你拒绝了还价，${v.customer.name} 觉得太贵离开了（商品仍挂在架上，可点架子调低价格或等下位客人）`);
+    }
+    renderQuickActions();
+  }
+
+  // ---- 🏥 暖暖宠物医院：接诊（买药/打针/住院可多选）、买药小弹窗、住院喂食与出院 ----
+  function openPharmacyModal() {
+    renderPharmacyModal();
+    document.getElementById('pharmacyModal').classList.add('open');
+  }
+
+  function closePharmacyModal() {
+    document.getElementById('pharmacyModal').classList.remove('open');
+  }
+
+  function renderPharmacyModal() {
+    if (!state.bag.meds) state.bag.meds = { med_pill: 0, med_shot: 0, med_meal: 0 };
+    document.getElementById('pharmacyCoinsInfo').textContent = `💰 当前金币：${state.coins} 🪙（购买后自动存入医院药柜）`;
+    document.getElementById('pharmacyList').innerHTML = HOSPITAL_MEDS.map(m => {
+      const cnt = state.bag.meds[m.id] || 0;
+      return `
+        <div class="pharma-item">
+          <div>
+            <div style="font-weight:800;font-size:13.5px;color:#1e5c45;">${m.emoji} ${m.name} <span style="font-size:12px;color:#2f9e73;">(库存 ${cnt})</span></div>
+            <div style="font-size:11.5px;color:var(--muted);margin-top:2px;">${m.desc}</div>
+          </div>
+          <div style="display:flex;gap:5px;flex-shrink:0;">
+            <button class="btn-sm" style="background:#3d8ed6;padding:5px 8px;" data-buy-med="${m.id}" data-buy-qty="1">买1 (${m.price}🪙)</button>
+            <button class="btn-sm green" style="padding:5px 8px;" data-buy-med="${m.id}" data-buy-qty="5">买5 (${m.price * 5}🪙)</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function buyHospitalMed(medId, qty = 1) {
+    const spec = HOSPITAL_MEDS.find(m => m.id === medId);
+    if (!spec) return;
+    const cost = spec.price * qty;
+    if (state.coins < cost) {
+      showToast(`金币不足！购买 ${qty} 份【${spec.name}】需要 ${cost} 🪙`);
+      SFX.warn();
+      return;
+    }
+    state.coins -= cost;
+    if (!state.bag.meds) state.bag.meds = { med_pill: 0, med_shot: 0, med_meal: 0 };
+    state.bag.meds[medId] = (state.bag.meds[medId] || 0) + qty;
+    SFX.coin();
+    showToast(`💊 已购入 ${spec.emoji} ${spec.name} ×${qty}（花费 ${cost} 🪙）！`);
+    saveState();
+    renderAll();
+    renderPharmacyModal();
+    if (document.getElementById('hospitalTreatModal').classList.contains('open')) {
+      updateHospitalTreatUI();
+    }
+  }
+
+  function openHospitalTreatModal() {
+    if (!hospitalClinic.patient || hospitalClinic.mood === 'happy') {
+      spawnHospitalPatient(false);
+    }
+    const pet = currentPet();
+    if (pet.isSleeping) { showToast(`${pet.name} 正在睡觉，先叫醒它来当小医生吧！`); return; }
+    if (pet.outingEndAt > 0) { showToast(`${pet.name} 外出寻宝中，点「叫它回来」就能接诊！`); return; }
+    if (!state.bag.meds) state.bag.meds = createEmptyMeds();
+    document.getElementById('hospCheckMed').checked = true;
+    document.getElementById('hospCheckShot').checked = false;
+    document.getElementById('hospCheckWard').checked = false;
+    populateHospitalSelects(true);
+    updateHospitalTreatUI();
+    document.getElementById('hospitalTreatModal').classList.add('open');
+  }
+
+  function populateHospitalSelects(autoPickStocked = false) {
+    if (!state.bag.meds) state.bag.meds = createEmptyMeds();
+    const medSel = document.getElementById('hospMedSelect');
+    const shotSel = document.getElementById('hospShotSelect');
+    const prevMed = medSel.value;
+    const prevShot = shotSel.value;
+
+    const oralMeds = HOSPITAL_MEDS.filter(m => m.kind === 'oral');
+    medSel.innerHTML = oralMeds.map(m =>
+      `<option value="${m.id}">${m.emoji} ${m.name}（库存 ${state.bag.meds[m.id] || 0} · 诊费 +${m.fee}🪙）</option>`
+    ).join('');
+    if (autoPickStocked) {
+      const stocked = oralMeds.find(m => (state.bag.meds[m.id] || 0) > 0);
+      medSel.value = stocked ? stocked.id : oralMeds[0].id;
+    } else if (prevMed) {
+      medSel.value = prevMed;
+    }
+
+    const shotMeds = HOSPITAL_MEDS.filter(m => m.kind === 'shot');
+    shotSel.innerHTML = shotMeds.map(m =>
+      `<option value="${m.id}">${m.emoji} ${m.name}（库存 ${state.bag.meds[m.id] || 0} · 诊费 +${m.fee}🪙）</option>`
+    ).join('');
+    if (autoPickStocked) {
+      const stockedS = shotMeds.find(m => (state.bag.meds[m.id] || 0) > 0);
+      shotSel.value = stockedS ? stockedS.id : shotMeds[0].id;
+    } else if (prevShot) {
+      shotSel.value = prevShot;
+    }
+  }
+
+  function closeHospitalTreatModal() {
+    document.getElementById('hospitalTreatModal').classList.remove('open');
+  }
+
+  function updateHospitalTreatUI() {
+    if (!hospitalClinic.patient) spawnHospitalPatient(false);
+    if (!state.bag.meds) state.bag.meds = createEmptyMeds();
+    populateHospitalSelects(false);
+    const p = hospitalClinic.patient;
+    const sym = hospitalClinic.symptom;
+    document.getElementById('hospitalTreatTitle').textContent = `🩺 接诊【${p.name}】`;
+    document.getElementById('hospitalPatientInfo').textContent = `${sym.emoji} ${p.name}：${sym.name}（${sym.tip}）`;
+
+    const cMed = document.getElementById('hospCheckMed').checked;
+    const cShot = document.getElementById('hospCheckShot').checked;
+    const cWard = document.getElementById('hospCheckWard').checked;
+    document.getElementById('hospOptMedCard').classList.toggle('checked', cMed);
+    document.getElementById('hospOptShotCard').classList.toggle('checked', cShot);
+    document.getElementById('hospOptWardCard').classList.toggle('checked', cWard);
+
+    const medId = document.getElementById('hospMedSelect').value || 'med_pill';
+    const shotId = document.getElementById('hospShotSelect').value || 'med_shot';
+    const medSpec = HOSPITAL_MEDS.find(m => m.id === medId) || HOSPITAL_MEDS[0];
+    const shotSpec = HOSPITAL_MEDS.find(m => m.id === shotId) || HOSPITAL_MEDS.find(m => m.kind === 'shot');
+    const medCnt = state.bag.meds[medSpec.id] || 0;
+    const shotCnt = state.bag.meds[shotSpec.id] || 0;
+    const emptyBeds = state.hospitalBeds.filter(b => !b).length;
+
+    const medBadge = document.getElementById('hospMedStockBadge');
+    medBadge.textContent = medCnt > 0 ? `库存 ${medCnt}` : '缺药！需购买';
+    medBadge.style.color = medCnt > 0 ? '#2f855a' : '#c53030';
+    const shotBadge = document.getElementById('hospShotStockBadge');
+    shotBadge.textContent = shotCnt > 0 ? `库存 ${shotCnt}` : '缺针！需购买';
+    shotBadge.style.color = shotCnt > 0 ? '#2f855a' : '#c53030';
+    const bedBadge = document.getElementById('hospBedStockBadge');
+    bedBadge.textContent = emptyBeds > 0 ? `空床 ${emptyBeds}/2` : '病床已满';
+    bedBadge.style.color = emptyBeds > 0 ? '#2f855a' : '#c53030';
+
+    const estNow = (cMed ? medSpec.fee : 0) + (cShot ? shotSpec.fee : 0);
+    const estWard = cWard ? 185 : 0;
+    const estEl = document.getElementById('hospTreatEstimate');
+    if (!cMed && !cShot && !cWard) {
+      estEl.textContent = '⚠️ 请至少勾选一项治疗方案（可单选、多选或全选）';
+    } else {
+      const parts = [];
+      if (estNow > 0) parts.push(`当场诊费 +${estNow}🪙`);
+      if (estWard > 0) parts.push(`住院康复出院再得 +${estWard}🪙（需喂食 2 次）`);
+      estEl.textContent = `💰 预计收益：${parts.join(' ＋ ')}`;
+    }
+    document.getElementById('confirmHospitalTreatBtn').textContent = cShot ? '💉 进入打针小弹窗' : '✅ 确认执行治疗';
+  }
+
+  function executeHospitalTreat() {
+    if (!hospitalClinic.patient) return;
+    if (!state.bag.meds) state.bag.meds = createEmptyMeds();
+    const cMed = document.getElementById('hospCheckMed').checked;
+    const cShot = document.getElementById('hospCheckShot').checked;
+    const cWard = document.getElementById('hospCheckWard').checked;
+    const medId = document.getElementById('hospMedSelect').value || 'med_pill';
+    const shotId = document.getElementById('hospShotSelect').value || 'med_shot';
+    const medSpec = HOSPITAL_MEDS.find(m => m.id === medId) || HOSPITAL_MEDS[0];
+    const shotSpec = HOSPITAL_MEDS.find(m => m.id === shotId) || HOSPITAL_MEDS.find(m => m.kind === 'shot');
+
+    if (!cMed && !cShot && !cWard) {
+      showToast('请至少选择买药、打针或住院中的一项！');
+      return;
+    }
+    if (cMed && (state.bag.meds[medSpec.id] || 0) <= 0) {
+      showToast(`${medSpec.emoji} 缺少【${medSpec.name}】！请先在买药弹窗中采购哦`);
+      openPharmacyModal();
+      return;
+    }
+    if (cShot && (state.bag.meds[shotSpec.id] || 0) <= 0) {
+      showToast(`${shotSpec.emoji} 缺少【${shotSpec.name}】！请先在买药弹窗中采购哦`);
+      openPharmacyModal();
+      return;
+    }
+    const freeBedIdx = state.hospitalBeds.findIndex(b => !b);
+    if (cWard && freeBedIdx === -1) {
+      showToast('🛏️ 2 张住院病床都住满啦！先喂食让住院猫康复出院吧');
+      return;
+    }
+
+    const plan = { cMed, medId: medSpec.id, cShot, shotId: shotSpec.id, cWard };
+    closeHospitalTreatModal();
+
+    // If injection is checked, open the hands-on Injection Mini-Popup first!
+    if (cShot) {
+      openInjectionModal(plan);
+    } else {
+      finalizeHospitalPlan(plan);
+    }
+  }
+
+  // ---- 💉 亲手打针小弹窗 (消毒 -> 抽药 -> 推注 -> 贴创可贴) ----
+  function openInjectionModal(plan) {
+    const shotSpec = HOSPITAL_MEDS.find(m => m.id === plan.shotId) || HOSPITAL_MEDS.find(m => m.kind === 'shot');
+    injectionGame = {
+      open: true,
+      step: 0,
+      count: 0,
+      pendingPlan: plan,
+      shotSpec,
+      flash: 0,
+      fx: []
+    };
+    document.getElementById('injectionModal').classList.add('open');
+    updateInjectionModalUI();
+  }
+
+  function closeInjectionModal() {
+    injectionGame.open = false;
+    document.getElementById('injectionModal').classList.remove('open');
+  }
+
+  function spawnInjectionFx(x, y, emoji, count = 5) {
+    for (let i = 0; i < count; i++) {
+      injectionGame.fx.push({
+        x, y,
+        vx: (Math.random() - 0.5) * 130,
+        vy: -35 - Math.random() * 80,
+        emoji,
+        life: 0.55 + Math.random() * 0.25
+      });
+    }
+  }
+
+  function updateInjectionModalUI() {
+    const p = hospitalClinic.patient;
+    const sp = injectionGame.shotSpec;
+    document.getElementById('injectionModalTitle').textContent = `💉 给【${p ? p.name : '猫客人'}】打 ${sp ? sp.name : '营养针'}`;
+    document.getElementById('injectionInfo').textContent =
+      `使用针剂：${sp ? sp.emoji + ' ' + sp.name : '退烧营养针'}（打针诊费 +${sp ? sp.fee : 135}🪙）`;
+    for (let i = 0; i < 4; i++) {
+      const el = document.getElementById('injStep' + i);
+      el.classList.toggle('active', injectionGame.step === i);
+      el.classList.toggle('done', injectionGame.step > i);
+    }
+    const hint = document.getElementById('injectionHint');
+    const btn = document.getElementById('injActionBtn');
+    if (injectionGame.step === 0) {
+      hint.textContent = '🧴 第一步：点击猫咪肩膀的消毒点，用酒精棉球轻轻擦拭 3 次！';
+      btn.textContent = `🧴 酒精消毒 (${injectionGame.count}/3)`;
+      btn.style.background = '#3d8ed6';
+    } else if (injectionGame.step === 1) {
+      hint.textContent = '🧪 第二步：点击针管把药水抽满（3 次）！';
+      btn.textContent = `🧪 抽取药液 (${injectionGame.count}/3)`;
+      btn.style.background = '#7a68d6';
+    } else if (injectionGame.step === 2) {
+      hint.textContent = '💉 第三步：点击猫咪轻轻推注药液（4 次），动作轻一点猫猫就不疼哦！';
+      btn.textContent = `💉 轻轻推注 (${injectionGame.count}/4)`;
+      btn.style.background = '#2f9e73';
+    } else {
+      hint.textContent = '🩹 第四步：打针完成！点击给猫客人贴上可爱创可贴并结算诊费！';
+      btn.textContent = '🩹 贴创可贴并完成';
+      btn.style.background = '#e6932e';
+    }
+  }
+
+  function stepInjectionInteract(bx = 260, by = 115) {
+    if (!injectionGame.open) return;
+    injectionGame.flash = 0.25;
+    if (injectionGame.step === 0) {
+      injectionGame.count += 1;
+      playTone([540 + injectionGame.count * 70], 0.06, 'sine', 0.06);
+      spawnInjectionFx(bx, by, '🫧', 5);
+      if (injectionGame.count >= 3) {
+        injectionGame.step = 1;
+        injectionGame.count = 0;
+        spawnInjectionFx(260, 115, '✨', 7);
+      }
+    } else if (injectionGame.step === 1) {
+      injectionGame.count += 1;
+      playTone([600 + injectionGame.count * 80], 0.06, 'triangle', 0.07);
+      spawnInjectionFx(bx, by, '💧', 5);
+      if (injectionGame.count >= 3) {
+        injectionGame.step = 2;
+        injectionGame.count = 0;
+        spawnInjectionFx(260, 115, '✨', 7);
+      }
+    } else if (injectionGame.step === 2) {
+      injectionGame.count += 1;
+      playTone([680 + injectionGame.count * 75], 0.07, 'sine', 0.07);
+      spawnInjectionFx(bx, by, '💖', 5);
+      if (injectionGame.count >= 4) {
+        injectionGame.step = 3;
+        injectionGame.count = 0;
+        SFX.play();
+        spawnInjectionFx(260, 115, '⭐', 9);
+      }
+    } else {
+      const plan = injectionGame.pendingPlan;
+      closeInjectionModal();
+      finalizeHospitalPlan(plan);
+      return;
+    }
+    updateInjectionModalUI();
+  }
+
+  function finalizeHospitalPlan(plan) {
+    if (!hospitalClinic.patient || !plan) return;
+    if (!state.bag.meds) state.bag.meds = createEmptyMeds();
+    const { cMed, medId, cShot, shotId, cWard } = plan;
+    const medSpec = HOSPITAL_MEDS.find(m => m.id === medId) || HOSPITAL_MEDS[0];
+    const shotSpec = HOSPITAL_MEDS.find(m => m.id === shotId) || HOSPITAL_MEDS.find(m => m.kind === 'shot');
+    const freeBedIdx = state.hospitalBeds.findIndex(b => !b);
+    if (cWard && freeBedIdx === -1) {
+      showToast('🛏️ 住院病床已满！');
+      return;
+    }
+
+    const p = hospitalClinic.patient;
+    const sym = hospitalClinic.symptom;
+    let instantCoins = 0;
+    let instantXp = 0;
+    const actions = [];
+
+    if (cMed && (state.bag.meds[medSpec.id] || 0) > 0) {
+      state.bag.meds[medSpec.id] -= 1;
+      instantCoins += medSpec.fee;
+      instantXp += 15;
+      actions.push(`${medSpec.emoji}开了${medSpec.name}`);
+    }
+    if (cShot && (state.bag.meds[shotSpec.id] || 0) > 0) {
+      state.bag.meds[shotSpec.id] -= 1;
+      instantCoins += shotSpec.fee;
+      instantXp += 20;
+      actions.push(`${shotSpec.emoji}亲手打了${shotSpec.name}`);
+    }
+    if (cWard) {
+      state.hospitalBeds[freeBedIdx] = {
+        id: 'bed_' + Date.now(),
+        name: p.name,
+        coat: p.coat,
+        ear: p.ear,
+        eye: p.eye,
+        scarf: p.scarf,
+        symptom: sym.name,
+        fedCount: 0,
+        needFeed: 2,
+        recovery: 20,
+        fee: 185,
+        hadMed: cMed,
+        hadShot: cShot
+      };
+      actions.push(`🛏️住进${freeBedIdx + 1}号病床`);
+    }
+
+    const pet = currentPet();
+    const anim = currentAnim();
+    let earned = 0;
+    if (instantCoins > 0) {
+      const r = grantReward(pet, state.activePetIndex, instantXp, instantCoins);
+      earned = r.coins;
+    }
+    pet.stats.mood = clamp(pet.stats.mood + 6);
+    anim.happyTimer = 1.2;
+    anim.bounce = 0.9;
+
+    SFX.coin();
+    spawnParticles(cShot ? '💉' : (cMed ? '💊' : '🛏️'), 9, 0.72, 0.42);
+    if (earned > 0) spawnFloatText(`诊费 +${earned}🪙`, '#2f9e73', 0.72, 0.30);
+
+    hospitalClinic.mood = 'happy';
+    hospitalClinic.cooldown = 1.6;
+    hospitalClinic.speech = cWard
+      ? `🛏️ 一点也不疼！我先去${freeBedIdx + 1}号床休息，饿了记得喂我吃东西喵~`
+      : `😍 舒服多了！谢谢小猫医生，付诊费 ${earned}🪙！`;
+
+    showToast(`🏥 已为【${p.name}】${actions.join('、')}${earned > 0 ? `，当场收诊费 ${earned} 🪙` : ''}${cWard ? '（住院后记得给它喂食哦！）' : ''}`);
+    addLog(`在宠物医院接诊【${p.name}】：${actions.join(' + ')}${earned > 0 ? `，获得 ${earned} 金币` : ''}。`);
+
+    saveState();
+    renderAll();
+  }
+
+  function feedHospitalBed(bedIdx = null) {
+    if (!state.bag.meds) state.bag.meds = { med_pill: 0, med_shot: 0, med_meal: 0 };
+    let idx = bedIdx;
+    if (idx === null) {
+      idx = state.hospitalBeds.findIndex(b => b && b.fedCount < b.needFeed);
+    }
+    if (idx === -1 || !state.hospitalBeds[idx]) {
+      showToast('目前没有饿肚子的住院猫客人哦！');
+      return;
+    }
+    const bed = state.hospitalBeds[idx];
+    if (bed.fedCount >= bed.needFeed) {
+      dischargeHospitalBed(idx);
+      return;
+    }
+
+    // Use 暖暖病号餐 first, else fall back to 普通宠物粮 / fish / crop from backpack!
+    let usedFoodLabel = '';
+    if ((state.bag.meds.med_meal || 0) > 0) {
+      state.bag.meds.med_meal -= 1;
+      usedFoodLabel = '🍲 暖暖病号餐';
+    } else if ((state.bag.foods.kibble || 0) > 0) {
+      state.bag.foods.kibble -= 1;
+      usedFoodLabel = '🥣 普通宠物粮';
+    } else if (state.fishBasket.length > 0) {
+      const f = state.fishBasket.shift();
+      usedFoodLabel = `${f.emoji} ${f.name}`;
+    } else if (state.cropBasket.length > 0) {
+      const c = state.cropBasket.shift();
+      usedFoodLabel = `${c.emoji} ${c.name}`;
+    } else {
+      showToast('🍽️ 没有可喂住院猫的食物啦！打开「💊 买药弹窗」买一份【🍲 暖暖病号餐】吧！');
+      openPharmacyModal();
+      return;
+    }
+
+    bed.fedCount += 1;
+    bed.recovery = Math.min(100, bed.fedCount >= bed.needFeed ? 100 : 60);
+    SFX.eat();
+    const rx = idx === 0 ? 0.28 : 0.72;
+    spawnParticles('🍽️', 6, rx, 0.72);
+    spawnFloatText(bed.recovery >= 100 ? '✨ 吃饱康复啦!' : `😋 好吃 (${bed.fedCount}/${bed.needFeed})`, '#e6932e', rx, 0.62);
+    showToast(`🍽️ 喂了 ${idx + 1}号病床的【${bed.name}】一份 ${usedFoodLabel}！${bed.recovery >= 100 ? '它已经完全康复，可以办理出院收钱啦！' : `还需再喂 ${bed.needFeed - bed.fedCount} 次就能康复！`}`);
+    saveState();
+    renderAll();
+  }
+
+  function dischargeHospitalBed(bedIdx = null) {
+    let idx = bedIdx;
+    if (idx === null) {
+      idx = state.hospitalBeds.findIndex(b => b && b.recovery >= 100);
+    }
+    if (idx === -1 || !state.hospitalBeds[idx]) {
+      showToast('还没有康复可以出院的住院猫客人哦（先给住院猫喂食 2 次）！');
+      return;
+    }
+    const bed = state.hospitalBeds[idx];
+    if (bed.recovery < 100) {
+      showToast(`${bed.name} 还没吃饱康复（已喂 ${bed.fedCount}/${bed.needFeed} 次），先喂它吃东西吧！`);
+      return;
+    }
+    state.hospitalBeds[idx] = null;
+    const pet = currentPet();
+    const r = grantReward(pet, state.activePetIndex, 28, bed.fee);
+    pet.stats.mood = clamp(pet.stats.mood + 8);
+    advanceQuest('mood90', 0);
+    SFX.levelup();
+    const rx = idx === 0 ? 0.28 : 0.72;
+    spawnParticles('🎉', 10, rx, 0.70);
+    spawnFloatText(`出院 +${r.coins}🪙`, '#2f9e73', rx, 0.58);
+    showToast(`🎉 【${bed.name}】吃饱喝足完全康复出院啦！支付住院费 ${r.coins} 金币！`);
+    addLog(`住院猫客人【${bed.name}】康复出院，获得住院费 ${r.coins} 金币！`);
+    saveState();
+    renderAll();
+  }
+
+  // ---- 🏫 猫猫学校：课程表、教课、互动、批作业、发试卷、批试卷、发奖励 ----
+  function openTimetableModal() {
+    renderTimetableModal();
+    document.getElementById('timetableModal').classList.add('open');
+  }
+
+  function closeTimetableModal() {
+    document.getElementById('timetableModal').classList.remove('open');
+  }
+
+  function renderTimetableModal() {
+    const doneIds = state.school.completedCourses || [];
+    document.getElementById('timetableList').innerHTML = SCHOOL_COURSES.map(c => {
+      const done = doneIds.includes(c.id);
+      return `
+        <div class="timetable-row ${done ? 'done' : ''}">
+          <div>
+            <div style="font-weight:800;font-size:13.5px;color:#5c3d0e;">${c.period} (${c.time}) · ${c.emoji} ${c.name} ${done ? '<span style="color:#2f855a;font-size:11.5px;">✅ 已上完</span>' : ''}</div>
+            <div style="font-size:11.5px;color:var(--muted);margin-top:2px;">课堂重点：${c.notes[0]}…</div>
+          </div>
+          <button class="btn-sm" style="background:${done ? '#7a8a7f' : '#d98a1c'};flex-shrink:0;" data-start-course="${c.id}">${done ? '🔁 再上一节' : '🔔 去上课'}</button>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function resetSchoolTimetable() {
+    state.school.completedCourses = [];
+    SFX.play();
+    showToast('🔄 新一天的猫猫学校课程表排好啦！');
+    renderTimetableModal();
+    saveState();
+    renderAll();
+  }
+
+  function startTeachCourse(courseId) {
+    if (state.school.dismissed) {
+      showToast(`🌇 现在已经放学啦，等 ${Math.ceil(state.school.tomorrowLeft)} 秒明天上学后再上课吧！`);
       return;
     }
     const pet = currentPet();
-    const anim = currentAnim();
-    const styleOk = woolShop.chosenStyle === woolShop.wantedStyle.id;
-    const colorOk = woolShop.chosenColor === woolShop.wantedColor.id;
-    // Check majority/used pattern matches wanted pattern
-    const patOk = woolShop.paintMarks.some(m => m.patId === woolShop.wantedPattern.id) && woolShop.chosenPattern === woolShop.wantedPattern.id;
-    const score = (styleOk ? 1 : 0) + (colorOk ? 1 : 0) + (patOk ? 1 : 0);
+    if (pet.isSleeping) { showToast(`${pet.name} 正在睡觉，先叫醒它去给小猫上课吧！`); return; }
+    if (pet.outingEndAt > 0) { showToast(`${pet.name} 外出寻宝中，点「叫它回来」就能去上课！`); return; }
+    const course = SCHOOL_COURSES.find(c => c.id === courseId) || SCHOOL_COURSES[0];
+    closeTimetableModal();
+    teachGame = {
+      open: true,
+      course,
+      step: 0,
+      noteCount: 0,
+      answeredBy: null,
+      fx: []
+    };
+    state.school.lastCourseName = `${course.emoji} ${course.name}`;
+    document.getElementById('teachModal').classList.add('open');
+    updateTeachModalUI();
+  }
 
-    if (score === 3) {
-      const earned = woolShop.wantedStyle.reward + 40;
-      woolShop.customerMood = 'happy';
-      const r = grantReward(pet, state.activePetIndex, 28, earned);
-      pet.stats.mood = clamp(pet.stats.mood + 8);
-      advanceQuest('mood90', 0);
-      SFX.coin();
-      spawnParticles('🪙', 10, 0.78, 0.45);
-      spawnFloatText(`完美定制! +${r.coins}🪙`, '#d98a00', 0.75, 0.34);
-      showToast(`😍 ${woolShop.customer.name} 穿上你定制的【${woolShop.wantedColor.name}${woolShop.wantedPattern.name}${woolShop.wantedStyle.name}】爱不释手，付款 ${r.coins} 金币！`);
-      addLog(`${pet.name} 在羊毛衣店亲手裁剪、染色并手绘出【${woolShop.wantedColor.name}${woolShop.wantedStyle.name}】，获得 ${r.coins} 金币！`);
-    } else if (score === 2) {
-      const r = grantReward(pet, state.activePetIndex, 14, 95);
-      woolShop.customerMood = 'happy';
-      SFX.coin();
-      spawnFloatText(`还不错 +${r.coins}🪙`, '#4caf78', 0.75, 0.34);
-      showToast(`😊 ${woolShop.customer.name} 觉得还不错（有一项小细节和要求不同），付款 ${r.coins} 金币`);
-      addLog(`羊毛衣店交付定制衣服（2/3 符合要求），获得 ${r.coins} 金币。`);
-    } else {
-      const r = grantReward(pet, state.activePetIndex, 8, 45);
-      woolShop.customerMood = 'confused';
-      SFX.warn();
-      spawnFloatText(`不太符合 +${r.coins}🪙`, '#e05a5a', 0.75, 0.34);
-      showToast(`😅 ${woolShop.customer.name} 想要【${woolShop.wantedColor.name}·${woolShop.wantedPattern.name}·${woolShop.wantedStyle.name}】，给了 ${r.coins} 金币工费`);
-      addLog(`羊毛衣店定制与客人要求差距较大，获得 ${r.coins} 金币。`);
+  function closeTeachModal() {
+    teachGame.open = false;
+    document.getElementById('teachModal').classList.remove('open');
+  }
+
+  function spawnTeachFx(x, y, emoji, count = 5) {
+    for (let i = 0; i < count; i++) {
+      teachGame.fx.push({
+        x, y,
+        vx: (Math.random() - 0.5) * 130,
+        vy: -35 - Math.random() * 80,
+        emoji,
+        life: 0.55 + Math.random() * 0.25
+      });
     }
+  }
 
-    woolShop.serveTimer = 1.6;
-    woolShop.step = 4;
-    anim.happyTimer = score >= 2 ? 1.4 : 0.4;
-    anim.bounce = 1.1;
-    if (tailorBenchOpen) closeTailorBench();
+  function updateTeachModalUI() {
+    if (!teachGame.course) return;
+    const c = teachGame.course;
+    document.getElementById('teachModalTitle').textContent = `📖 正在教课：${c.period} ${c.emoji} ${c.name}`;
+    document.getElementById('teachSubtitle').textContent = `讲台老师：${currentPet().name} ｜ 下面 3 位猫学生正在认真听讲！`;
+    for (let i = 0; i < 3; i++) {
+      const el = document.getElementById('teachStep' + i);
+      el.classList.toggle('active', teachGame.step === i);
+      el.classList.toggle('done', teachGame.step > i);
+    }
+    const hint = document.getElementById('teachHint');
+    const btn = document.getElementById('teachActionBtn');
+    if (teachGame.step === 0) {
+      hint.textContent = `✏️ 第一步：点击绿黑板写下本节课的 3 条重点知识 (${teachGame.noteCount}/3)！`;
+      btn.textContent = `✏️ 写重点板书 (${teachGame.noteCount}/3)`;
+      btn.style.background = '#2f9e73';
+    } else if (teachGame.step === 1) {
+      hint.textContent = `🗣️ 第二步：提问「${c.quiz}」——点击举手的小猫请它回答问题！`;
+      btn.textContent = '🙋 点名举手猫学生回答';
+      btn.style.background = '#3d8ed6';
+    } else {
+      hint.textContent = `🔔 回答太棒啦！点击下课领课时费，并收取猫学生们的课后作业！`;
+      btn.textContent = '🔔 下课领薪水 + 收作业';
+      btn.style.background = '#d98a1c';
+    }
+  }
+
+  function stepTeachInteract(bx = 260, by = 100) {
+    if (!teachGame.open || !teachGame.course) return;
+    const c = teachGame.course;
+    if (teachGame.step === 0) {
+      teachGame.noteCount += 1;
+      playTone([520 + teachGame.noteCount * 85], 0.06, 'sine', 0.07);
+      spawnTeachFx(bx, by, '✏️', 5);
+      if (teachGame.noteCount >= 3) {
+        teachGame.step = 1;
+        spawnTeachFx(260, 95, '✨', 8);
+      }
+      updateTeachModalUI();
+    } else if (teachGame.step === 1) {
+      const stu = state.school.students[Math.floor(Math.random() * state.school.students.length)];
+      teachGame.answeredBy = stu.name;
+      teachGame.step = 2;
+      SFX.play();
+      spawnTeachFx(260, 145, '⭐', 9);
+      updateTeachModalUI();
+    } else {
+      if (!state.school.completedCourses.includes(c.id)) {
+        state.school.completedCourses.push(c.id);
+      }
+      state.school.pendingHomework = Math.min(3, (state.school.pendingHomework || 0) + 1);
+      state.school.students.forEach((s, idx) => {
+        s.stars += 1;
+        s.handRaised = idx === Math.floor(Math.random() * 3);
+        s.bubble = s.handRaised ? '🙋 老师我有课后问题！' : '📝 作业写好交上来啦！';
+        s.bounce = 1.0;
+      });
+      const pet = currentPet();
+      const r = grantReward(pet, state.activePetIndex, 26, 115);
+      pet.stats.mood = clamp(pet.stats.mood + 6);
+      SFX.coin();
+      spawnParticles('⭐', 9, 0.5, 0.45);
+      spawnFloatText(`教课 +${r.coins}🪙`, '#d98a1c', 0.5, 0.32);
+      showToast(`🔔 【${c.name}】上完啦！获得课时费 ${r.coins} 🪙，猫学生们交了作业等你批改！`);
+      addLog(`${pet.name} 在猫猫学校教授了【${c.name}】，获得 ${r.coins} 金币。`);
+      closeTeachModal();
+      saveState();
+      renderAll();
+    }
+  }
+
+  function interactSchoolStudent(stuIdx = null) {
+    if (state.school.dismissed) {
+      showToast(`🌇 小猫们已经放学回家写作业啦！${Math.ceil(state.school.tomorrowLeft)} 秒后明天早上回来交作业！`);
+      return;
+    }
+    const students = state.school.students;
+    let idx = stuIdx;
+    if (idx === null) {
+      idx = students.findIndex(s => s.handRaised);
+      if (idx === -1) idx = Math.floor(Math.random() * students.length);
+    }
+    const s = students[idx];
+    if (!s) return;
+    s.bounce = 1.0;
+    const wasRaised = s.handRaised;
+    s.handRaised = false;
+    s.stars += 1;
+    const lines = wasRaised
+      ? ['😍 谢谢老师解答，我懂啦喵！', '✨ 原来如此！老师最厉害啦！', '🌟 记在小本本上啦，谢谢老师！']
+      : ['😸 老师摸头好舒服喵~', '📚 我一定认真听讲拿小红花！', '🐟 下课可以一起吃小鱼干吗？'];
+    s.bubble = lines[Math.floor(Math.random() * lines.length)];
+    // Randomly let another student raise hand next
+    if (Math.random() < 0.65) {
+      const other = students[(idx + 1) % students.length];
+      other.handRaised = true;
+      other.bubble = '🙋 老师，我也有问题想问！';
+    }
+    const pet = currentPet();
+    const rewardCoins = wasRaised ? 40 : 25;
+    const r = grantReward(pet, state.activePetIndex, 10, rewardCoins);
+    SFX.play();
+    const rx = [0.22, 0.50, 0.78][idx];
+    spawnParticles('💖', 6, rx, 0.68);
+    spawnFloatText(`${s.name} +1⭐ +${r.coins}🪙`, '#3d8ed6', rx, 0.56);
+    showToast(`🙋 与猫学生【${s.name}】课堂互动成功！${s.name} 获得 1 颗星星，老师获得 ${r.coins} 🪙`);
+    saveState();
+    renderAll();
+  }
+
+  function handOutSchoolExam() {
+    if (state.school.dismissed) {
+      showToast(`🌇 小猫们已经放学啦，等 ${Math.ceil(state.school.tomorrowLeft)} 秒明天上学再发试卷吧！`);
+      return;
+    }
+    if (state.school.examPhase === 'writing') {
+      showToast('✏️ 猫学生们正在埋头写试卷，再等几秒就交卷啦！');
+      return;
+    }
+    if (state.school.examPhase === 'ready' && state.school.pendingExams > 0) {
+      showToast('📄 试卷已经交上来啦，点「💯 批改试卷」开始批卷吧！');
+      openGradeModal('exam');
+      return;
+    }
+    state.school.examPhase = 'writing';
+    state.school.examProgress = 0;
+    state.school.students.forEach(s => {
+      s.handRaised = false;
+      s.bubble = '✏️ 沙沙沙…认真做试卷中！';
+      s.bounce = 0.7;
+    });
+    SFX.play();
+    showToast('📄 已给 3 位猫学生发下随堂试卷，它们正在认真答题！');
+    saveState();
+    renderAll();
+  }
+
+  function openGradeModal(mode) {
+    if (mode === 'homework' && (state.school.pendingHomework || 0) <= 0) {
+      showToast('📝 还没有待批改的作业，先打开「📅 课程表上课」教一节课吧！');
+      return;
+    }
+    if (mode === 'exam' && (state.school.pendingExams || 0) <= 0) {
+      showToast('📄 还没有交上来的试卷，先点「📄 发试卷考试」让小猫们做卷子吧！');
+      return;
+    }
+    const stuIdx = Math.floor(Math.random() * state.school.students.length);
+    const shuffled = [...SCHOOL_QA_BANK].sort(() => Math.random() - 0.5).slice(0, 3);
+    gradeGame = {
+      open: true,
+      mode,
+      studentIdx: stuIdx,
+      items: shuffled.map(x => ({ q: x.q, a: x.a, ok: x.ok, marked: null }))
+    };
+    renderGradeModal();
+    document.getElementById('gradeModal').classList.add('open');
+  }
+
+  function closeGradeModal() {
+    gradeGame.open = false;
+    document.getElementById('gradeModal').classList.remove('open');
+  }
+
+  function renderGradeModal() {
+    const stu = state.school.students[gradeGame.studentIdx] || state.school.students[0];
+    const isExam = gradeGame.mode === 'exam';
+    document.getElementById('gradeModalTitle').textContent = isExam ? '💯 批改猫学生试卷' : '📝 批改猫学生作业';
+    document.getElementById('gradeStudentBanner').textContent =
+      `🐱 答题学生：${stu.name} ｜ ${isExam ? '期末随堂测试卷（批完奖励 +145🪙）' : '课后练习作业本（批完奖励 +95🪙）'}`;
+    document.getElementById('gradeQuestionsList').innerHTML = gradeGame.items.map((it, idx) => `
+      <div class="grade-q-row">
+        <div>
+          <div style="font-weight:700;color:#4a3520;">${idx + 1}. ${it.q}</div>
+          <div style="font-size:12px;color:#7a6248;margin-top:2px;">🐱 ${stu.name}答：<strong>${it.a}</strong></div>
+        </div>
+        <div style="display:flex;gap:5px;flex-shrink:0;">
+          <button class="grade-mark-btn ${it.marked === 'right' ? 'right-on' : ''}" data-grade-idx="${idx}" data-grade-val="right">✅ 对</button>
+          <button class="grade-mark-btn ${it.marked === 'wrong' ? 'wrong-on' : ''}" data-grade-idx="${idx}" data-grade-val="wrong">❌ 错</button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function submitGradeWork() {
+    if (!gradeGame.open) return;
+    if (gradeGame.items.some(it => !it.marked)) {
+      showToast('请先把这 3 道题都打上 ✅ 或 ❌ 再盖章发回哦！');
+      return;
+    }
+    const isExam = gradeGame.mode === 'exam';
+    const stamp = document.getElementById('gradeStampSelect').value;
+    const stu = state.school.students[gradeGame.studentIdx] || state.school.students[0];
+    if (isExam) {
+      state.school.pendingExams = Math.max(0, (state.school.pendingExams || 0) - 1);
+      if (state.school.pendingExams === 0) state.school.examPhase = 'none';
+    } else {
+      state.school.pendingHomework = Math.max(0, (state.school.pendingHomework || 0) - 1);
+    }
+    stu.stars += isExam ? 2 : 1;
+    if (isExam) stu.driedFish = (stu.driedFish || 0) + 1;
+    else stu.flowers = (stu.flowers || 0) + 1;
+    stu.bubble = `😍 老师给我盖了【${stamp}】！`;
+    stu.bounce = 1.1;
+
+    const pet = currentPet();
+    const reward = isExam ? 145 : 95;
+    const r = grantReward(pet, state.activePetIndex, isExam ? 28 : 18, reward);
+    SFX.levelup();
+    spawnParticles('💯', 9, 0.5, 0.5);
+    spawnFloatText(`批改 +${r.coins}🪙`, '#2f9e5b', 0.5, 0.36);
+    showToast(`🔴 已批完【${stu.name}】的${isExam ? '试卷' : '作业'}并盖章【${stamp}】，获得 ${r.coins} 🪙！`);
+    addLog(`批改了猫学生【${stu.name}】的${isExam ? '试卷' : '作业'}（${stamp}），获得 ${r.coins} 金币。`);
+    closeGradeModal();
+    saveState();
+    renderAll();
+  }
+
+  function openSchoolRewardModal() {
+    renderSchoolRewardModal();
+    document.getElementById('schoolRewardModal').classList.add('open');
+  }
+
+  function closeSchoolRewardModal() {
+    document.getElementById('schoolRewardModal').classList.remove('open');
+  }
+
+  function renderSchoolRewardModal() {
+    document.getElementById('schoolRewardList').innerHTML = state.school.students.map((s, idx) => `
+      <div class="timetable-row">
+        <div>
+          <div style="font-weight:800;font-size:13.5px;color:#5c3d0e;">🐱 ${s.name} <span style="font-size:12px;color:#d65a96;">🌸${s.flowers || 0} · 🐟${s.driedFish || 0} · 🏅${s.medals}</span></div>
+          <div style="font-size:11.5px;color:var(--muted);">${s.bubble}</div>
+        </div>
+        <div style="display:flex;gap:5px;flex-shrink:0;">
+          <button class="btn-sm" style="background:#d65a96;padding:5px 8px;" data-reward-stu="${idx}" data-reward-type="flower">🌸 +1红花</button>
+          <button class="btn-sm" style="background:#e6932e;padding:5px 8px;" data-reward-stu="${idx}" data-reward-type="fish">🐟 +1鱼干</button>
+          <button class="btn-sm green" style="padding:5px 8px;" data-reward-stu="${idx}" data-reward-type="trophy">🏆 奖状</button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function giveSchoolStudentReward(stuIdx, rewardType) {
+    if (state.school.dismissed) { showToast('小猫们已经放学回家啦，等明天上学再表扬它们吧！'); return; }
+    const s = state.school.students[stuIdx];
+    if (!s) return;
+    const labels = { flower: '🌸 小红花', fish: '🐟 奖励小鱼干', trophy: '🏆 三好猫猫奖状' };
+    const lbl = labels[rewardType] || '🌸 小红花';
+    if (rewardType === 'flower') s.flowers = (s.flowers || 0) + 1;
+    else if (rewardType === 'fish') s.driedFish = (s.driedFish || 0) + 1;
+    else {
+      s.flowers = (s.flowers || 0) + 1;
+      s.driedFish = (s.driedFish || 0) + 1;
+      s.medals += 1;
+    }
+    s.stars += 1;
+    s.bounce = 1.2;
+    s.bubble = `🎉 耶！攒到${lbl}啦，快能换奖品了！`;
+    const pet = currentPet();
+    const r = grantReward(pet, state.activePetIndex, 10, 35);
+    pet.stats.mood = clamp(pet.stats.mood + 4);
+    SFX.coin();
+    const rx = [0.22, 0.50, 0.78][stuIdx];
+    spawnParticles(rewardType === 'fish' ? '🐟' : (rewardType === 'trophy' ? '🏆' : '🌸'), 8, rx, 0.65);
+    spawnFloatText(`表扬 +${r.coins}🪙`, '#d65a96', rx, 0.54);
+    showToast(`🌸 已给【${s.name}】发放 ${lbl}（现在有 🌸${s.flowers} · 🐟${s.driedFish}，可去兑换奖品）！`);
+    renderSchoolRewardModal();
+    saveState();
+    renderAll();
+  }
+
+  // ---- 🎁 买奖品 & 猫学生用小红花/小鱼干兑换奖励 ----
+  function openPrizeExchangeModal() {
+    renderPrizeExchangeModal();
+    document.getElementById('prizeExchangeModal').classList.add('open');
+  }
+
+  function closePrizeExchangeModal() {
+    document.getElementById('prizeExchangeModal').classList.remove('open');
+  }
+
+  function renderPrizeExchangeModal() {
+    if (!state.school.prizeStock) state.school.prizeStock = createEmptyPrizeStock();
+    document.getElementById('prizeCoinsInfo').textContent = `💰 当前金币：${state.coins} 🪙（老师先花金币买奖品，猫学生就能用小红花和小鱼干来兑换！）`;
+    document.getElementById('prizeShopList').innerHTML = SCHOOL_PRIZES.map(p => {
+      const stock = state.school.prizeStock[p.id] || 0;
+      return `
+        <div class="timetable-row">
+          <div>
+            <div style="font-weight:800;font-size:13px;color:#5c3d0e;">${p.emoji} ${p.name} <span style="font-size:11.5px;color:${stock > 0 ? '#2f855a' : '#c53030'};">(库存 ${stock})</span></div>
+            <div style="font-size:11px;color:var(--muted);">${p.desc}</div>
+          </div>
+          <div style="display:flex;gap:5px;flex-shrink:0;">
+            <button class="btn-sm" style="background:#3d8ed6;padding:5px 8px;" data-buy-prize="${p.id}" data-buy-qty="1">买1 (${p.buyPrice}🪙)</button>
+            <button class="btn-sm green" style="padding:5px 8px;" data-buy-prize="${p.id}" data-buy-qty="3">买3 (${p.buyPrice * 3}🪙)</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    document.getElementById('studentRedeemList').innerHTML = state.school.students.map((s, stuIdx) => {
+      const fl = s.flowers || 0;
+      const df = s.driedFish || 0;
+      const affordable = SCHOOL_PRIZES.filter(p => fl >= p.needFlowers && df >= p.needFish);
+      const bestPrize = affordable.length ? affordable[affordable.length - 1] : null;
+      const stockOk = bestPrize && (state.school.prizeStock[bestPrize.id] || 0) > 0;
+      return `
+        <div class="timetable-row">
+          <div>
+            <div style="font-weight:800;font-size:13px;color:#5c3d0e;">🐱 ${s.name} <span style="font-size:11.5px;color:#d65a96;">拥有 🌸${fl} · 🐟${df}</span></div>
+            <div style="font-size:11px;color:var(--muted);">${bestPrize ? `想兑换：${bestPrize.emoji} ${bestPrize.name}（花 🌸${bestPrize.needFlowers}${bestPrize.needFish ? ' + 🐟' + bestPrize.needFish : ''}）` : '小红花或小鱼干还不够，多互动/发红花攒一攒吧！'}</div>
+          </div>
+          <button class="btn-sm" style="background:${bestPrize ? (stockOk ? '#2f9e5b' : '#e67e22') : '#b5a89c'};flex-shrink:0;" data-redeem-stu="${stuIdx}" data-redeem-prize="${bestPrize ? bestPrize.id : ''}" ${!bestPrize ? 'disabled' : ''}>${!bestPrize ? '攒花中' : (stockOk ? '🎁 同意兑换' : '需先买奖品')}</button>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function buySchoolPrize(prizeId, qty = 1) {
+    const spec = SCHOOL_PRIZES.find(p => p.id === prizeId);
+    if (!spec) return;
+    const cost = spec.buyPrice * qty;
+    if (state.coins < cost) {
+      showToast(`金币不足！购买 ${qty} 个【${spec.name}】需要 ${cost} 🪙`);
+      SFX.warn();
+      return;
+    }
+    state.coins -= cost;
+    if (!state.school.prizeStock) state.school.prizeStock = createEmptyPrizeStock();
+    state.school.prizeStock[prizeId] = (state.school.prizeStock[prizeId] || 0) + qty;
+    SFX.coin();
+    showToast(`🎁 已购入 ${spec.emoji} ${spec.name} ×${qty}（花费 ${cost} 🪙），猫学生可以来兑换啦！`);
+    renderPrizeExchangeModal();
+    saveState();
+    renderAll();
+  }
+
+  function redeemStudentPrize(stuIdx, prizeId) {
+    if (state.school.dismissed) { showToast('小猫们已经放学啦，等明天上学再来兑换奖品吧！'); return; }
+    const s = state.school.students[stuIdx];
+    const spec = SCHOOL_PRIZES.find(p => p.id === prizeId);
+    if (!s || !spec) return;
+    if (!state.school.prizeStock) state.school.prizeStock = createEmptyPrizeStock();
+    if ((state.school.prizeStock[prizeId] || 0) <= 0) {
+      showToast(`🎁 奖品柜里还没有【${spec.name}】，请先在上方点击购买进货哦！`);
+      SFX.warn();
+      return;
+    }
+    if ((s.flowers || 0) < spec.needFlowers || (s.driedFish || 0) < spec.needFish) {
+      showToast(`${s.name} 的小红花或小鱼干不够兑换【${spec.name}】！`);
+      return;
+    }
+    state.school.prizeStock[prizeId] -= 1;
+    s.flowers -= spec.needFlowers;
+    s.driedFish -= spec.needFish;
+    s.medals += 1;
+    s.bounce = 1.3;
+    s.bubble = `🤩 换到了${spec.emoji}${spec.name}，太开心啦！`;
+
+    const pet = currentPet();
+    const r = grantReward(pet, state.activePetIndex, 22, spec.rewardCoins);
+    SFX.levelup();
+    const rx = [0.22, 0.50, 0.78][stuIdx];
+    spawnParticles(spec.emoji, 9, rx, 0.65);
+    spawnFloatText(`兑换补贴 +${r.coins}🪙`, '#e67e22', rx, 0.50);
+    showToast(`🎁 【${s.name}】用 🌸${spec.needFlowers} 🐟${spec.needFish} 兑换了【${spec.emoji}${spec.name}】，学校奖励补贴 +${r.coins} 🪙！`);
+    addLog(`猫学生【${s.name}】用小红花和小鱼干兑换了【${spec.name}】，获得学校补贴 ${r.coins} 金币！`);
+    renderPrizeExchangeModal();
+    saveState();
+    renderAll();
+  }
+
+  // ---- 🔔 放学并布置家庭作业（10 秒后明天上学交作业！） ----
+  function openDismissModal() {
+    if (state.school.dismissed) {
+      showToast(`🌇 已经放学啦！再等 ${Math.ceil(state.school.tomorrowLeft)} 秒就是明天早上，小猫们就会来交作业！`);
+      return;
+    }
+    document.getElementById('dismissModal').classList.add('open');
+  }
+
+  function closeDismissModal() {
+    document.getElementById('dismissModal').classList.remove('open');
+  }
+
+  function confirmDismissSchool() {
+    const hwName = document.getElementById('homeworkAssignSelect').value || '🧮 10道小鱼算数练习题';
+    state.school.dismissed = true;
+    state.school.tomorrowLeft = 10;
+    state.school.assignedHw = hwName;
+    state.school.examPhase = 'none';
+    state.school.examProgress = 0;
+    closeDismissModal();
+    SFX.play();
+    spawnParticles('🎒', 8, 0.5, 0.6);
+    showToast(`🔔 放学啦！已布置家庭作业【${hwName}】，小猫们背书包回家写作业，10 秒后明天早上来交！`);
+    addLog(`猫猫学校放学，布置家庭作业：${hwName}。`);
     saveState();
     renderAll();
   }
@@ -3208,14 +5252,13 @@
   }
 
   function updateTailorModalUI() {
-    if (!woolShop.customer) spawnWoolCustomer();
-    const st = woolShop.wantedStyle, col = woolShop.wantedColor, pat = woolShop.wantedPattern;
-    const sec = Math.max(0, Math.ceil(woolShop.waitLeft));
-    document.getElementById('tailorModalTitle').textContent = `🧶 定制【${col.name} · ${pat.emoji}${pat.name} · ${st.emoji}${st.name}】`;
+    const st = WOOL_STYLES.find(s => s.id === woolShop.chosenStyle) || WOOL_STYLES[0];
+    document.getElementById('tailorModalTitle').textContent = `🧶 制作羊毛衣【${st.emoji} ${st.name}】`;
     const timerEl = document.getElementById('tailorTimerBadge');
-    timerEl.textContent = `⏱ ${sec}s`;
-    timerEl.style.background = sec <= 15 ? '#fde8e8' : '#fde7f3';
-    timerEl.style.color = sec <= 15 ? '#c53030' : '#9d2461';
+    const emptyCnt = state.woolRacks.filter(x => !x).length;
+    timerEl.textContent = `空架 ${emptyCnt}/4`;
+    timerEl.style.background = '#fde7f3';
+    timerEl.style.color = '#9d2461';
 
     const woolCnt = (state.bag.ingredients && state.bag.ingredients.wool) || 0;
     const hasWool = woolShop.woolUsed || woolCnt > 0;
@@ -3225,7 +5268,7 @@
         ? `<span style="color:#2f855a;font-weight:700;">背包已有 🧶 优质羊毛 ×${woolCnt}</span>`
         : '<span style="color:#c53030;font-weight:700;">背包缺少 🧶 优质羊毛（请去牧场剪羊毛）</span>';
     document.getElementById('tailorOrderInfo').innerHTML =
-      `🐱 <strong>${woolShop.customer.name}</strong> 要求：款式 <strong>${st.emoji}${st.name}</strong> · 颜色 <strong>${col.name}</strong> · 图案 <strong>${pat.emoji}${pat.name}</strong> ｜ ${stockTxt}`;
+      `亲手裁剪、染色、绘画图案，做好后自由挂到晾衣架并自己定价！｜ ${stockTxt}`;
 
     for (let i = 0; i < 4; i++) {
       const el = document.getElementById('tailorStep' + i);
@@ -3258,29 +5301,26 @@
 
     if (woolShop.step === 0) {
       hint.textContent = hasWool
-        ? `✂️ 第一步：先选客人要的款式（${st.emoji}${st.name}），再在布料上点击或划动裁剪 4 刀！`
+        ? '✂️ 第一步：自由选择想做的衣服款式，再在布料上点击或划动裁剪 4 刀！'
         : '⚠️ 背包里没有优质羊毛，请先去「🐄 暖暖牧场」给绵羊剪羊毛！';
       optGrid.style.display = 'flex';
       optGrid.innerHTML = WOOL_STYLES.map(s =>
-        `<button class="tailor-opt-btn ${woolShop.chosenStyle === s.id ? 'selected' : ''}" data-tailor-style="${s.id}">${s.emoji} ${s.name}${woolShop.chosenStyle === s.id ? ' ✓' : ''}</button>`
+        `<button class="tailor-opt-btn ${woolShop.chosenStyle === s.id ? 'selected' : ''}" data-tailor-style="${s.id}">${s.emoji} ${s.name} (参考${s.reward}🪙)${woolShop.chosenStyle === s.id ? ' ✓' : ''}</button>`
       ).join('');
     } else if (woolShop.step === 1) {
-      hint.textContent = `🎨 第二步：点击下方染料把衣服染成客人要的【${col.name}】！`;
+      hint.textContent = '🎨 第二步：点击下方染料给羊毛衣染上你喜欢的颜色！';
       optGrid.style.display = 'flex';
       optGrid.innerHTML = WOOL_COLORS.map(c =>
         `<button class="tailor-opt-btn ${woolShop.chosenColor === c.id ? 'selected' : ''}" data-tailor-color="${c.id}"><span class="color-dot" style="background:${c.hex};"></span>${c.name}${woolShop.chosenColor === c.id ? ' ✓' : ''}</button>`
       ).join('');
     } else if (woolShop.step === 2) {
-      hint.textContent = `🖌️ 第三步：选好画笔图案（客人要：${pat.emoji}${pat.name}），直接在衣服上点击或拖动绘画（至少 4 笔）！`;
+      hint.textContent = '🖌️ 第三步：选好画笔图案，直接在衣服上点击或拖动绘画（至少 4 笔）！';
       optGrid.style.display = 'flex';
       optGrid.innerHTML = WOOL_PATTERNS.map(p =>
         `<button class="tailor-opt-btn ${woolShop.chosenPattern === p.id ? 'selected' : ''}" data-tailor-pattern="${p.id}">${p.emoji} ${p.name}画笔${woolShop.chosenPattern === p.id ? ' ✓' : ''}</button>`
       ).join('');
-    } else if (woolShop.step === 3) {
-      hint.textContent = '🎁 定制羊毛衣做好啦！点击礼盒或「交给猫客人」收金币吧！';
-      optGrid.style.display = 'none';
     } else {
-      hint.textContent = '✨ 已交付，正在迎接下一位猫客人...';
+      hint.textContent = '🪝 羊毛衣做好啦！点击衣服或「选择晾衣架并定价」上架等猫客人来买！';
       optGrid.style.display = 'none';
     }
   }
@@ -4460,23 +6500,111 @@
         `🐄奶牛${cow.ready ? '可挤奶' : cow.fed ? '产奶中' : '饿了'} · 🐷小猪${pig.ready ? '可收肉' : pig.fed ? '成长中' : '饿了'} · 🐑绵羊${sh.ready ? '可剪毛' : sh.fed ? '长毛中' : '饿了'} · 🐔母鸡${hen.ready ? '可拿蛋' : hen.fed ? '下蛋中' : '饿了'}`;
     }
 
-    // 🧶 羊毛衣店 UI sync
-    if (!woolShop.customer) spawnWoolCustomer();
-    if (woolShop.customer && woolShop.wantedStyle) {
-      const sec = Math.max(0, Math.ceil(woolShop.waitLeft));
-      const stepTxt = woolShop.step === 0 ? `待裁剪(${woolShop.cutCount}/4)`
-        : woolShop.step === 1 ? '待染色'
-        : woolShop.step === 2 ? `待绘图案(${Math.min(4, woolShop.paintMarks.length)}/4)`
-        : woolShop.step === 3 ? '已做好！点交付'
-        : '迎接下一位客人...';
-      document.getElementById('woolShopOrderText').textContent =
-        `🐱 ${woolShop.customer.name}（⏱${sec}s）：要【${woolShop.wantedColor.name}·${woolShop.wantedPattern.emoji}${woolShop.wantedPattern.name}·${woolShop.wantedStyle.emoji}${woolShop.wantedStyle.name}】· ${stepTxt}`;
+    // 🧶 羊毛衣店 & 🧸 玩具店 UI sync (晾衣架 + 自主定价 + 猫客人还价)
+    {
+      const wRackCnt = state.woolRacks.filter(Boolean).length;
+      const wv = shopVisitors.woolshop;
       const wCnt = (state.bag.ingredients && state.bag.ingredients.wool) || 0;
-      document.getElementById('woolShopStockText').textContent = woolShop.woolUsed
-        ? '已取用：🧶 优质羊毛 ×1'
-        : wCnt > 0 ? `背包有 🧶 优质羊毛 ×${wCnt}` : '⚠️ 缺少优质羊毛（去牧场剪羊毛）';
-      document.getElementById('deliverWoolBtn').disabled = woolShop.step !== 3;
+      document.getElementById('woolShopStockText').textContent =
+        `晾衣架：${wRackCnt}/4 件 ｜ 🧶 羊毛 ×${wCnt}`;
+      const wOrderEl = document.getElementById('woolShopOrderText');
+      const wAccBtn = document.getElementById('acceptWoolDealBtn');
+      const wRejBtn = document.getElementById('rejectWoolHaggleBtn');
+      if (wv.customer && (wv.phase === 'offer' || wv.phase === 'haggle')) {
+        const sec = Math.max(0, Math.ceil(wv.waitLeft));
+        wOrderEl.textContent = `🐱 ${wv.customer.name}（⏱${sec}s）：${wv.speech}`;
+        wAccBtn.disabled = false;
+        wAccBtn.textContent = wv.phase === 'haggle' ? `✅ 同意还价 (收 ${wv.offerPrice}🪙)` : `💰 同意成交 (收 ${wv.offerPrice}🪙)`;
+        wRejBtn.disabled = wv.phase !== 'haggle';
+      } else if (wv.customer && (wv.phase === 'happy' || wv.phase === 'left')) {
+        wOrderEl.textContent = `🐱 ${wv.customer.name}：${wv.speech}`;
+        wAccBtn.disabled = true;
+        wAccBtn.textContent = '✅ 同意成交';
+        wRejBtn.disabled = true;
+      } else {
+        wOrderEl.textContent = wRackCnt > 0
+          ? '🧶 晾衣架已有商品！正在等待猫客人进店挑选（也可点「摇铃招客」）'
+          : '🧶 晾衣架空空如也，点「制作羊毛衣」或点空晾衣架做衣服上架定价吧！';
+        wAccBtn.disabled = true;
+        wAccBtn.textContent = '✅ 同意成交';
+        wRejBtn.disabled = true;
+      }
       if (tailorBenchOpen) updateTailorModalUI();
+
+      const tRackCnt = state.toyRacks.filter(Boolean).length;
+      const tv = shopVisitors.toyshop;
+      document.getElementById('toyShopStockText').textContent = `晾衣架：${tRackCnt}/4 件`;
+      const tOrderEl = document.getElementById('toyShopOrderText');
+      const tAccBtn = document.getElementById('acceptToyDealBtn');
+      const tRejBtn = document.getElementById('rejectToyHaggleBtn');
+      if (tv.customer && (tv.phase === 'offer' || tv.phase === 'haggle')) {
+        const sec = Math.max(0, Math.ceil(tv.waitLeft));
+        tOrderEl.textContent = `🐱 ${tv.customer.name}（⏱${sec}s）：${tv.speech}`;
+        tAccBtn.disabled = false;
+        tAccBtn.textContent = tv.phase === 'haggle' ? `✅ 同意还价 (收 ${tv.offerPrice}🪙)` : `💰 同意成交 (收 ${tv.offerPrice}🪙)`;
+        tRejBtn.disabled = tv.phase !== 'haggle';
+      } else if (tv.customer && (tv.phase === 'happy' || tv.phase === 'left')) {
+        tOrderEl.textContent = `🐱 ${tv.customer.name}：${tv.speech}`;
+        tAccBtn.disabled = true;
+        tAccBtn.textContent = '✅ 同意成交';
+        tRejBtn.disabled = true;
+      } else {
+        tOrderEl.textContent = tRackCnt > 0
+          ? '🧸 晾衣架已挂上玩具！正在等待猫客人来看货（也可点「摇铃招客」）'
+          : '🧸 晾衣架空空如也，点「制作新玩具」或点空晾衣架亲手做玩具上架定价吧！';
+        tAccBtn.disabled = true;
+        tAccBtn.textContent = '✅ 同意成交';
+        tRejBtn.disabled = true;
+      }
+      if (toyCraftOpen) updateToyCraftModalUI();
+
+      // 🏥 宠物医院 UI sync
+      if (!state.bag.meds) state.bag.meds = createEmptyMeds();
+      const pCnt = HOSPITAL_MEDS.filter(m => m.kind === 'oral').reduce((s, m) => s + (state.bag.meds[m.id] || 0), 0);
+      const sCnt = HOSPITAL_MEDS.filter(m => m.kind === 'shot').reduce((s, m) => s + (state.bag.meds[m.id] || 0), 0);
+      const mCnt = state.bag.meds.med_meal || 0;
+      const occupiedBeds = state.hospitalBeds.filter(Boolean).length;
+      document.getElementById('hospitalStockText').textContent =
+        `💊各类药品×${pCnt} · 💉针剂×${sCnt} · 🍲病号餐×${mCnt} ｜ 🛏️住院 ${occupiedBeds}/2`;
+      const hasHungryBed = state.hospitalBeds.some(b => b && b.fedCount < b.needFeed);
+      const hasReadyBed = state.hospitalBeds.some(b => b && b.recovery >= 100);
+      document.getElementById('feedHospitalCatBtn').disabled = !hasHungryBed;
+      document.getElementById('dischargeHospitalBtn').disabled = !hasReadyBed;
+      const hospStatusEl = document.getElementById('hospitalStatusText');
+      if (hospitalClinic.patient) {
+        hospStatusEl.textContent = `🐱 ${hospitalClinic.patient.name}：${hospitalClinic.speech}`;
+      } else {
+        hospStatusEl.textContent = '🏥 暖暖宠物医院：等待下一位猫客人就诊...';
+      }
+
+      // 🏫 猫猫学校 UI sync
+      if (state.school) {
+        const doneCnt = (state.school.completedCourses || []).length;
+        const hwCnt = state.school.pendingHomework || 0;
+        const exCnt = state.school.pendingExams || 0;
+        document.getElementById('schoolStatsText').textContent =
+          `第 ${state.school.dayCount || 1} 天 · 已上 ${doneCnt}/${SCHOOL_COURSES.length} 节 · 待批作业 ${hwCnt} · 待批试卷 ${exCnt}`;
+        document.getElementById('gradeHomeworkBtn').disabled = hwCnt <= 0;
+        document.getElementById('gradeExamBtn').disabled = exCnt <= 0;
+        const disBtn = document.getElementById('dismissSchoolBtn');
+        disBtn.disabled = !!state.school.dismissed;
+        disBtn.textContent = state.school.dismissed
+          ? `🌙 明天上学 (${Math.max(1, Math.ceil(state.school.tomorrowLeft))}s)`
+          : '🔔 放学布置作业';
+        const exBtn = document.getElementById('handOutExamBtn');
+        exBtn.textContent = state.school.examPhase === 'writing'
+          ? `✏️ 答题中 ${Math.round(state.school.examProgress * 100)}%`
+          : '📄 发试卷考试';
+        document.getElementById('schoolStatusText').textContent = state.school.dismissed
+          ? `🌇 放学啦！小猫们回家写【${state.school.assignedHw}】，${Math.max(1, Math.ceil(state.school.tomorrowLeft))} 秒后明天早上来交作业！`
+          : state.school.examPhase === 'writing'
+            ? '✏️ 猫学生们正在认真做试卷，马上就交卷给你批改！'
+            : exCnt > 0
+              ? `💯 有 ${exCnt} 份试卷已交卷！点「💯 批改试卷」打分盖章吧！`
+              : hwCnt > 0
+                ? `📝 有 ${hwCnt} 份作业等你批改！小猫们攒够小红花和小鱼干还能兑换奖品！`
+                : `🏫 猫猫学校（第${state.school.dayCount || 1}天 · ${state.school.lastCourseName}）：上课、互动、买奖品兑换、或点击放学布置作业！`;
+      }
     }
 
     // 🔍 寻流浪猫 UI sync
@@ -6777,154 +8905,972 @@
     gctx.restore();
   }
 
-  function drawWoolShop(t, dt) {
-    if (!woolShop.customer) spawnWoolCustomer();
-    if (woolShop.cutFlash > 0) woolShop.cutFlash = Math.max(0, woolShop.cutFlash - dt);
-
-    if (woolShop.step === 4) {
-      woolShop.serveTimer -= dt;
-      if (woolShop.serveTimer <= 0) {
-        spawnWoolCustomer();
-        renderQuickActions();
-      }
+  function drawToyShape(gctx, styleId, cx, cy, scale, fillHex, strokeHex) {
+    gctx.save();
+    gctx.translate(cx, cy);
+    gctx.scale(scale, scale);
+    gctx.fillStyle = fillHex;
+    gctx.strokeStyle = strokeHex;
+    gctx.lineWidth = 3;
+    gctx.lineJoin = 'round';
+    if (styleId === 'plush_fish') {
+      // Cute plush fish toy
+      gctx.beginPath();
+      gctx.ellipse(-6, 0, 46, 26, 0, 0, Math.PI * 2);
+      gctx.fill();
+      gctx.stroke();
+      gctx.beginPath();
+      gctx.moveTo(34, 0);
+      gctx.lineTo(58, -22);
+      gctx.lineTo(54, 0);
+      gctx.lineTo(58, 22);
+      gctx.closePath();
+      gctx.fill();
+      gctx.stroke();
+      gctx.fillStyle = '#3b2c25';
+      gctx.beginPath(); gctx.arc(-28, -5, 4.5, 0, Math.PI * 2); gctx.fill();
+    } else if (styleId === 'feather_wand') {
+      // Wand stick + dangling feather tuft
+      gctx.strokeStyle = '#9c6844';
+      gctx.lineWidth = 6;
+      gctx.lineCap = 'round';
+      gctx.beginPath(); gctx.moveTo(-48, 36); gctx.lineTo(26, -34); gctx.stroke();
+      gctx.strokeStyle = strokeHex;
+      gctx.lineWidth = 2;
+      gctx.beginPath(); gctx.moveTo(26, -34); gctx.quadraticCurveTo(42, -10, 32, 12); gctx.stroke();
+      gctx.fillStyle = fillHex;
+      gctx.beginPath(); gctx.ellipse(32, 22, 18, 24, -0.25, 0, Math.PI * 2); gctx.fill(); gctx.stroke();
+      gctx.beginPath(); gctx.ellipse(44, 14, 12, 18, 0.35, 0, Math.PI * 2); gctx.fill(); gctx.stroke();
+    } else if (styleId === 'bell_ball') {
+      // Yarn ball with crisscross lines
+      gctx.beginPath(); gctx.arc(0, 2, 42, 0, Math.PI * 2); gctx.fill(); gctx.stroke();
+      gctx.strokeStyle = 'rgba(255,255,255,0.65)';
+      gctx.lineWidth = 3;
+      gctx.beginPath(); gctx.arc(-14, 2, 28, -0.9, 0.9); gctx.stroke();
+      gctx.beginPath(); gctx.arc(14, 2, 28, 2.2, 4.0); gctx.stroke();
+      gctx.fillStyle = '#f5c542';
+      gctx.strokeStyle = '#a87811';
+      gctx.lineWidth = 2;
+      gctx.beginPath(); gctx.arc(28, -28, 11, 0, Math.PI * 2); gctx.fill(); gctx.stroke();
     } else {
-      woolShop.waitLeft -= dt;
-      if (woolShop.waitLeft <= 15) woolShop.customerMood = 'impatient';
-      if (woolShop.waitLeft <= 0) {
-        const leftName = woolShop.customer.name;
-        SFX.warn();
-        spawnFloatText(`😤 ${leftName}等太久走了!`, '#e05a5a', 0.76, 0.34);
-        showToast(`😤 ${leftName} 等了 1 分钟没拿到衣服就走了，下一位猫客人来了！`);
-        spawnWoolCustomer();
+      // Mini cat scratch castle
+      gctx.beginPath();
+      gctx.roundRect(-42, -16, 84, 54, 10);
+      gctx.fill();
+      gctx.stroke();
+      // Roof
+      gctx.beginPath();
+      gctx.moveTo(-50, -14);
+      gctx.lineTo(0, -48);
+      gctx.lineTo(50, -14);
+      gctx.closePath();
+      gctx.fill();
+      gctx.stroke();
+      // Cat door cutout
+      gctx.fillStyle = 'rgba(59,44,37,0.55)';
+      gctx.beginPath(); gctx.arc(0, 18, 17, Math.PI, 0); gctx.lineTo(17, 38); gctx.lineTo(-17, 38); gctx.closePath(); gctx.fill();
+    }
+    gctx.restore();
+  }
+
+  function tickRackShopVisitor(shopType, dt) {
+    const v = shopVisitors[shopType];
+    const racks = getShopRacks(shopType);
+    const hasGoods = racks.some(Boolean);
+
+    if (v.phase === 'idle') {
+      if (hasGoods) {
+        v.cooldown -= dt;
+        if (v.cooldown <= 0) spawnRackVisitor(shopType, false);
+      }
+      return;
+    }
+    if (v.phase === 'happy' || v.phase === 'left') {
+      v.cooldown -= dt;
+      if (v.cooldown <= 0) {
+        v.customer = null;
+        v.slotIdx = -1;
+        v.phase = 'idle';
+        v.cooldown = 1.6;
         renderQuickActions();
       }
+      return;
     }
+    // Check item still exists
+    if (!racks[v.slotIdx]) {
+      v.customer = null;
+      v.slotIdx = -1;
+      v.phase = 'idle';
+      v.cooldown = 1.5;
+      return;
+    }
+    v.waitLeft -= dt;
+    if (v.waitLeft <= 0) {
+      const leftName = v.customer.name;
+      SFX.warn();
+      spawnFloatText(`😤 ${leftName}等太久走了!`, '#e05a5a', 0.76, 0.34);
+      showToast(`😤 ${leftName} 等太久离开啦，稍后会有下一位猫客人进店！`);
+      v.customer = null;
+      v.slotIdx = -1;
+      v.phase = 'idle';
+      v.cooldown = 2.0;
+      renderQuickActions();
+    }
+  }
 
-    // Pastel boutique wallpaper
-    const wall = ctx.createLinearGradient(0, 0, 0, ch * 0.62);
-    wall.addColorStop(0, '#fff0f7');
-    wall.addColorStop(1, '#fbe0ee');
+  const RACK_SLOT_XS = [0.14, 0.38, 0.62, 0.86];
+
+  function drawRackShopScene(shopType, t, dt) {
+    tickRackShopVisitor(shopType, dt);
+    const isToy = shopType === 'toyshop';
+    const racks = getShopRacks(shopType);
+    const v = shopVisitors[shopType];
+
+    // Wall gradient
+    const wall = ctx.createLinearGradient(0, 0, 0, ch * 0.56);
+    wall.addColorStop(0, isToy ? '#eef8ff' : '#fff0f7');
+    wall.addColorStop(1, isToy ? '#d8eeff' : '#fbe0ee');
     ctx.fillStyle = wall;
-    ctx.fillRect(0, 0, cw, ch * 0.62);
+    ctx.fillRect(0, 0, cw, ch * 0.56);
 
     // Awning stripes
     const sw = cw / 10;
     for (let i = 0; i < 10; i++) {
-      ctx.fillStyle = i % 2 === 0 ? '#e072a4' : '#fff7fb';
+      ctx.fillStyle = i % 2 === 0 ? (isToy ? '#4fa3e3' : '#e072a4') : '#ffffff';
       ctx.beginPath();
-      ctx.roundRect(i * sw, 0, sw, 22, [0, 0, 10, 10]);
+      ctx.roundRect(i * sw, 0, sw, 20, [0, 0, 10, 10]);
       ctx.fill();
     }
 
     // Signboard
-    ctx.fillStyle = '#9e3b6b';
+    ctx.fillStyle = isToy ? '#2a6ea6' : '#9e3b6b';
     ctx.beginPath();
-    ctx.roundRect(cw * 0.30, 16, cw * 0.34, 30, 9);
+    ctx.roundRect(cw * 0.04, 15, cw * 0.34, 28, 9);
     ctx.fill();
-    ctx.font = 'bold 14.5px system-ui, sans-serif';
+    ctx.font = 'bold 14px system-ui, sans-serif';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    ctx.fillStyle = '#fff8fb';
-    ctx.fillText('🧶 暖暖羊毛衣店', cw * 0.47, 31);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(isToy ? '🧸 暖暖玩具店' : '🧶 暖暖羊毛衣店', cw * 0.21, 29);
 
-    // Hanging sweaters rack on left background
-    ctx.strokeStyle = '#9c6844';
-    ctx.lineWidth = 3;
-    ctx.beginPath(); ctx.moveTo(cw * 0.05, ch * 0.25); ctx.lineTo(cw * 0.24, ch * 0.25); ctx.stroke();
-    ['#f5a3be', '#7ebcf5', '#f7db72'].forEach((cHex, i) => {
-      drawGarmentShape(ctx, 'sweater', cw * (0.09 + i * 0.055), ch * 0.34, 0.24, cHex, '#7a4d5c');
-    });
-
-    // Active cat tailor
+    // Active cat shopkeeper on left
     const origPos = PET_POSITIONS[state.activePetIndex];
     const savedRx = origPos.rx, savedRy = origPos.ry;
-    origPos.rx = 0.33;
-    origPos.ry = 0.50;
+    origPos.rx = 0.20;
+    origPos.ry = 0.44;
     drawSinglePet(currentPet(), state.activePetIndex, t);
     origPos.rx = savedRx;
     origPos.ry = savedRy;
 
-    // Cat customer on right
-    const cust = woolShop.customer;
-    const cx = cw * 0.78;
-    const cy = ch * 0.51 + Math.sin(t * (woolShop.customerMood === 'impatient' ? 7 : 2.8)) * 2;
-    ctx.save();
-    ctx.translate(cx, cy);
-    [-22, 22].forEach((ex, idx) => {
+    // Visiting cat customer on right
+    if (v.customer) {
+      const cust = v.customer;
+      const cx = cw * 0.78;
+      const cy = ch * 0.45 + Math.sin(t * (v.phase === 'haggle' ? 5.2 : 2.8)) * 2;
+      ctx.save();
+      ctx.translate(cx, cy);
+      [-20, 20].forEach((ex, idx) => {
+        ctx.fillStyle = cust.coat;
+        ctx.strokeStyle = '#4a382d';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(ex - 9, -22);
+        ctx.lineTo(ex + (idx ? 7 : -7), -44);
+        ctx.lineTo(ex + 9, -20);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      });
       ctx.fillStyle = cust.coat;
       ctx.strokeStyle = '#4a382d';
-      ctx.lineWidth = 2.2;
-      ctx.beginPath();
-      ctx.moveTo(ex - 10, -24);
-      ctx.lineTo(ex + (idx ? 8 : -8), -48);
-      ctx.lineTo(ex + 10, -22);
-      ctx.closePath();
-      ctx.fill();
-      ctx.stroke();
-    });
-    ctx.fillStyle = cust.coat;
-    ctx.strokeStyle = '#4a382d';
-    ctx.lineWidth = 2.2;
-    ctx.beginPath(); ctx.ellipse(0, 18, 32, 28, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = cust.scarf;
-    ctx.beginPath(); ctx.roundRect(-24, -4, 48, 11, 5); ctx.fill();
-    ctx.fillStyle = cust.coat;
-    ctx.beginPath(); ctx.ellipse(0, -18, 32, 26, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-    ctx.fillStyle = cust.eye;
-    ctx.beginPath(); ctx.arc(-11, -18, 4.2, 0, Math.PI * 2); ctx.arc(11, -18, 4.2, 0, Math.PI * 2); ctx.fill();
-    ctx.restore();
-
-    // Order bubble with 60s bar
-    if (woolShop.wantedStyle) {
-      const bx = cw * 0.59, by = ch * 0.09, bw = cw * 0.39, bh = 58;
-      ctx.fillStyle = '#ffffff';
-      ctx.strokeStyle = woolShop.waitLeft < 15 ? '#e05a5a' : '#e6a8c6';
       ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.ellipse(0, 16, 28, 24, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = cust.scarf;
+      ctx.beginPath(); ctx.roundRect(-22, -4, 44, 10, 5); ctx.fill();
+      ctx.fillStyle = cust.coat;
+      ctx.beginPath(); ctx.ellipse(0, -16, 28, 23, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = cust.eye;
+      ctx.beginPath(); ctx.arc(-10, -16, 3.8, 0, Math.PI * 2); ctx.arc(10, -16, 3.8, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      // Speech & haggle bubble
+      const bx = cw * 0.41, by = ch * 0.06, bw = cw * 0.56, bh = 56;
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = v.phase === 'haggle' ? '#e6932e' : (v.phase === 'happy' ? '#4caf78' : (isToy ? '#7ebcf5' : '#e6a8c6'));
+      ctx.lineWidth = 2.2;
       ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 12); ctx.fill(); ctx.stroke();
       ctx.font = 'bold 11.5px system-ui, sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillStyle = '#6b2b4c';
-      const txt = woolShop.step === 4
-        ? (woolShop.customerMood === 'happy' ? '😍 衣服超好看！' : '😅 不太合心意...')
-        : `${woolShop.wantedColor.name}·${woolShop.wantedPattern.emoji}${woolShop.wantedPattern.name}·${woolShop.wantedStyle.emoji}${woolShop.wantedStyle.name}`;
-      ctx.fillText(txt, bx + bw / 2, by + 16);
+      ctx.fillStyle = v.phase === 'haggle' ? '#b85c00' : '#3a2b35';
+      ctx.fillText(v.speech.slice(0, 28), bx + bw / 2, by + 17);
       ctx.font = '11px system-ui, sans-serif';
-      ctx.fillStyle = '#8c5a72';
-      ctx.fillText(woolShop.step === 4 ? '谢谢小猫裁缝！' : `${cust.name} · 耐心 ${Math.max(0, Math.ceil(woolShop.waitLeft))}s`, bx + bw / 2, by + 33);
-      const pbx = bx + 12, pby = by + 44, pbw = bw - 24, pbh = 6;
-      ctx.fillStyle = '#f2dce8';
-      ctx.beginPath(); ctx.roundRect(pbx, pby, pbw, pbh, 3); ctx.fill();
-      const wpct = Math.max(0, Math.min(1, woolShop.waitLeft / woolShop.maxWait));
-      ctx.fillStyle = wpct > 0.35 ? '#4caf78' : wpct > 0.18 ? '#e6a23c' : '#e05a5a';
-      ctx.beginPath(); ctx.roundRect(pbx, pby, pbw * wpct, pbh, 3); ctx.fill();
+      ctx.fillStyle = '#756862';
+      const subTxt = (v.phase === 'offer' || v.phase === 'haggle')
+        ? `${cust.name} 看中了 ${v.slotIdx + 1}号架 · 耐心 ${Math.max(0, Math.ceil(v.waitLeft))}s`
+        : `${cust.name}`;
+      ctx.fillText(subTxt, bx + bw / 2, by + 34);
+      if (v.phase === 'offer' || v.phase === 'haggle') {
+        const pbx = bx + 14, pby = by + 44, pbw = bw - 28, pbh = 6;
+        ctx.fillStyle = '#efe6de';
+        ctx.beginPath(); ctx.roundRect(pbx, pby, pbw, pbh, 3); ctx.fill();
+        const wpct = Math.max(0, Math.min(1, v.waitLeft / v.maxWait));
+        ctx.fillStyle = wpct > 0.35 ? '#4caf78' : wpct > 0.18 ? '#e6a23c' : '#e05a5a';
+        ctx.beginPath(); ctx.roundRect(pbx, pby, pbw * wpct, pbh, 3); ctx.fill();
+      }
+    } else {
+      // Waiting hint pill
+      const bx = cw * 0.44, by = ch * 0.12, bw = cw * 0.50, bh = 34;
+      ctx.fillStyle = 'rgba(255,255,255,0.88)';
+      ctx.strokeStyle = isToy ? '#a5d2f5' : '#e8b6cf';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 10); ctx.fill(); ctx.stroke();
+      ctx.font = 'bold 11.5px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = isToy ? '#2a5d8a' : '#7a3357';
+      ctx.fillText(racks.some(Boolean) ? '🐾 猫客人正在赶来逛店...' : '🪝 点下方空晾衣架做商品并定价吧！', bx + bw / 2, by + 17);
     }
 
-    // Boutique counter
-    ctx.fillStyle = '#e0a9c3';
-    ctx.fillRect(0, ch * 0.60, cw, ch * 0.40);
-    ctx.fillStyle = '#f5d0e1';
-    ctx.fillRect(0, ch * 0.58, cw, 14);
+    // Wooden floor / display area
+    ctx.fillStyle = isToy ? '#d4e8f7' : '#ebd0df';
+    ctx.fillRect(0, ch * 0.54, cw, ch * 0.46);
+    ctx.fillStyle = isToy ? '#9cc7e8' : '#d89db9';
+    ctx.fillRect(0, ch * 0.53, cw, 10);
 
-    const stations = [
-      { rx: 0.22, icon: '✂️🧶', label: woolShop.step === 0 ? `1. 裁剪 (${woolShop.cutCount}/4)` : '1. 裁剪完成 ✅', active: woolShop.step === 0, bg: '#fff0f6', border: '#e38ab8' },
-      { rx: 0.49, icon: '🎨🫧', label: woolShop.step === 1 ? '2. 点我染色' : woolShop.step > 1 ? '2. 染色完成 ✅' : '2. 染色缸', active: woolShop.step === 1, bg: '#eef5ff', border: '#7eb2e8' },
-      { rx: 0.76, icon: woolShop.step === 3 ? '🎁✨' : '🖌️⭐', label: woolShop.step === 3 ? '点我交付衣服！' : woolShop.step === 2 ? '3. 点我绘图案' : '3. 绘画交货', active: woolShop.step === 2 || woolShop.step === 3, bg: woolShop.step === 3 ? '#e8f8ec' : '#fff5e6', border: woolShop.step === 3 ? '#4caf78' : '#e3a857' }
-    ];
-    stations.forEach(st => {
-      const sw2 = cw * 0.23, sh2 = ch * 0.26;
-      const sx = st.rx * cw - sw2 / 2, sy = ch * 0.66;
-      ctx.fillStyle = st.bg;
-      ctx.strokeStyle = st.active ? '#d65a96' : st.border;
-      ctx.lineWidth = st.active ? 3.2 : 1.8;
-      ctx.beginPath(); ctx.roundRect(sx, sy, sw2, sh2, 12); ctx.fill(); ctx.stroke();
-      ctx.font = '24px sans-serif';
+    // Horizontal hanging rack bar across all 4 slots!
+    ctx.strokeStyle = '#8b5e3c';
+    ctx.lineWidth = 5;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(cw * 0.04, ch * 0.61);
+    ctx.lineTo(cw * 0.96, ch * 0.61);
+    ctx.stroke();
+
+    // 4 interactive display rack slots (1号晾衣架 ~ 4号晾衣架)
+    for (let i = 0; i < 4; i++) {
+      const rx = RACK_SLOT_XS[i];
+      const sw2 = cw * 0.21;
+      const sh2 = ch * 0.33;
+      const sx = rx * cw - sw2 / 2;
+      const sy = ch * 0.63;
+      const item = racks[i];
+      const isTarget = v.customer && v.slotIdx === i && (v.phase === 'offer' || v.phase === 'haggle');
+
+      // Hanger hook connecting to rod
+      ctx.strokeStyle = '#8b5e3c';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(rx * cw, ch * 0.61);
+      ctx.lineTo(rx * cw, sy);
+      ctx.stroke();
+
+      // Rack card background
+      ctx.fillStyle = item ? '#fffdf9' : 'rgba(255,255,255,0.65)';
+      ctx.strokeStyle = isTarget ? '#e6932e' : (item ? (isToy ? '#4fa3e3' : '#d65a96') : '#c2b2a3');
+      ctx.lineWidth = isTarget ? 3.2 : (item ? 2.2 : 1.6);
+      ctx.save();
+      if (!item) ctx.setLineDash([5, 4]);
+      ctx.beginPath(); ctx.roundRect(sx, sy, sw2, sh2, 11); ctx.fill(); ctx.stroke();
+      ctx.restore();
+
+      // Slot number badge
+      ctx.fillStyle = isTarget ? '#e6932e' : (isToy ? '#3d8ed6' : '#c95b90');
+      ctx.beginPath(); ctx.roundRect(sx + 6, sy + 5, 42, 16, 6); ctx.fill();
+      ctx.font = 'bold 10px system-ui, sans-serif';
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText(st.icon, st.rx * cw, sy + sh2 * 0.38);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(`${i + 1}号架`, sx + 27, sy + 13);
+
+      if (item) {
+        // Draw hanging garment or toy preview
+        const itemY = sy + sh2 * 0.48;
+        if (isToy) {
+          drawToyShape(ctx, item.styleId, rx * cw, itemY, 0.34, item.colorHex, item.colorDark);
+        } else {
+          drawGarmentShape(ctx, item.styleId, rx * cw, itemY, 0.36, item.colorHex, item.colorDark);
+        }
+        // Center pattern/charm badge
+        ctx.font = '13px sans-serif';
+        ctx.fillText(item.patternEmoji || '', rx * cw, itemY + 2);
+
+        // Price tag pill at bottom
+        ctx.fillStyle = isTarget ? '#fff1d6' : '#fff5e0';
+        ctx.strokeStyle = '#e6a82e';
+        ctx.lineWidth = 1.4;
+        ctx.beginPath(); ctx.roundRect(sx + 8, sy + sh2 - 24, sw2 - 16, 19, 7); ctx.fill(); ctx.stroke();
+        ctx.font = 'bold 11px system-ui, sans-serif';
+        ctx.fillStyle = '#a85d00';
+        ctx.fillText(`🏷️ ${item.price} 🪙`, rx * cw, sy + sh2 - 14.5);
+      } else {
+        ctx.font = '20px sans-serif';
+        ctx.fillStyle = '#b09e8f';
+        ctx.fillText(isToy ? '🧸' : '🪝', rx * cw, sy + sh2 * 0.48);
+        ctx.font = 'bold 10.5px system-ui, sans-serif';
+        ctx.fillStyle = '#8a7a6d';
+        ctx.fillText('空架 · 点我制作', rx * cw, sy + sh2 * 0.80);
+      }
+    }
+  }
+
+  function drawWoolShop(t, dt) {
+    if (woolShop.cutFlash > 0) woolShop.cutFlash = Math.max(0, woolShop.cutFlash - dt);
+    drawRackShopScene('woolshop', t, dt);
+  }
+
+  function drawToyShop(t, dt) {
+    if (toyCraft.craftFlash > 0) toyCraft.craftFlash = Math.max(0, toyCraft.craftFlash - dt);
+    drawRackShopScene('toyshop', t, dt);
+  }
+
+  function drawHospital(t, dt) {
+    if (!hospitalClinic.patient) spawnHospitalPatient(false);
+    if (hospitalClinic.mood === 'happy') {
+      hospitalClinic.cooldown -= dt;
+      if (hospitalClinic.cooldown <= 0) spawnHospitalPatient(false);
+    }
+
+    // Clinic mint pastel wall
+    const wall = ctx.createLinearGradient(0, 0, 0, ch * 0.56);
+    wall.addColorStop(0, '#eefcf6');
+    wall.addColorStop(1, '#d7f4e8');
+    ctx.fillStyle = wall;
+    ctx.fillRect(0, 0, cw, ch * 0.56);
+
+    // Top medical stripes
+    const sw = cw / 10;
+    for (let i = 0; i < 10; i++) {
+      ctx.fillStyle = i % 2 === 0 ? '#3bb285' : '#ffffff';
+      ctx.beginPath();
+      ctx.roundRect(i * sw, 0, sw, 18, [0, 0, 9, 9]);
+      ctx.fill();
+    }
+
+    // Clickable Pharmacy Medicine Cabinet on top-left
+    const cabX = cw * 0.03, cabY = ch * 0.10, cabW = cw * 0.22, cabH = ch * 0.34;
+    ctx.fillStyle = '#ffffff';
+    ctx.strokeStyle = '#3bb285';
+    ctx.lineWidth = 2.2;
+    ctx.beginPath(); ctx.roundRect(cabX, cabY, cabW, cabH, 10); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#e35d5b';
+    ctx.fillRect(cabX + cabW / 2 - 3, cabY + 8, 6, 16);
+    ctx.fillRect(cabX + cabW / 2 - 8, cabY + 13, 16, 6);
+    ctx.font = '18px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('💊💉🍲', cabX + cabW / 2, cabY + cabH * 0.56);
+    ctx.font = 'bold 10.5px system-ui, sans-serif';
+    ctx.fillStyle = '#1e5c45';
+    ctx.fillText('点我买药弹窗', cabX + cabW / 2, cabY + cabH * 0.84);
+
+    // Signboard
+    ctx.fillStyle = '#257d5c';
+    ctx.beginPath();
+    ctx.roundRect(cw * 0.29, 14, cw * 0.30, 27, 9);
+    ctx.fill();
+    ctx.font = 'bold 13.5px system-ui, sans-serif';
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText('🏥 暖暖宠物医院', cw * 0.44, 27.5);
+
+    // Active cat doctor
+    const origPos = PET_POSITIONS[state.activePetIndex];
+    const savedRx = origPos.rx, savedRy = origPos.ry;
+    origPos.rx = 0.42;
+    origPos.ry = 0.44;
+    drawSinglePet(currentPet(), state.activePetIndex, t);
+    origPos.rx = savedRx;
+    origPos.ry = savedRy;
+    // Cute nurse cap above doctor cat
+    ctx.save();
+    ctx.translate(cw * 0.42, ch * 0.27);
+    ctx.fillStyle = '#ffffff';
+    ctx.strokeStyle = '#3bb285';
+    ctx.lineWidth = 1.8;
+    ctx.beginPath(); ctx.roundRect(-16, -9, 32, 16, 4); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#e35d5b';
+    ctx.fillRect(-2, -6, 4, 10);
+    ctx.fillRect(-5, -3, 10, 4);
+    ctx.restore();
+
+    // Visiting sick cat patient on right
+    if (hospitalClinic.patient) {
+      const cust = hospitalClinic.patient;
+      const cx = cw * 0.78;
+      const cy = ch * 0.44 + Math.sin(t * 2.5) * 2;
+      ctx.save();
+      ctx.translate(cx, cy);
+      [-20, 20].forEach((ex, idx) => {
+        ctx.fillStyle = cust.coat;
+        ctx.strokeStyle = '#4a382d';
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(ex - 9, -22);
+        ctx.lineTo(ex + (idx ? 7 : -7), -44);
+        ctx.lineTo(ex + 9, -20);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      });
+      ctx.fillStyle = cust.coat;
+      ctx.strokeStyle = '#4a382d';
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.ellipse(0, 16, 28, 24, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = cust.scarf;
+      ctx.beginPath(); ctx.roundRect(-22, -4, 44, 10, 5); ctx.fill();
+      ctx.fillStyle = cust.coat;
+      ctx.beginPath(); ctx.ellipse(0, -16, 28, 23, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = cust.eye;
+      ctx.beginPath(); ctx.arc(-10, -16, 3.8, 0, Math.PI * 2); ctx.arc(10, -16, 3.8, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      // Symptom bubble
+      const bx = cw * 0.61, by = ch * 0.05, bw = cw * 0.36, bh = 48;
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = hospitalClinic.mood === 'happy' ? '#2f9e73' : '#e6a857';
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 11); ctx.fill(); ctx.stroke();
       ctx.font = 'bold 11.5px system-ui, sans-serif';
-      ctx.fillStyle = '#5c2642';
-      ctx.fillText(st.label, st.rx * cw, sy + sh2 * 0.78);
+      ctx.fillStyle = '#1e5c45';
+      ctx.fillText(hospitalClinic.mood === 'happy' ? '✨ 谢谢小猫医生！' : `${hospitalClinic.symptom.emoji} ${cust.name}：${hospitalClinic.symptom.name}`, bx + bw / 2, by + 16);
+      ctx.font = '10.5px system-ui, sans-serif';
+      ctx.fillStyle = '#5c756b';
+      ctx.fillText(hospitalClinic.mood === 'happy' ? '正在迎接下一位...' : '点我选：买药 / 打针 / 住院', bx + bw / 2, by + 34);
+    }
+
+    // Hospital Ward floor & 2 Beds
+    ctx.fillStyle = '#e5f5ee';
+    ctx.fillRect(0, ch * 0.56, cw, ch * 0.44);
+    ctx.fillStyle = '#b4e3cf';
+    ctx.fillRect(0, ch * 0.55, cw, 9);
+
+    for (let i = 0; i < 2; i++) {
+      const bed = state.hospitalBeds[i];
+      const bw = cw * 0.43;
+      const bh = ch * 0.35;
+      const bx = (i === 0 ? cw * 0.05 : cw * 0.52);
+      const by = ch * 0.61;
+
+      ctx.fillStyle = bed ? '#fffef9' : 'rgba(255,255,255,0.68)';
+      ctx.strokeStyle = bed ? (bed.recovery >= 100 ? '#2f9e73' : '#e6932e') : '#9ecab8';
+      ctx.lineWidth = bed ? 2.6 : 1.8;
+      ctx.save();
+      if (!bed) ctx.setLineDash([6, 4]);
+      ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 12); ctx.fill(); ctx.stroke();
+      ctx.restore();
+
+      // Bed header badge
+      ctx.fillStyle = bed ? (bed.recovery >= 100 ? '#2f9e73' : '#e6932e') : '#75a894';
+      ctx.beginPath(); ctx.roundRect(bx + 8, by + 6, 56, 17, 6); ctx.fill();
+      ctx.font = 'bold 10.5px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(`${i + 1}号病床`, bx + 36, by + 14.5);
+
+      if (bed) {
+        // Draw hospitalized cat tucked under cozy blanket
+        const cx = bx + bw * 0.24, cy = by + bh * 0.56;
+        ctx.fillStyle = '#a8e3cb';
+        ctx.strokeStyle = '#4b9e7e';
+        ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.roundRect(cx - 24, cy - 4, 48, 28, 10); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = bed.coat;
+        ctx.strokeStyle = '#4a382d';
+        ctx.lineWidth = 1.8;
+        ctx.beginPath(); ctx.ellipse(cx, cy - 12, 18, 15, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = bed.eye;
+        ctx.beginPath(); ctx.arc(cx - 6, cy - 12, 2.6, 0, Math.PI * 2); ctx.arc(cx + 6, cy - 12, 2.6, 0, Math.PI * 2); ctx.fill();
+
+        // Info & food/discharge prompt on right half of bed card
+        const tx = bx + bw * 0.65;
+        ctx.font = 'bold 12px system-ui, sans-serif';
+        ctx.fillStyle = '#1e5c45';
+        ctx.fillText(`${bed.name}（住院中）`, tx, by + bh * 0.28);
+        ctx.font = 'bold 11px system-ui, sans-serif';
+        ctx.fillStyle = bed.recovery >= 100 ? '#2f855a' : '#c46a00';
+        ctx.fillText(bed.recovery >= 100 ? '✨ 吃饱康复！点我出院 +185🪙' : `🍽️ 饿了！点我喂食 (${bed.fedCount}/${bed.needFeed})`, tx, by + bh * 0.52);
+
+        // Recovery bar
+        const pbx = bx + bw * 0.42, pby = by + bh * 0.72, pbw = bw * 0.52, pbh = 9;
+        ctx.fillStyle = '#dff2ea';
+        ctx.beginPath(); ctx.roundRect(pbx, pby, pbw, pbh, 4); ctx.fill();
+        ctx.fillStyle = bed.recovery >= 100 ? '#2f9e73' : '#f0a63a';
+        ctx.beginPath(); ctx.roundRect(pbx, pby, pbw * (bed.recovery / 100), pbh, 4); ctx.fill();
+      } else {
+        ctx.font = '22px sans-serif';
+        ctx.fillStyle = '#92b8a8';
+        ctx.fillText('🛏️', bx + bw / 2, by + bh * 0.48);
+        ctx.font = 'bold 11px system-ui, sans-serif';
+        ctx.fillStyle = '#6c9684';
+        ctx.fillText('空闲病床 · 接诊时可安排猫客人住院', bx + bw / 2, by + bh * 0.78);
+      }
+    }
+  }
+
+  function tickSchoolDismissal(dt) {
+    if (!state.school || !state.school.dismissed) return;
+    state.school.tomorrowLeft -= dt;
+    if (state.school.tomorrowLeft <= 0) {
+      state.school.dismissed = false;
+      state.school.tomorrowLeft = 0;
+      state.school.dayCount = (state.school.dayCount || 1) + 1;
+      state.school.completedCourses = [];
+      state.school.pendingHomework = (state.school.pendingHomework || 0) + 3;
+      state.school.students.forEach((s, i) => {
+        s.handRaised = i === 0;
+        s.bubble = '📝 老师早安！家庭作业交上来啦！';
+        s.bounce = 1.1;
+      });
+      SFX.levelup();
+      showToast(`☀️ 第 ${state.school.dayCount} 天早上到啦！3 位猫学生来上学并交上了【${state.school.assignedHw}】（+3 份待批作业）！`);
+      addLog(`猫猫学校迎来第 ${state.school.dayCount} 天，3 位猫学生准时交上了家庭作业！`);
+      saveState();
+      renderAll();
+    }
+  }
+
+  function drawSchool(t, dt) {
+    // Advance exam writing progress if active
+    if (state.school && state.school.examPhase === 'writing') {
+      state.school.examProgress = Math.min(1, state.school.examProgress + dt / 4.0);
+      if (state.school.examProgress >= 1) {
+        state.school.examPhase = 'ready';
+        state.school.pendingExams = (state.school.pendingExams || 0) + 1;
+        state.school.students.forEach(s => {
+          s.bubble = '📄 试卷写完交卷啦！老师快批！';
+          s.bounce = 0.9;
+        });
+        SFX.play();
+        showToast('📄 3 位猫学生都交卷啦！点击「💯 批改试卷」给它们打分吧！');
+        saveState();
+        renderQuickActions();
+      }
+    }
+
+    // Sunny or Sunset classroom wall
+    const isDismissed = !!state.school.dismissed;
+    const wall = ctx.createLinearGradient(0, 0, 0, ch * 0.56);
+    wall.addColorStop(0, isDismissed ? '#ffe0c2' : '#fff9eb');
+    wall.addColorStop(1, isDismissed ? '#f5c29b' : '#f7ebd0');
+    ctx.fillStyle = wall;
+    ctx.fillRect(0, 0, cw, ch * 0.56);
+
+    // Green Chalkboard (clickable to open timetable!)
+    const cbX = cw * 0.24, cbY = ch * 0.06, cbW = cw * 0.56, cbH = ch * 0.34;
+    ctx.fillStyle = '#2c5e42';
+    ctx.strokeStyle = '#9c6844';
+    ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.roundRect(cbX, cbY, cbW, cbH, 8); ctx.fill(); ctx.stroke();
+    ctx.font = 'bold 14px system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#fff9e6';
+    ctx.fillText('🏫 暖暖猫猫学校 · 课程表黑板', cbX + cbW / 2, cbY + cbH * 0.28);
+    ctx.font = '12px system-ui, sans-serif';
+    ctx.fillStyle = '#d5f2de';
+    const doneCnt = (state.school.completedCourses || []).length;
+    ctx.fillText(`当前：${state.school.lastCourseName} ｜ 今日进度 ${doneCnt}/${SCHOOL_COURSES.length} 节`, cbX + cbW / 2, cbY + cbH * 0.56);
+    ctx.font = 'bold 11px system-ui, sans-serif';
+    ctx.fillStyle = '#ffe58f';
+    ctx.fillText('📅 点击黑板打开课程表去上课！', cbX + cbW / 2, cbY + cbH * 0.82);
+
+    // Active cat teacher on left podium
+    const origPos = PET_POSITIONS[state.activePetIndex];
+    const savedRx = origPos.rx, savedRy = origPos.ry;
+    origPos.rx = 0.13;
+    origPos.ry = 0.44;
+    drawSinglePet(currentPet(), state.activePetIndex, t);
+    origPos.rx = savedRx;
+    origPos.ry = savedRy;
+    // Cute graduation/teacher cap
+    ctx.save();
+    ctx.translate(cw * 0.13, ch * 0.26);
+    ctx.fillStyle = '#3b4a6b';
+    ctx.beginPath(); ctx.moveTo(0, -10); ctx.lineTo(22, -2); ctx.lineTo(0, 6); ctx.lineTo(-22, -2); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = '#f5c542'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(18, 0); ctx.lineTo(21, 12); ctx.stroke();
+    ctx.restore();
+
+    // Classroom wooden floor
+    ctx.fillStyle = '#edd8b4';
+    ctx.fillRect(0, ch * 0.55, cw, ch * 0.45);
+    ctx.fillStyle = '#d9bc8c';
+    ctx.fillRect(0, ch * 0.54, cw, 8);
+
+    if (isDismissed) {
+      // Empty desks + 10s tomorrow countdown card
+      const bx = cw * 0.16, by = ch * 0.60, bw = cw * 0.68, bh = ch * 0.28;
+      ctx.fillStyle = 'rgba(255,250,242,0.95)';
+      ctx.strokeStyle = '#e08b46';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 14); ctx.fill(); ctx.stroke();
+      ctx.font = 'bold 15px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = '#8c4412';
+      ctx.fillText(`🌇 放学啦！小猫们回家写【${state.school.assignedHw}】`, cw * 0.5, by + bh * 0.30);
+      ctx.font = 'bold 13.5px system-ui, sans-serif';
+      ctx.fillStyle = '#d96b1c';
+      ctx.fillText(`🌙 距离明天早上交作业：${Math.max(1, Math.ceil(state.school.tomorrowLeft))} 秒`, cw * 0.5, by + bh * 0.62);
+      const pbx = bx + 28, pby = by + bh * 0.80, pbw = bw - 56, pbh = 8;
+      ctx.fillStyle = '#f5dec9';
+      ctx.beginPath(); ctx.roundRect(pbx, pby, pbw, pbh, 4); ctx.fill();
+      ctx.fillStyle = '#e67e22';
+      const pct = Math.max(0, Math.min(1, (10 - state.school.tomorrowLeft) / 10));
+      ctx.beginPath(); ctx.roundRect(pbx, pby, pbw * pct, pbh, 4); ctx.fill();
+      return;
+    }
+
+    // 3 Cat Students at desks
+    const deskXs = [0.22, 0.50, 0.78];
+    state.school.students.forEach((s, idx) => {
+      if (s.bounce > 0) s.bounce = Math.max(0, s.bounce - dt * 2.5);
+      const sx = deskXs[idx] * cw;
+      const sy = ch * 0.73 - Math.sin(s.bounce * Math.PI) * 14;
+
+      // Student speech bubble above head
+      const bw = cw * 0.26, bh = 30;
+      const bx = sx - bw / 2, by = ch * 0.46;
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = s.handRaised ? '#e6932e' : '#d9c39e';
+      ctx.lineWidth = s.handRaised ? 2.2 : 1.5;
+      ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 9); ctx.fill(); ctx.stroke();
+      ctx.font = 'bold 10.5px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = s.handRaised ? '#b85c00' : '#5c4223';
+      ctx.fillText(s.bubble.slice(0, 14), sx, by + 15);
+
+      // Cat student
+      ctx.save();
+      ctx.translate(sx, sy);
+      [-15, 15].forEach((ex, eIdx) => {
+        ctx.fillStyle = s.coat;
+        ctx.strokeStyle = '#4a382d';
+        ctx.lineWidth = 1.8;
+        ctx.beginPath();
+        ctx.moveTo(ex - 7, -18);
+        ctx.lineTo(ex + (eIdx ? 6 : -6), -36);
+        ctx.lineTo(ex + 7, -16);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+      });
+      ctx.fillStyle = s.coat;
+      ctx.strokeStyle = '#4a382d';
+      ctx.lineWidth = 1.8;
+      ctx.beginPath(); ctx.ellipse(0, -12, 22, 18, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = s.eye;
+      ctx.beginPath(); ctx.arc(-7, -12, 3.2, 0, Math.PI * 2); ctx.arc(7, -12, 3.2, 0, Math.PI * 2); ctx.fill();
+      if (s.handRaised) {
+        // Raised paw!
+        ctx.fillStyle = s.coat;
+        ctx.beginPath(); ctx.ellipse(24, -18 + Math.sin(t * 7) * 3, 6, 11, 0.3, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      }
+      ctx.restore();
+
+      // Wooden desk in front of student
+      const dw = cw * 0.24, dh = ch * 0.17;
+      const dx = sx - dw / 2, dy = ch * 0.77;
+      ctx.fillStyle = '#c98e53';
+      ctx.strokeStyle = '#8c5a2b';
+      ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.roundRect(dx, dy, dw, dh, 8); ctx.fill(); ctx.stroke();
+
+      // Exam paper / notebook on desk
+      if (state.school.examPhase === 'writing' || state.school.pendingExams > 0) {
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(sx - 18, dy + 4, 36, 14);
+        ctx.font = '10px sans-serif';
+        ctx.fillStyle = '#3d8ed6';
+        ctx.fillText(state.school.examPhase === 'writing' ? '✏️' : '📄', sx, dy + 11);
+      }
+
+      // Name + flowers + driedFish label on desk
+      ctx.font = 'bold 10.5px system-ui, sans-serif';
+      ctx.fillStyle = '#fff9eb';
+      ctx.fillText(`${s.name} 🌸${s.flowers || 0} 🐟${s.driedFish || 0}`, sx, dy + dh * 0.72);
     });
+  }
+
+  function drawTeachModal(t, dt) {
+    if (!teachGame.open || !teachGame.course) return;
+    const c = document.getElementById('teachCanvas');
+    if (!c) return;
+    const gctx = c.getContext('2d');
+    const w = c.width, h = c.height;
+    gctx.clearRect(0, 0, w, h);
+    const course = teachGame.course;
+
+    // Green chalkboard background
+    gctx.fillStyle = '#29593e';
+    gctx.fillRect(0, 0, w, h);
+    gctx.strokeStyle = '#9c6844';
+    gctx.lineWidth = 8;
+    gctx.strokeRect(4, 4, w - 8, h - 8);
+
+    gctx.font = 'bold 16px system-ui, sans-serif';
+    gctx.textAlign = 'center';
+    gctx.textBaseline = 'middle';
+    gctx.fillStyle = '#fff9e6';
+    gctx.fillText(`${course.emoji} ${course.name} · 课堂黑板`, w / 2, 32);
+
+    // Written chalk notes
+    gctx.font = 'bold 13.5px system-ui, sans-serif';
+    gctx.fillStyle = '#e2f7e8';
+    for (let i = 0; i < teachGame.noteCount; i++) {
+      gctx.fillText(`✓ 重点 ${i + 1}：${course.notes[i]}`, w / 2, 66 + i * 28);
+    }
+    if (teachGame.step === 0 && teachGame.noteCount < 3) {
+      gctx.fillStyle = '#ffe58f';
+      gctx.fillText(`✏️ 点击黑板继续写第 ${teachGame.noteCount + 1} 条板书...`, w / 2, 165);
+    } else if (teachGame.step === 1) {
+      gctx.fillStyle = '#ffe58f';
+      gctx.fillText(`🗣️ 老师提问：${course.quiz}`, w / 2, 160);
+      gctx.fillStyle = '#a8e6cf';
+      gctx.font = '12.5px system-ui, sans-serif';
+      gctx.fillText('🙋 猫学生们踊跃举手中！点画布请同学回答', w / 2, 188);
+    } else if (teachGame.step === 2) {
+      gctx.fillStyle = '#ffd666';
+      gctx.fillText(`🐱 ${teachGame.answeredBy} 回答：「${course.answer}」`, w / 2, 160);
+      gctx.fillStyle = '#95f5b8';
+      gctx.font = 'bold 13px system-ui, sans-serif';
+      gctx.fillText('👏 回答满分！点击下课领课时费并收作业！', w / 2, 190);
+    }
+
+    for (let i = teachGame.fx.length - 1; i >= 0; i--) {
+      const p = teachGame.fx[i];
+      p.life -= dt;
+      if (p.life <= 0) { teachGame.fx.splice(i, 1); continue; }
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      p.vy += 180 * dt;
+      gctx.save();
+      gctx.globalAlpha = Math.max(0, p.life * 1.5);
+      gctx.font = '20px sans-serif';
+      gctx.textAlign = 'center';
+      gctx.fillText(p.emoji, p.x, p.y);
+      gctx.restore();
+    }
+  }
+
+  function drawToyCraftBench(t, dt) {
+    if (!toyCraftOpen) return;
+    const c = document.getElementById('toyCraftCanvas');
+    if (!c) return;
+    const gctx = c.getContext('2d');
+    const w = c.width, h = c.height;
+    gctx.clearRect(0, 0, w, h);
+
+    const colObj = WOOL_COLORS.find(x => x.id === toyCraft.chosenColor);
+    const fillHex = colObj ? colObj.hex : '#f4eee4';
+    const strokeHex = colObj ? colObj.dark : '#9e8f80';
+
+    if (toyCraft.step === 0) {
+      gctx.fillStyle = '#eef7ff';
+      gctx.fillRect(0, 0, w, h);
+      gctx.fillStyle = '#fffaf0';
+      gctx.strokeStyle = '#9ec6e8';
+      gctx.lineWidth = 2.5;
+      gctx.beginPath(); gctx.roundRect(48, 22, w - 96, 174, 14); gctx.fill(); gctx.stroke();
+      gctx.save();
+      gctx.setLineDash(toyCraft.assembleCount >= 4 ? [] : [7, 5]);
+      drawToyShape(gctx, toyCraft.chosenStyle, w / 2, 108, 1.12, toyCraft.assembleCount > 0 ? '#fff3d6' : 'rgba(255,255,255,0.45)', '#3d8ed6');
+      gctx.restore();
+      if (toyCraft.craftFlash > 0) {
+        gctx.strokeStyle = '#f5a623';
+        gctx.lineWidth = 4;
+        gctx.beginPath(); gctx.arc(w / 2, 108, 56, 0, Math.PI * 2); gctx.stroke();
+      }
+      gctx.font = 'bold 13.5px system-ui, sans-serif';
+      gctx.textAlign = 'center';
+      gctx.fillStyle = '#215b8c';
+      gctx.fillText(`点击或划动组装玩具零件 (${toyCraft.assembleCount}/4)`, w / 2, 212);
+    } else if (toyCraft.step === 1) {
+      gctx.fillStyle = '#f2f9ff';
+      gctx.fillRect(0, 0, w, h);
+      gctx.fillStyle = colObj ? colObj.hex : '#dfeaf5';
+      gctx.globalAlpha = 0.22;
+      gctx.beginPath(); gctx.ellipse(w / 2, 118, 150, 72, 0, 0, Math.PI * 2); gctx.fill();
+      gctx.globalAlpha = 1;
+      drawToyShape(gctx, toyCraft.chosenStyle, w / 2, 110 + Math.sin(t * 4) * 3, 1.15, fillHex, strokeHex);
+      gctx.font = 'bold 13.5px system-ui, sans-serif';
+      gctx.textAlign = 'center';
+      gctx.fillStyle = '#215b8c';
+      gctx.fillText(colObj ? `已涂成【${colObj.name}】！可换色或点确认上色` : '点击下方颜料给玩具上色！', w / 2, 212);
+    } else if (toyCraft.step === 2) {
+      gctx.fillStyle = '#fff9f0';
+      gctx.fillRect(0, 0, w, h);
+      drawToyShape(gctx, toyCraft.chosenStyle, w / 2, 110, 1.2, fillHex, strokeHex);
+      gctx.font = '22px system-ui, sans-serif';
+      gctx.textAlign = 'center';
+      gctx.textBaseline = 'middle';
+      toyCraft.decoMarks.forEach(m => gctx.fillText(m.emoji, m.x, m.y));
+      gctx.font = 'bold 13.5px system-ui, sans-serif';
+      gctx.fillStyle = '#8c4b1e';
+      gctx.fillText(`在玩具上点击或拖动贴小装饰 (${toyCraft.decoMarks.length}/4)`, w / 2, 212);
+    } else {
+      gctx.fillStyle = '#f3fff6';
+      gctx.fillRect(0, 0, w, h);
+      drawToyShape(gctx, toyCraft.chosenStyle, w / 2, 108, 1.18, fillHex, strokeHex);
+      gctx.font = '20px system-ui, sans-serif';
+      gctx.textAlign = 'center';
+      gctx.textBaseline = 'middle';
+      toyCraft.decoMarks.forEach(m => gctx.fillText(m.emoji, m.x, m.y));
+      gctx.font = 'bold 14.5px system-ui, sans-serif';
+      gctx.fillStyle = '#2f855a';
+      gctx.fillText('🪝 玩具做好啦！点画布或下方按钮挂到晾衣架并定价', w / 2, 210);
+    }
+
+    for (let i = toyCraftFx.length - 1; i >= 0; i--) {
+      const p = toyCraftFx[i];
+      p.life -= dt;
+      if (p.life <= 0) { toyCraftFx.splice(i, 1); continue; }
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      p.vy += 220 * dt;
+      gctx.save();
+      gctx.globalAlpha = Math.max(0, p.life * 1.5);
+      gctx.font = '20px sans-serif';
+      gctx.textAlign = 'center';
+      gctx.fillText(p.emoji, p.x, p.y);
+      gctx.restore();
+    }
+  }
+
+  function drawInjectionModal(t, dt) {
+    if (!injectionGame.open) return;
+    const c = document.getElementById('injectionCanvas');
+    if (!c) return;
+    const gctx = c.getContext('2d');
+    const w = c.width, h = c.height;
+    gctx.clearRect(0, 0, w, h);
+    if (injectionGame.flash > 0) injectionGame.flash = Math.max(0, injectionGame.flash - dt);
+
+    gctx.fillStyle = '#eefcf6';
+    gctx.fillRect(0, 0, w, h);
+
+    // Clinic examination table
+    gctx.fillStyle = '#ffffff';
+    gctx.strokeStyle = '#9fd9c2';
+    gctx.lineWidth = 2.5;
+    gctx.beginPath(); gctx.roundRect(38, 18, w - 76, 178, 14); gctx.fill(); gctx.stroke();
+
+    const cust = hospitalClinic.patient || CAT_CUSTOMERS[0];
+    const sp = injectionGame.shotSpec || { color: '#58b4f5', name: '退烧营养针' };
+
+    // Draw cat patient sitting calmly on left-center of exam table
+    gctx.save();
+    gctx.translate(185, 118);
+    [-22, 22].forEach((ex, idx) => {
+      gctx.fillStyle = cust.coat;
+      gctx.strokeStyle = '#4a382d';
+      gctx.lineWidth = 2.2;
+      gctx.beginPath();
+      gctx.moveTo(ex - 10, -26);
+      gctx.lineTo(ex + (idx ? 8 : -8), -52);
+      gctx.lineTo(ex + 10, -24);
+      gctx.closePath();
+      gctx.fill(); gctx.stroke();
+    });
+    gctx.fillStyle = cust.coat;
+    gctx.strokeStyle = '#4a382d';
+    gctx.lineWidth = 2.2;
+    gctx.beginPath(); gctx.ellipse(0, 26, 36, 30, 0, 0, Math.PI * 2); gctx.fill(); gctx.stroke();
+    gctx.fillStyle = cust.scarf;
+    gctx.beginPath(); gctx.roundRect(-26, -2, 52, 11, 5); gctx.fill();
+    gctx.fillStyle = cust.coat;
+    gctx.beginPath(); gctx.ellipse(0, -18, 34, 28, 0, 0, Math.PI * 2); gctx.fill(); gctx.stroke();
+    // Eyes (cute squint when injecting, happy arcs when done)
+    gctx.strokeStyle = '#3b2416';
+    gctx.fillStyle = cust.eye;
+    gctx.lineWidth = 2.5;
+    if (injectionGame.step === 2 && injectionGame.flash > 0) {
+      gctx.beginPath(); gctx.moveTo(-16, -22); gctx.lineTo(-8, -18); gctx.lineTo(-16, -14); gctx.stroke();
+      gctx.beginPath(); gctx.moveTo(16, -22); gctx.lineTo(8, -18); gctx.lineTo(16, -14); gctx.stroke();
+    } else if (injectionGame.step === 3) {
+      gctx.beginPath(); gctx.arc(-11, -18, 6, Math.PI, 0); gctx.stroke();
+      gctx.beginPath(); gctx.arc(11, -18, 6, Math.PI, 0); gctx.stroke();
+    } else {
+      gctx.beginPath(); gctx.arc(-11, -18, 4.2, 0, Math.PI * 2); gctx.arc(11, -18, 4.2, 0, Math.PI * 2); gctx.fill();
+    }
+    // Target spot on cat shoulder
+    if (injectionGame.step === 0 || injectionGame.step === 2) {
+      gctx.strokeStyle = injectionGame.step === 0 ? '#3d8ed6' : '#2f9e73';
+      gctx.lineWidth = 2.2;
+      gctx.setLineDash([4, 3]);
+      gctx.beginPath(); gctx.arc(24, 22, 14 + Math.sin(t * 6) * 2, 0, Math.PI * 2); gctx.stroke();
+      gctx.setLineDash([]);
+    }
+    if (injectionGame.step === 3) {
+      // Cute bandage on shoulder
+      gctx.fillStyle = '#f5cfa0';
+      gctx.strokeStyle = '#c48d4b';
+      gctx.lineWidth = 1.6;
+      gctx.beginPath(); gctx.roundRect(12, 16, 26, 12, 5); gctx.fill(); gctx.stroke();
+      gctx.fillStyle = '#fff8ee';
+      gctx.fillRect(21, 18, 8, 8);
+    }
+    gctx.restore();
+
+    // Draw interactive Syringe on right side
+    const syrX = injectionGame.step === 2 ? 275 - injectionGame.count * 12 : 340;
+    const syrY = 122 + Math.sin(t * 4) * 3;
+    const fillRatio = injectionGame.step === 0 ? 0
+      : injectionGame.step === 1 ? (injectionGame.count / 3)
+      : injectionGame.step === 2 ? Math.max(0, 1 - injectionGame.count / 4)
+      : 0;
+
+    gctx.save();
+    gctx.translate(syrX, syrY);
+    // Needle
+    gctx.strokeStyle = '#6c7a89';
+    gctx.lineWidth = 2.5;
+    gctx.beginPath(); gctx.moveTo(-48, 0); gctx.lineTo(-78, 0); gctx.stroke();
+    // Barrel
+    gctx.fillStyle = 'rgba(255,255,255,0.92)';
+    gctx.strokeStyle = '#4a6b7c';
+    gctx.lineWidth = 2.2;
+    gctx.beginPath(); gctx.roundRect(-48, -14, 86, 28, 5); gctx.fill(); gctx.stroke();
+    // Liquid inside barrel
+    if (fillRatio > 0) {
+      gctx.fillStyle = sp.color || '#58b4f5';
+      gctx.globalAlpha = 0.78;
+      gctx.fillRect(-46, -12, 80 * fillRatio, 24);
+      gctx.globalAlpha = 1;
+    }
+    // Plunger
+    const plungerX = 38 + fillRatio * 34;
+    gctx.strokeStyle = '#4a6b7c';
+    gctx.lineWidth = 4;
+    gctx.beginPath(); gctx.moveTo(-46 + 80 * fillRatio, 0); gctx.lineTo(plungerX, 0); gctx.stroke();
+    gctx.fillStyle = '#3d8ed6';
+    gctx.fillRect(plungerX, -14, 8, 28);
+    gctx.restore();
+
+    // Bottom prompt
+    gctx.font = 'bold 13.5px system-ui, sans-serif';
+    gctx.textAlign = 'center';
+    gctx.fillStyle = '#1e5c45';
+    const msg = injectionGame.step === 0 ? `点击画布用酒精棉球消毒 (${injectionGame.count}/3)`
+      : injectionGame.step === 1 ? `点击针管抽取【${sp.name}】药液 (${injectionGame.count}/3)`
+      : injectionGame.step === 2 ? `点击猫咪轻轻推注药液 (${injectionGame.count}/4)`
+      : '🩹 打针成功！点击画布贴上创可贴并结算诊费';
+    gctx.fillText(msg, w / 2, 213);
+
+    // Particles
+    for (let i = injectionGame.fx.length - 1; i >= 0; i--) {
+      const p = injectionGame.fx[i];
+      p.life -= dt;
+      if (p.life <= 0) { injectionGame.fx.splice(i, 1); continue; }
+      p.x += p.vx * dt;
+      p.y += p.vy * dt;
+      p.vy += 200 * dt;
+      gctx.save();
+      gctx.globalAlpha = Math.max(0, p.life * 1.5);
+      gctx.font = '20px sans-serif';
+      gctx.textAlign = 'center';
+      gctx.fillText(p.emoji, p.x, p.y);
+      gctx.restore();
+    }
   }
 
   function drawTailorBench(t, dt) {
@@ -7010,7 +9956,7 @@
       woolShop.paintMarks.forEach(m => gctx.fillText(m.emoji, m.x, m.y));
       gctx.font = 'bold 14.5px system-ui, sans-serif';
       gctx.fillStyle = '#2f855a';
-      gctx.fillText('🎁 定制羊毛衣完成！点击衣服或「交给猫客人」收金币', w / 2, 210);
+      gctx.fillText('🪝 羊毛衣完成！点击衣服或下方按钮选晾衣架并定价', w / 2, 210);
     }
 
     for (let i = tailorFx.length - 1; i >= 0; i--) {
@@ -7591,6 +10537,12 @@
       drawFishShop(t, dt);
     } else if (currentScene === 'woolshop') {
       drawWoolShop(t, dt);
+    } else if (currentScene === 'toyshop') {
+      drawToyShop(t, dt);
+    } else if (currentScene === 'hospital') {
+      drawHospital(t, dt);
+    } else if (currentScene === 'school') {
+      drawSchool(t, dt);
     } else if (currentScene === 'stray') {
       drawStrayScene(t, dt);
     } else if (currentScene === 'adoptshop') {
@@ -7605,6 +10557,10 @@
     drawCookBench(t, dt);
     drawMilkModal(t, dt);
     drawTailorBench(t, dt);
+    drawToyCraftBench(t, dt);
+    drawInjectionModal(t, dt);
+    drawTeachModal(t, dt);
+    tickSchoolDismissal(dt);
 
     uiSyncAccum += dt;
     if (uiSyncAccum >= 0.5) {
@@ -7653,8 +10609,178 @@
     document.getElementById('harvestRanchMeatBtn').addEventListener('click', harvestRanchPig);
     document.getElementById('shearSheepBtn').addEventListener('click', shearRanchSheep);
 
-    document.getElementById('openTailorBenchBtn').addEventListener('click', openTailorBench);
-    document.getElementById('deliverWoolBtn').addEventListener('click', deliverWoolGarment);
+    document.getElementById('openTailorBenchBtn').addEventListener('click', () => openTailorBench(null));
+    document.getElementById('acceptWoolDealBtn').addEventListener('click', () => acceptShopDeal('woolshop'));
+    document.getElementById('rejectWoolHaggleBtn').addEventListener('click', () => rejectShopHaggle('woolshop'));
+    document.getElementById('callWoolCustomerBtn').addEventListener('click', () => spawnRackVisitor('woolshop', true));
+
+    document.getElementById('openToyCraftBtn').addEventListener('click', () => openToyCraftBench(null));
+    document.getElementById('acceptToyDealBtn').addEventListener('click', () => acceptShopDeal('toyshop'));
+    document.getElementById('rejectToyHaggleBtn').addEventListener('click', () => rejectShopHaggle('toyshop'));
+    document.getElementById('callToyCustomerBtn').addEventListener('click', () => spawnRackVisitor('toyshop', true));
+
+    // Hospital & Pharmacy bindings
+    document.getElementById('openHospitalTreatBtn').addEventListener('click', openHospitalTreatModal);
+    document.getElementById('openPharmacyBtn').addEventListener('click', openPharmacyModal);
+    document.getElementById('feedHospitalCatBtn').addEventListener('click', () => feedHospitalBed(null));
+    document.getElementById('dischargeHospitalBtn').addEventListener('click', () => dischargeHospitalBed(null));
+    document.getElementById('callHospitalPatientBtn').addEventListener('click', () => spawnHospitalPatient(true));
+    document.getElementById('closeHospitalTreatBtn').addEventListener('click', closeHospitalTreatModal);
+    document.getElementById('treatOpenPharmacyBtn').addEventListener('click', openPharmacyModal);
+    document.getElementById('confirmHospitalTreatBtn').addEventListener('click', executeHospitalTreat);
+    ['hospCheckMed', 'hospCheckShot', 'hospCheckWard', 'hospMedSelect', 'hospShotSelect'].forEach(id => {
+      document.getElementById(id).addEventListener('change', updateHospitalTreatUI);
+    });
+    document.getElementById('closeInjectionBtn').addEventListener('click', closeInjectionModal);
+    document.getElementById('injActionBtn').addEventListener('click', () => stepInjectionInteract(260, 115));
+    document.getElementById('injectionCanvas').addEventListener('click', (e) => {
+      const c = e.currentTarget;
+      const r = c.getBoundingClientRect();
+      const bx = (e.clientX - r.left) * (c.width / r.width);
+      const by = (e.clientY - r.top) * (c.height / r.height);
+      stepInjectionInteract(bx, by);
+    });
+
+    // Cat School bindings
+    document.getElementById('openTimetableBtn').addEventListener('click', openTimetableModal);
+    document.getElementById('closeTimetableBtn').addEventListener('click', closeTimetableModal);
+    document.getElementById('resetTimetableBtn').addEventListener('click', resetSchoolTimetable);
+    document.getElementById('timetableList').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-start-course]');
+      if (!btn) return;
+      startTeachCourse(btn.dataset.startCourse);
+    });
+    document.getElementById('closeTeachBtn').addEventListener('click', closeTeachModal);
+    document.getElementById('teachActionBtn').addEventListener('click', () => stepTeachInteract(260, 100));
+    document.getElementById('teachCanvas').addEventListener('click', (e) => {
+      const c = e.currentTarget;
+      const r = c.getBoundingClientRect();
+      stepTeachInteract((e.clientX - r.left) * (c.width / r.width), (e.clientY - r.top) * (c.height / r.height));
+    });
+    document.getElementById('schoolInteractBtn').addEventListener('click', () => interactSchoolStudent(null));
+    document.getElementById('gradeHomeworkBtn').addEventListener('click', () => openGradeModal('homework'));
+    document.getElementById('handOutExamBtn').addEventListener('click', handOutSchoolExam);
+    document.getElementById('gradeExamBtn').addEventListener('click', () => openGradeModal('exam'));
+    document.getElementById('closeGradeBtn').addEventListener('click', closeGradeModal);
+    document.getElementById('gradeQuestionsList').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-grade-idx]');
+      if (!btn) return;
+      const idx = Number(btn.dataset.gradeIdx);
+      if (gradeGame.items[idx]) {
+        gradeGame.items[idx].marked = btn.dataset.gradeVal;
+        playTone([btn.dataset.gradeVal === 'right' ? 760 : 340], 0.05, 'sine', 0.06);
+        renderGradeModal();
+      }
+    });
+    document.getElementById('submitGradeBtn').addEventListener('click', submitGradeWork);
+    document.getElementById('openSchoolRewardBtn').addEventListener('click', openSchoolRewardModal);
+    document.getElementById('closeSchoolRewardBtn').addEventListener('click', closeSchoolRewardModal);
+    document.getElementById('schoolRewardList').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-reward-stu]');
+      if (!btn) return;
+      giveSchoolStudentReward(Number(btn.dataset.rewardStu), btn.dataset.rewardType);
+    });
+    document.getElementById('openPrizeExchangeBtn').addEventListener('click', openPrizeExchangeModal);
+    document.getElementById('closePrizeExchangeBtn').addEventListener('click', closePrizeExchangeModal);
+    document.getElementById('prizeShopList').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-buy-prize]');
+      if (!btn) return;
+      buySchoolPrize(btn.dataset.buyPrize, Number(btn.dataset.buyQty) || 1);
+    });
+    document.getElementById('studentRedeemList').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-redeem-stu]');
+      if (!btn || btn.disabled) return;
+      redeemStudentPrize(Number(btn.dataset.redeemStu), btn.dataset.redeemPrize);
+    });
+    document.getElementById('dismissSchoolBtn').addEventListener('click', openDismissModal);
+    document.getElementById('closeDismissBtn').addEventListener('click', closeDismissModal);
+    document.getElementById('confirmDismissBtn').addEventListener('click', confirmDismissSchool);
+    document.getElementById('closePharmacyBtn').addEventListener('click', closePharmacyModal);
+    document.getElementById('pharmacyList').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-buy-med]');
+      if (!btn) return;
+      buyHospitalMed(btn.dataset.buyMed, Number(btn.dataset.buyQty) || 1);
+    });
+
+    // Toy Craft Modal bindings
+    document.getElementById('closeToyCraftModalBtn').addEventListener('click', closeToyCraftBench);
+    document.getElementById('toyAssembleBtn').addEventListener('click', () => doToyAssemble());
+    document.getElementById('toyConfirmColorBtn').addEventListener('click', confirmToyColor);
+    document.getElementById('toyDecoBtn').addEventListener('click', () => addToyDecoSpot(220 + Math.random() * 80, 85 + Math.random() * 65));
+    document.getElementById('toyClearDecoBtn').addEventListener('click', clearToyDeco);
+    document.getElementById('toyFinishDecoBtn').addEventListener('click', finishToyDeco);
+    document.getElementById('toyPlaceRackBtn').addEventListener('click', finishAndPlaceToy);
+    document.getElementById('toyOptionsGrid').addEventListener('click', (e) => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      if (btn.dataset.toyStyle) pickToyStyle(btn.dataset.toyStyle);
+      else if (btn.dataset.toyColor) pickToyColor(btn.dataset.toyColor);
+      else if (btn.dataset.toyCharm) pickToyCharm(btn.dataset.toyCharm);
+    });
+    const toyCanvas = document.getElementById('toyCraftCanvas');
+    const getToyPt = (e) => {
+      const r = toyCanvas.getBoundingClientRect();
+      return {
+        x: (e.clientX - r.left) * (toyCanvas.width / r.width),
+        y: (e.clientY - r.top) * (toyCanvas.height / r.height)
+      };
+    };
+    toyCanvas.addEventListener('pointerdown', (e) => {
+      toyCraftDrag = true;
+      toyCraftDragDist = 0;
+      const pt = getToyPt(e);
+      toyCraftLastPt = pt;
+      if (toyCraft.step === 0) doToyAssemble(pt.x, pt.y);
+      else if (toyCraft.step === 2) addToyDecoSpot(pt.x, pt.y);
+      else if (toyCraft.step === 3) finishAndPlaceToy();
+    });
+    toyCanvas.addEventListener('pointermove', (e) => {
+      if (!toyCraftDrag) return;
+      const pt = getToyPt(e);
+      const d = toyCraftLastPt ? Math.hypot(pt.x - toyCraftLastPt.x, pt.y - toyCraftLastPt.y) : 0;
+      toyCraftDragDist += d;
+      if (toyCraft.step === 0 && toyCraftDragDist >= 42) {
+        toyCraftDragDist = 0;
+        doToyAssemble(pt.x, pt.y);
+      } else if (toyCraft.step === 2 && toyCraftDragDist >= 30) {
+        toyCraftDragDist = 0;
+        addToyDecoSpot(pt.x, pt.y);
+      }
+      toyCraftLastPt = pt;
+    });
+    window.addEventListener('pointerup', () => { toyCraftDrag = false; toyCraftLastPt = null; });
+
+    // Rack Placement & Pricing Modal bindings
+    document.getElementById('closeRackPriceModalBtn').addEventListener('click', closeRackPriceModal);
+    document.getElementById('confirmRackPriceBtn').addEventListener('click', confirmRackPlacement);
+    document.getElementById('removeRackItemBtn').addEventListener('click', removeRackItem);
+    document.getElementById('rackSlotGrid').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-pick-rack]');
+      if (!btn || btn.disabled) return;
+      rackPriceCtx.selectedSlot = Number(btn.dataset.pickRack);
+      renderRackSlotGrid();
+    });
+    const syncPriceInputs = (val) => {
+      const clamped = Math.max(30, Math.min(600, Math.round(val)));
+      document.getElementById('rackPriceInput').value = clamped;
+      document.getElementById('rackPriceRange').value = Math.min(500, clamped);
+      updateRackPriceTip();
+    };
+    document.getElementById('rackPriceInput').addEventListener('input', (e) => {
+      const v = Number(e.target.value) || 30;
+      document.getElementById('rackPriceRange').value = Math.max(30, Math.min(500, v));
+      updateRackPriceTip();
+    });
+    document.getElementById('rackPriceRange').addEventListener('input', (e) => {
+      document.getElementById('rackPriceInput').value = e.target.value;
+      updateRackPriceTip();
+    });
+    document.getElementById('priceMinus20Btn').addEventListener('click', () => syncPriceInputs((Number(document.getElementById('rackPriceInput').value) || 100) - 20));
+    document.getElementById('pricePlus20Btn').addEventListener('click', () => syncPriceInputs((Number(document.getElementById('rackPriceInput').value) || 100) + 20));
+    document.getElementById('priceRefBtn').addEventListener('click', () => {
+      if (rackPriceCtx.item) syncPriceInputs(rackPriceCtx.item.basePrice);
+    });
+
     document.getElementById('searchStrayBtn').addEventListener('click', () => searchForStray(null));
     document.getElementById('rescueToStallBtn').addEventListener('click', () => rescueStray('stall'));
     document.getElementById('rescueToNurseryBtn').addEventListener('click', () => rescueStray('nursery'));
@@ -7665,11 +10791,6 @@
     document.getElementById('birthKittensBtn').addEventListener('click', birthKittens);
     document.getElementById('sendOneToStallBtn').addEventListener('click', moveNurseryCatToStall);
     document.getElementById('goFindStrayBtn').addEventListener('click', () => switchScene('stray'));
-    document.getElementById('skipWoolCustomerBtn').addEventListener('click', () => {
-      spawnWoolCustomer();
-      showToast('🔄 换了一位新的猫客人来定制羊毛衣！');
-      renderQuickActions();
-    });
 
     // Tailor Workbench Modal bindings
     document.getElementById('closeTailorModalBtn').addEventListener('click', closeTailorBench);
@@ -7831,10 +10952,63 @@
         return;
       }
 
-      if (currentScene === 'woolshop') {
-        if (ry > 0.55) {
-          if (woolShop.step === 3 && rx >= 0.61) deliverWoolGarment();
-          else openTailorBench();
+      if (currentScene === 'woolshop' || currentScene === 'toyshop') {
+        const shopType = currentScene;
+        const racks = getShopRacks(shopType);
+        if (ry >= 0.58) {
+          const slotIdx = Math.max(0, Math.min(3, Math.floor(rx * 4)));
+          const existing = racks[slotIdx];
+          if (existing) {
+            openRackPriceModal(shopType, 'edit', existing, slotIdx);
+          } else {
+            if (shopType === 'woolshop') openTailorBench(slotIdx);
+            else openToyCraftBench(slotIdx);
+          }
+          return;
+        }
+        const v = shopVisitors[shopType];
+        if (rx > 0.55 && ry < 0.58 && v.customer && v.phase === 'offer') {
+          acceptShopDeal(shopType);
+        }
+        return;
+      }
+
+      if (currentScene === 'hospital') {
+        // Top-left medicine cabinet -> open pharmacy popup
+        if (rx < 0.27 && ry < 0.52) {
+          openPharmacyModal();
+          return;
+        }
+        // Right patient area -> open treatment selection modal
+        if (rx >= 0.56 && ry < 0.56) {
+          openHospitalTreatModal();
+          return;
+        }
+        // Bottom 2 hospital beds -> feed hungry cat or discharge recovered cat
+        if (ry >= 0.56) {
+          const bedIdx = rx < 0.5 ? 0 : 1;
+          const bed = state.hospitalBeds[bedIdx];
+          if (!bed) {
+            showToast(`🛏️ ${bedIdx + 1}号病床空着呢！点右上角猫客人接诊时勾选「安排住院」吧`);
+          } else if (bed.recovery >= 100) {
+            dischargeHospitalBed(bedIdx);
+          } else {
+            feedHospitalBed(bedIdx);
+          }
+        }
+        return;
+      }
+
+      if (currentScene === 'school') {
+        // Click green chalkboard -> open timetable to start class
+        if (rx >= 0.22 && rx <= 0.82 && ry <= 0.44) {
+          openTimetableModal();
+          return;
+        }
+        // Click any of the 3 cat students at desks -> interact with them!
+        if (ry >= 0.48) {
+          const stuIdx = rx < 0.36 ? 0 : (rx < 0.65 ? 1 : 2);
+          interactSchoolStudent(stuIdx);
         }
         return;
       }
